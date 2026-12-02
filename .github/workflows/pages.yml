@@ -20,6 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
+      - name: Assemble Intro 2 review video
+        run: |
+          source_dir=build-assets/intro2-motion-review
+          target=dist/design-code/assets/intro2-motion-review/Intro_2_Hall_Animatic.mp4
+          cat "$source_dir"/part-* > "$target"
+          printf '%s  %s\n' "$(cat "$source_dir/sha256")" "$target" | sha256sum --check
       - name: Upload public site
         uses: actions/upload-pages-artifact@v4
         with:
