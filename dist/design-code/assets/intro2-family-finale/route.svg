@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="610" viewBox="0 0 1160 610" role="img" aria-labelledby="name">
+<title id="name">Три стены, обратный вид на сцену и экран приёма</title>
+<defs><marker id="arrow" marker-width="7" marker-height="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#dac2a0" stroke-width="1"/></marker><radialGradient id="spark"><stop stop-color="#fff5df"/><stop offset="0.22" stop-color="#f8d7a2" stop-opacity=".85"/><stop offset="1" stop-color="#dbae76" stop-opacity="0"/></radialGradient></defs>
+<rect width="1160" height="610" rx="14" fill="#121416"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#f3eadf" font-size="17">
+ <text x="53" y="46" font-size="22" font-weight="650">Маршрут света</text>
+ <text x="354" y="91">Центральная стена · звезда</text>
+ <text x="108" y="253" text-anchor="middle" transform="rotate(-90 108 253)" fill="#c6ced4">Левая стена</text>
+ <text x="683" y="253" text-anchor="middle" transform="rotate(90 683 253)" fill="#c6ced4">Правая стена</text>
+ <text x="398" y="271" text-anchor="middle" fill="#a2aab0">Зал · условный план сверху</text>
+ <text x="398" y="347" text-anchor="middle" fill="#a2aab0" font-size="14">К сцене</text>
+ <text x="398" y="443" text-anchor="middle">Сцена напротив центральной стены</text>
+ <text x="786" y="46" font-size="20" font-weight="650">Вид из зала на сцену</text>
+ <text x="786" y="78" fill="#a2aab0" font-size="14">Расположение по присланной маске</text>
+ <text x="786" y="275" font-size="16" fill="#edc993">Второй экран справа</text>
+ <text x="786" y="302" font-size="14" fill="#c6ced4">Приём одной капсулы · 02:01 общего трека</text>
+ <text x="786" y="357" font-size="15" fill="#d0d5d9">При повороте к сцене стороны меняются.</text>
+ <text x="786" y="383" font-size="15" fill="#d0d5d9">Из левой стены – на правые экраны.</text>
+ <text x="786" y="409" font-size="15" fill="#d0d5d9">Из правой стены – на левые экраны.</text>
+ <text x="53" y="528" fill="#a2aab0" font-size="15">Сначала смотрим на три стены. Врезка в аниматике показывает противоположный ракурс, лицом к сцене.</text>
+ <text x="53" y="555" fill="#a2aab0" font-size="15">На отмеченной панели капсула появляется от внешнего края, со стороны правой группы экранов в этом ракурсе.</text>
+</g>
+<path d="M142 376 V114 H654 V376" fill="none" stroke="#707981" stroke-width="5"/>
+<path d="M142 399 H654" fill="none" stroke="#707981" stroke-width="5" stroke-dasharray="6 7"/>
+<circle cx="398" cy="114" r="31" fill="url(#spark)"/><circle cx="398" cy="114" r="3" fill="#fff1d8"/>
+<path d="M388 118 C274 129 156 143 149 207 S157 330 230 395" fill="none" stroke="#dac2a0" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M408 118 C524 128 635 143 646 207 S642 330 566 395" fill="none" stroke="#dac2a0" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M398 289 V325" stroke="#707981" marker-end="url(#arrow)"/>
+<path d="M755 31 V462" fill="none" stroke="#41474c"/>
+<g transform="translate(786 112) scale(.247)" stroke="#4b5258" stroke-width="4" fill="#21262a">
+ <rect x="62" y="74" width="170" height="273"/>
+ <rect x="339" y="127" width="68" height="273"/>
+ <rect x="445" y="68" width="52" height="249"/>
+ <rect x="783" y="68" width="52" height="249"/>
+ <rect x="873" y="127" width="68" height="273" stroke="#ddba89"/>
+ <rect x="1047" y="74" width="171" height="273"/>
+ <circle cx="906" cy="302" r="63" stroke="none" fill="url(#spark)"/>
+ <circle cx="906" cy="302" r="9" stroke="none" fill="#fff1d8"/>
+</g>
+<path d="M1111 184 Q1058 180 1014 185" fill="none" stroke="#dac2a0" marker-end="url(#arrow)"/>
+<path d="M1009 212 L968 250 H789" fill="none" stroke="#6b655a"/>
+</svg>
