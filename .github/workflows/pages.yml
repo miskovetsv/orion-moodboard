@@ -26,6 +26,13 @@ jobs:
           target=dist/design-code/assets/intro2-motion-review/Intro_2_Hall_Animatic.mp4
           cat "$source_dir"/part-* > "$target"
           printf '%s  %s\n' "$(cat "$source_dir/sha256")" "$target" | sha256sum --check
+      - name: Assemble Irina review video
+        run: |
+          source_dir=build-assets/irina-animatic
+          target=dist/design-code/assets/irina-animatic/Irina_Hall_Animatic.mp4
+          mkdir -p "$(dirname "$target")"
+          cat "$source_dir"/part-* > "$target"
+          printf '%s  %s\n' "$(cat "$source_dir/sha256")" "$target" | sha256sum --check
       - name: Upload public site
         uses: actions/upload-pages-artifact@v4
         with:
