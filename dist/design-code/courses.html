@@ -5,65 +5,221 @@
 <style>
 header{gap:28px;justify-content:flex-start}.menu{min-width:0;display:flex;gap:24px;overflow-x:auto;scrollbar-width:thin}.menu a{flex:none;white-space:nowrap}main{max-width:1280px}.lead,.description{max-width:76ch}.toc,.actions{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}.toc{border-top:1px solid var(--rule);padding-top:16px;margin-top:24px}.toc a,.actions a{text-decoration:underline;text-underline-offset:.2em;color:#724b34}.course{border-top:1px solid var(--rule);margin-top:22px;padding:26px 0 42px}.course-top{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}.course h2{margin-bottom:10px}.meta{color:var(--muted);font-size:13px}.course video{display:block;width:100%;aspect-ratio:16/9;background:#100e10}.course figcaption{font-size:13px;margin:9px 0}.actions button{border:1px solid var(--rule);border-radius:4px;padding:5px 10px;background:#fff}.actions{font-size:13px}.intro-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0 8px}.intro-points div{border-top:1px solid #d9cbbf;padding-top:10px}.intro-points p{font-size:15px;margin-top:6px}.review-note{max-width:none;margin-bottom:30px}
 @media(max-width:720px){header{display:block;padding:12px 18px 3px}.menu a{padding:7px 0;font-size:13px}main{padding:0 18px}.page-head{padding-top:30px}h1{font-size:36px}.lead{font-size:18px}.intro-points{grid-template-columns:1fr;gap:6px}.review-note{padding:18px}.course{padding-bottom:26px}}
-</style></head>
+</style>
+<style>
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+.course-grid figure{min-width:0}
+.course-grid figcaption{font-size:14px;color:var(--ink);font-weight:600;margin:0 0 7px}
+.course-grid video{aspect-ratio:16/9;object-fit:contain;background:#100e10}
+.motion-ref{max-width:480px;margin:26px 0 0}
+.motion-ref h3{margin:0 0 8px}
+.motion-ref video{display:block;width:min(100%,245px);aspect-ratio:464/688;object-fit:contain;background:#100e10}
+.motion-ref p{font-size:14px;margin:10px 0 0}
+.review-note p{font-size:16px;max-width:80ch}
+@media(max-width:680px){.course-grid{grid-template-columns:1fr}}
+</style>
+</head>
 <body><a class="skip" href="#content">К содержанию</a><header><a class="brand" href="./">ДОРОГА К СЕРДЦУ</a>
 <nav class="menu" aria-label="Разделы"><a href="index.html#concept">Визуальная концепция</a><a href="stair-wall.html">Стена (лестница)</a><a href="main-hall.html">Заставка на вход гостей</a><a href="background-loops.html">Фоновые заставки</a><a href="intro-1.html">Интро 1</a><a href="intro-2.html">Интро 2</a><a href="yakuty.html">Номер «Якуты»</a><a href="irina.html">Номер Ирины</a><a class="active" aria-current="page" href="courses.html">Курсы блюд</a></nav></header>
-<main id="content"><section class="page-head"><p class="eyebrow">Orion Hall · M2</p><h1>Курсы блюд</h1>
-<p class="lead">В каждом курсе у Геннадия появляется новый опыт. На стенах это видно по движению материала: отдельные фрагменты сходятся, собираются в объём и открывают монограмму GU.</p>
-<nav class="toc" aria-label="Курсы"><a href="#course-1">01 · Стекло</a><a href="#course-2">02 · Ткань</a><a href="#course-3">03 · Золотистый металл</a><a href="#course-4">04 · Тёмная кожа</a><a href="#course-5">05 · Тёмное дерево</a><a href="#course-6">06 · Свет по воде</a></nav></section>
-<section class="review-note"><h2>Как устроена сцена</h2><div class="intro-points">
-<div><strong>Боковые стены</strong><p>Пять вертикальных референсов поворачиваются на 90° и ложатся вдоль стен. Для шестого курса взят горизонтальный футаж с частицами.</p></div>
-<div><strong>Центральная стена</strong><p>Фактура проявляется по маске. Из неё выходит вращающаяся форма, затем в центре проступает монограмма GU.</p></div>
-<div><strong>Экраны сцены</strong><p>На шести экранах повторяются фрагменты фактуры. В конце рисунок возвращается к началу цикла.</p></div>
-</div><p>Эти ролики показывают монтаж и движение в зале. Для финальной проекции понадобится актуальная маска 11 444 × 848 и чистовые исходники для футажей.</p></section>
+<main id="content">
+<section class="page-head"><p class="eyebrow">Orion Hall · M2</p><h1>Курсы блюд</h1>
+<nav class="toc" aria-label="Курсы"><a href="#course-1">Курс 1</a><a href="#course-2">Курс 2</a><a href="#course-3">Курс 3</a><a href="#course-4">Курс 4</a><a href="#course-5">Курс 5</a><a href="#course-6">Курс 6</a></nav></section>
+<section class="review-note"><h2>Как устроена сцена</h2>
+<p>На боковых стенах идут готовые футажи. Где кадра не хватает по ширине, дорисовываем фактуру. В центре она постепенно нарастает от краёв на тёмном фоне и собирается во вращающуюся сферу. Из неё проявляется монограмма GU. В этот момент она появляется и на экранах сцены.</p></section>
 <section class="course" id="course-1">
-<div class="course-top"><div><p class="eyebrow">Курс 01 · Мечта</p><h2>Стекло</h2></div><p class="meta">00:36 · с озвучкой и музыкой</p></div>
-<p class="description">Прозрачные фрагменты ловят свет и сходятся в центре. В аниматике используется референс с отражающими частицами.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_01.jpg" src="assets/courses-motion/Kurs_01.mp4" aria-label="Стекло · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_01.mp4" download>Скачать MP4</a></div>
+<h2>Курс 1</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 1, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base01.jpg" src="assets/courses-motion-v2/base01.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/3853146f-544f-4485-ba39-fb21a2a3d732">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 1, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-3853146f.jpg" src="assets/courses-motion-v2/1-3853146f.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/a7e9051f-dc54-479c-83ba-5ce50fb094c4">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 1, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-a7e9051f.jpg" src="assets/courses-motion-v2/1-a7e9051f.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/61266f51-49a7-40a2-bfcc-057b71f56288">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 1, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-61266f51.jpg" src="assets/courses-motion-v2/1-61266f51.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/75c71891-f68a-40c8-b381-e14d7bbed3b0">
+<figcaption>Вариант 5</figcaption>
+<video aria-label="Курс 1, вариант 5" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-75c71891.jpg" src="assets/courses-motion-v2/1-75c71891.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6efdbe18-5d82-4904-b28f-93cadb84845f">
+<figcaption>Вариант 6</figcaption>
+<video aria-label="Курс 1, вариант 6" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-6efdbe18.jpg" src="assets/courses-motion-v2/1-6efdbe18.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/87c18ce9-c29d-4883-9297-1dfe339e927b">
+<figcaption>Вариант 7</figcaption>
+<video aria-label="Курс 1, вариант 7" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-87c18ce9.jpg" src="assets/courses-motion-v2/1-87c18ce9.mp4"></video>
+</figure>
+<figure data-source="ed425c31dd9d8e7c58c0a1f59d0c1bc3_720w.mp4">
+<figcaption>Вариант 8</figcaption>
+<video aria-label="Курс 1, вариант 8" controls loop playsinline preload="none" poster="assets/courses-motion-v2/1-ed425c31.jpg" src="assets/courses-motion-v2/1-ed425c31.mp4"></video>
+</figure></div>
 </section>
 <section class="course" id="course-2">
-<div class="course-top"><div><p class="eyebrow">Курс 02 · Первые уверенные шаги</p><h2>Ткань</h2></div><p class="meta">00:36 · без озвучки</p></div>
-<p class="description">Лента стягивается в мягкие узлы. Световая лента в аниматике показывает движение ткани. Озвучка пока отсутствует.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_02.jpg" src="assets/courses-motion/Kurs_02.mp4" aria-label="Ткань · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_02.mp4" download>Скачать MP4</a></div>
-</section>
+<h2>Курс 2</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 2, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base02.jpg" src="assets/courses-motion-v2/base02.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/d4cf0b6c-3262-4020-9660-adbbb6cb086b">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 2, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/2-d4cf0b6c.jpg" src="assets/courses-motion-v2/2-d4cf0b6c.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/cef45f98-01f9-415e-b7bc-315764bf7f3e">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 2, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/2-cef45f98.jpg" src="assets/courses-motion-v2/2-cef45f98.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6e1f7323-bce0-4e13-a7c0-21bc56c08763">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 2, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/2-6e1f7323.jpg" src="assets/courses-motion-v2/2-6e1f7323.mp4"></video>
+</figure></div>
+<aside class="motion-ref" id="cloth-motion">
+<h3>Референс закручивания ткани</h3>
+<video controls playsinline preload="none" poster="assets/courses-motion-v2/cloth-knot.jpg" src="assets/courses-motion-v2/cloth-knot.mp4" aria-label="Референс закручивания ткани"></video>
+<p>Так ткань может сворачиваться в объём на центральной стене. Цвет и фактуру возьмём из выбранного варианта.</p>
+</aside></section>
 <section class="course" id="course-3">
-<div class="course-top"><div><p class="eyebrow">Курс 03 · Время больших дорог</p><h2>Золотистый металл</h2></div><p class="meta">00:36 · с озвучкой и музыкой</p></div>
-<p class="description">Тонкие металлические пластинки идут по дугам, подхватывают блики и собираются в объём.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_03.jpg" src="assets/courses-motion/Kurs_03.mp4" aria-label="Золотистый металл · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_03.mp4" download>Скачать MP4</a></div>
+<h2>Курс 3</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 3, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base03.jpg" src="https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/base03.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6501e9bd-c92a-4e2a-b48f-690c01a63eb9">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 3, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-6501e9bd.jpg" src="assets/courses-motion-v2/3-6501e9bd.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6432fdde-40a0-4de6-b46d-e466d0f72d72">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 3, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-6432fdde.jpg" src="assets/courses-motion-v2/3-6432fdde.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/f778e1ea-e45d-4de6-b724-499cdedcb684">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 3, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-f778e1ea.jpg" src="assets/courses-motion-v2/3-f778e1ea.mp4"></video>
+</figure></div>
 </section>
 <section class="course" id="course-4">
-<div class="course-top"><div><p class="eyebrow">Курс 04 · Стабильность и глубина</p><h2>Тёмная кожа</h2></div><p class="meta">00:36 · с озвучкой и музыкой</p></div>
-<p class="description">Гладкая кожа глубокого коньячного оттенка, мелкое зерно, матовая поверхность, тёплый скользящий блик. В аниматике – графический референс движения.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_04.jpg" src="assets/courses-motion/Kurs_04.mp4" aria-label="Тёмная кожа · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_04.mp4" download>Скачать MP4</a></div>
+<h2>Курс 4</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 4, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base04.jpg" src="assets/courses-motion-v2/base04.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6501e9bd-c92a-4e2a-b48f-690c01a63eb9">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 4, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-6501e9bd.jpg" src="assets/courses-motion-v2/4-6501e9bd.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6432fdde-40a0-4de6-b46d-e466d0f72d72">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 4, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-6432fdde.jpg" src="assets/courses-motion-v2/4-6432fdde.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/f778e1ea-e45d-4de6-b724-499cdedcb684">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 4, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/3-f778e1ea.jpg" src="assets/courses-motion-v2/4-f778e1ea.mp4"></video>
+</figure></div>
 </section>
 <section class="course" id="course-5">
-<div class="course-top"><div><p class="eyebrow">Курс 05 · Гармония времени</p><h2>Тёмное дерево</h2></div><p class="meta">00:36 · с озвучкой и музыкой</p></div>
-<p class="description">Тёмный орех, глубокая фактура, крупные волокна и мягкий боковой свет. В аниматике – ритм слоёв на графическом референсе.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_05.jpg" src="assets/courses-motion/Kurs_05.mp4" aria-label="Тёмное дерево · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_05.mp4" download>Скачать MP4</a></div>
+<h2>Курс 5</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 5, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base05.jpg" src="assets/courses-motion-v2/base05.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/ef760b6a-5957-4722-9c35-2caee3e9817c">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 5, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-ef760b6a.jpg" src="assets/courses-motion-v2/5-ef760b6a.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/8eeb218f-dec0-4b27-a89e-b4b737adbe38">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 5, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-8eeb218f.jpg" src="assets/courses-motion-v2/5-8eeb218f.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/43878d7d-ac14-4df2-805f-3d4449b5aa80">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 5, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-43878d7d.jpg" src="assets/courses-motion-v2/5-43878d7d.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/1747b7d8-f52d-4f4a-9b8d-4d9d0cc750f6">
+<figcaption>Вариант 5</figcaption>
+<video aria-label="Курс 5, вариант 5" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-1747b7d8.jpg" src="assets/courses-motion-v2/5-1747b7d8.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/6b8ced47-9a7d-45d9-8041-110d350a5401">
+<figcaption>Вариант 6</figcaption>
+<video aria-label="Курс 5, вариант 6" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-6b8ced47.jpg" src="https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/5-6b8ced47.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/a2f65ec0-dc47-4d84-81a2-607d5bd94e08">
+<figcaption>Вариант 7</figcaption>
+<video aria-label="Курс 5, вариант 7" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-a2f65ec0.jpg" src="assets/courses-motion-v2/5-a2f65ec0.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/b8a57581-ad78-4b87-8c60-50d3a1cd7a78">
+<figcaption>Вариант 8</figcaption>
+<video aria-label="Курс 5, вариант 8" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-b8a57581.jpg" src="assets/courses-motion-v2/5-b8a57581.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/294dadcd-d16b-4984-a1a1-b323384f9f9a">
+<figcaption>Вариант 9</figcaption>
+<video aria-label="Курс 5, вариант 9" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-294dadcd.jpg" src="assets/courses-motion-v2/5-294dadcd.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/8b07af9d-0de3-4983-a966-020efb88aeea">
+<figcaption>Вариант 10</figcaption>
+<video aria-label="Курс 5, вариант 10" controls loop playsinline preload="none" poster="assets/courses-motion-v2/5-8b07af9d.jpg" src="assets/courses-motion-v2/5-8b07af9d.mp4"></video>
+</figure></div>
 </section>
 <section class="course" id="course-6">
-<div class="course-top"><div><p class="eyebrow">Курс 06 · Своевременность</p><h2>Свет по воде</h2></div><p class="meta">00:36 · с озвучкой и музыкой</p></div>
-<p class="description">Световые импульсы расходятся по воде. Боковой футаж показывает ритм частиц, вода в черновой графике.</p>
-<figure><video controls loop playsinline preload="none" poster="assets/courses-motion/Kurs_06.jpg" src="assets/courses-motion/Kurs_06.mp4" aria-label="Свет по воде · аниматик из зала"></video><figcaption>Вид из зала · три стены и шесть экранов сцены</figcaption></figure>
-<div class="actions"><button type="button" data-time="0">00:00 · Фактура</button><button type="button" data-time="18">00:18 · Сборка</button><button type="button" data-time="28">00:28 · Монограмма</button><button type="button" data-time="33">00:33 · Возврат</button><a href="assets/courses-motion/Kurs_06.mp4" download>Скачать MP4</a></div>
-</section>
-</main>
+<h2>Курс 6</h2>
+<div class="course-grid"><figure>
+<figcaption>Вариант 1</figcaption>
+<video aria-label="Курс 6, вариант 1" controls loop playsinline preload="none" poster="assets/courses-motion-v2/base06.jpg" src="https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/base06.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/bbe39096-c5d7-4d85-93fe-b5e54e7d9e9f">
+<figcaption>Вариант 2</figcaption>
+<video aria-label="Курс 6, вариант 2" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-bbe39096.jpg" src="assets/courses-motion-v2/6-bbe39096.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/2635f259-bd55-4d9d-9bf9-7f78c011fd07">
+<figcaption>Вариант 3</figcaption>
+<video aria-label="Курс 6, вариант 3" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-2635f259.jpg" src="assets/courses-motion-v2/6-2635f259.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/30f99f48-1eca-4169-bf25-834e8c2f15ce">
+<figcaption>Вариант 4</figcaption>
+<video aria-label="Курс 6, вариант 4" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-30f99f48.jpg" src="assets/courses-motion-v2/6-30f99f48.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/76efbca3-7662-4612-a4b2-d3aff5fc1480">
+<figcaption>Вариант 5</figcaption>
+<video aria-label="Курс 6, вариант 5" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-76efbca3.jpg" src="https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/6-76efbca3.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/5d5a16c2-ba67-4711-89b9-7e09c90cd090">
+<figcaption>Вариант 6</figcaption>
+<video aria-label="Курс 6, вариант 6" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-5d5a16c2.jpg" src="assets/courses-motion-v2/6-5d5a16c2.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/4cabe2a3-09da-4e32-9f9f-04f960fe842a">
+<figcaption>Вариант 7</figcaption>
+<video aria-label="Курс 6, вариант 7" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-4cabe2a3.jpg" src="assets/courses-motion-v2/6-4cabe2a3.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/827bc3ad-2592-4aac-b9a3-257dea3950d1">
+<figcaption>Вариант 8</figcaption>
+<video aria-label="Курс 6, вариант 8" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-827bc3ad.jpg" src="assets/courses-motion-v2/6-827bc3ad.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/2fa1ce01-9803-4a1c-87a4-ed0bcd5fd4cb">
+<figcaption>Вариант 9</figcaption>
+<video aria-label="Курс 6, вариант 9" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-2fa1ce01.jpg" src="https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/6-2fa1ce01.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/648dfdb8-9341-4090-848e-6cf74a11bace">
+<figcaption>Вариант 10</figcaption>
+<video aria-label="Курс 6, вариант 10" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-648dfdb8.jpg" src="assets/courses-motion-v2/6-648dfdb8.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/285a5215-5a60-4910-b8c3-2e1ff3339c0e">
+<figcaption>Вариант 11</figcaption>
+<video aria-label="Курс 6, вариант 11" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-285a5215.jpg" src="assets/courses-motion-v2/6-285a5215.mp4"></video>
+</figure>
+<figure data-source="https://app.envato.com/search/stock-video/619f8aa4-20dd-4408-aaed-63f20ead387e">
+<figcaption>Вариант 12</figcaption>
+<video aria-label="Курс 6, вариант 12" controls loop playsinline preload="none" poster="assets/courses-motion-v2/6-619f8aa4.jpg" src="assets/courses-motion-v2/6-619f8aa4.mp4"></video>
+</figure></div>
+</section></main>
 <script>
-document.querySelectorAll('.course').forEach(section => {
- const video = section.querySelector('video');
- section.querySelectorAll('[data-time]').forEach(button => button.addEventListener('click', () => {
-   video.currentTime = Number(button.dataset.time);
-   video.play().catch(() => {});
- }));
-});
-const videos = document.querySelectorAll('video');
-videos.forEach(video => video.addEventListener('play', () => videos.forEach(other => {
- if (other !== video) other.pause();
+const players = document.querySelectorAll('video');
+players.forEach(player => player.addEventListener('play', () => players.forEach(other => {
+ if (other !== player) other.pause();
 })));
 </script>
 </body></html>
