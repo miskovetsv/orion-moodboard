@@ -33,12 +33,12 @@ jobs:
           mkdir -p "$(dirname "$target")"
           cat "$source_dir"/part-* > "$target"
           printf '%s  %s\n' "$(cat "$source_dir/sha256")" "$target" | sha256sum --check
-      - name: Assemble Irina v18 review videos
+      - name: Assemble Irina v19 review videos
         run: |
-          target_dir=dist/design-code/assets/irina-v18
+          target_dir=dist/design-code/assets/irina-v19
           mkdir -p "$target_dir"
-          for name in Irina_230_animatik_v18 Irina_230_slideshow_6_ekranov; do
-            source_dir="build-assets/irina-v18/$name"
+          for name in Irina_230_animatik_v19 Irina_230_slideshow_6_ekranov_v19; do
+            source_dir="build-assets/irina-v19/$name"
             target="$target_dir/$name.mp4"
             cat "$source_dir"/part-* > "$target"
             printf '%s  %s\n' "$(cat "$source_dir/sha256")" "$target" | sha256sum --check
