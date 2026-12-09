@@ -1,7 +1,7 @@
 if(brief){
  const canvas=$('hall-view'), ctx=canvas.getContext('2d'), scrub=$('seek'), play=$('play'), solo=$('audio');
  const soundtrack=new Audio(solo.src);
- const routes={3:'https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/base03.mp4',5:legacy+'5-8b07af9d.mp4',6:'https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/base06.mp4'};
+ const routes={1:asset+'particles-original.mp4',2:asset+'sparks-original.mp4',3:asset+'orbits-original.mp4',5:legacy+'5-8b07af9d.mp4',6:'https://raw.githubusercontent.com/miskovetsv/orion-moodboard/main/course-review-media/base06.mp4'};
  const basePath=routes[course]||legacy+brief.base+'.mp4';
  function media(src){
   const v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';v.src=src;return v
@@ -17,7 +17,7 @@ if(brief){
   {p:[[732,118],[1004,29],[1004,339],[732,252]],r:[732,28,272,312]}
  ];
  const led=[[277,278,67,108],[358,278,26,108],[397,264,16,122],[611,264,16,122],[640,278,26,108],[680,278,67,108]];
- const clip=[77,215,181,99];
+ const clip=course<=3?null:[77,215,181,99];
  let time=0, running=false, stamp=0, frame, audioObject;
  const cached=new WeakMap();
  const limit=(v,min,max)=>Math.min(max,Math.max(min,v));
@@ -98,6 +98,14 @@ if(brief){
     ctx.save();ctx.globalAlpha=.38*opacity;
     const g=ctx.createRadialGradient(512,185,10,512,185,210);
     g.addColorStop(0,'#090605');g.addColorStop(1,'#09060500');ctx.fillStyle=g;ctx.fillRect(295,119,435,132);ctx.restore();
+    if(course===2){
+     ctx.save();ctx.globalAlpha=.68*opacity;ctx.strokeStyle='#e7b384';ctx.fillStyle='#ffcc97';
+     for(const [x,y,dir] of [[342,205,1],[677,165,-1]]){
+      const step=32*opacity;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+dir*step,y-13);ctx.lineTo(x+dir*(step+19),y-13);ctx.stroke();
+      ctx.beginPath();ctx.arc(x,y,2.4,0,Math.PI*2);ctx.fill();
+     }
+     ctx.restore();
+    }
     type(txt,512,185,328,txt.length<3?74:txt.length>19?23:33,opacity,t);
     if(txt.length<3){type(txt,310.5,331,54,49,opacity,t);type(txt,713.5,331,54,49,opacity,t)}
    }
