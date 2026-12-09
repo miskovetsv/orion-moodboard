@@ -60,7 +60,16 @@ if(brief){
   const li=el('li');li.append(link(label,url));$('materials').append(li)
  }
  if(course===6)$('materials').append(el('li','Основной футаж комет пока не выбран.'));
- const requiredFont=el('li');requiredFont.append(document.createTextNode('Титры – House Industries. Нужен лицензированный файл для монтажа. '),link('Найденная веб-версия','https://fontlibrary.org/en/font/copyright-house-industries'));$('materials').append(requiredFont);
+ const requiredFont=el('li');requiredFont.append(document.createTextNode('Титры – Copyright House Industries. Прикреплённый файл имеет отметку «Not Licensed for Desktop Use». '),link('Карточка шрифта','https://fontlibrary.org/en/font/copyright-house-industries'));
+ if(course!==4){
+  const localFont=el('details'), label=el('label','Файл шрифта '), input=el('input');
+  input.id='title-font-file';input.type='file';input.accept='.ttf,.otf,.woff,.woff2';
+  label.append(input);
+  const state=el('p');state.id='title-font-status';state.setAttribute('role','status');
+  localFont.append(el('summary','Подключить шрифт для локального просмотра'),label,state);
+  requiredFont.append(localFont);
+ }
+ $('materials').append(requiredFont);
  const road=el('li');road.append(link('Озвучка и музыка · Яндекс Диск','https://disk.yandex.ru/d/nF-CTEXWrctpIw'));$('materials').append(road);
  $('research').append(el('p',seekMaterial[course-1]));
  if(finding[course-1].length)materialList($('research'),finding[course-1]);
@@ -86,7 +95,7 @@ if(brief){
  }
  if(course===4){
   for(const [n,t] of [[1,'Геометрия'],[2,'Преломления'],[3,'Раскрытие золотой формы']])$('four-frames').append(figure(asset+'course4-frame-'+n+'.webp',t));
-  $('refs').append(figure(asset+'eagle-eye-gold.webp','Золотой глаз · референс приближения'),figure(asset+'eagle-full-gold.webp','Золотой орёл · полный план в полёте'));
+  $('refs').append(figure(asset+'eagle-flight-source.webp','Исходный кадр · 00:07,2'),figure(asset+'eagle-flight-plates.webp','Золотой орёл вместо фигуры · полный план'),figure(asset+'eagle-eye-gold.webp','Золотой глаз · референс приближения'));
  }
  if(course===5)$('refs').append(figure(asset+'clock-concept.webp','Деревянные блоки и часовой механизм'));
  if(course===6)$('refs').append(figure(asset+'comets-concept.webp','Кометы · референс фактуры и сплетения'));

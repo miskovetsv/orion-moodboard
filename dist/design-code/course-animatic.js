@@ -16,6 +16,7 @@ if(brief){
  const led=[[277,278,64,102.4],[358,278,25.6,102.4],[397,259,25.6,121.6],[601,259,25.6,121.6],[640,278,25.6,102.4],[680,278,64,102.4]];
  const clip=course<=3?null:[77,215,181,99];
  let time=0, running=false, stamp=0, frame;
+ let titleFamily='VariantHouse';
  const cached=new WeakMap();
  const limit=(v,min,max)=>Math.min(max,Math.max(min,v));
  function timing(v,wanted,rate=1){
@@ -63,7 +64,7 @@ if(brief){
   const rows=text.split('|'), size=font*(.96+.04*opacity);
   ctx.save();
   ctx.globalAlpha=opacity;
-  ctx.font='400 '+size+'px VariantHouse, Arial, sans-serif';
+  ctx.font='400 '+size+'px '+titleFamily+', Arial, sans-serif';
   ctx.textAlign='center';ctx.textBaseline='middle';
   ctx.fillStyle='#ffeed6';ctx.shadowColor='#080504';ctx.shadowBlur=14;
   for(let i=0;i<rows.length;i++)ctx.fillText(rows[i],x,y+(i-(rows.length-1)/2)*size*1.12+(1-opacity)*7,w);
@@ -73,7 +74,7 @@ if(brief){
   const [x,y,w,h]=rect;
   ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
   ctx.globalAlpha=opacity*.64;
-  ctx.fillStyle='#ffeed6';ctx.font='400 '+Math.round(h*1.52)+'px VariantHouse, Arial, sans-serif';
+  ctx.fillStyle='#ffeed6';ctx.font='400 '+Math.round(h*1.52)+'px '+titleFamily+', Arial, sans-serif';
   ctx.textAlign='center';ctx.textBaseline='middle';
   ctx.fillText(text,x+w/2,y+h*.51,w*.94);ctx.restore();
  }
@@ -160,6 +161,21 @@ if(brief){
  solo.addEventListener('play',stop);
  soundtrack.addEventListener('loadedmetadata',()=>{scrub.max=soundtrack.duration;paint(time)});
  document.fonts.load('400 28px VariantHouse').then(()=>paint(time)).catch(()=>{});
+ let previewFont;
+ $('title-font-file').addEventListener('change',async event=>{
+  const file=event.target.files?.[0];
+  if(!file)return;
+  try{
+   const next=await new FontFace('VariantHousePreview',await file.arrayBuffer()).load();
+   if(previewFont)document.fonts.delete(previewFont);
+   document.fonts.add(next);previewFont=next;titleFamily='VariantHousePreview';
+   $('title-font-status').textContent='Шрифт применён к титрам в этом аниматике.';
+   paint(time);
+  }catch{
+   $('title-font-status').textContent='Файл шрифта не открылся.';
+  }
+ });
+
  for(const t of (course===1?[0,11,19,...brief.cuts]:[0,...brief.cuts])){const b=el('button',ts(t));b.type='button';b.addEventListener('click',()=>seek(t));$('jumps').append(b)}
  for(const v of [main,offset,wrap,second].filter(Boolean))for(const e of ['loadeddata','seeked'])v.addEventListener(e,()=>{if(!running)paint(time)});
  paint(0)
