@@ -62,8 +62,8 @@ function currentRows(){
  const hash=location.hash;
  const course=Number(hash.match(/^#course-([1-6])(?:-|$)/)?.[1]);
  const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
- return footage.filter(item=>{
-   const label=[item.task,item.title,item.kind,item.url,sourceName(item),sourceGroup(item)].join(' ').toLowerCase();
+ return [...footage,...footageSupplement].filter(item=>{
+   const label=[item.task,item.title,item.kind,item.url,item.note,sourceName(item),sourceGroup(item)].join(' ').toLowerCase();
   return (!course||item.course===course)&&(hash!=='#pinterest'||pinGroups.has(sourceGroup(item)))&&
    (!onlyVideo.checked||item.video)&&terms.every(term=>label.includes(term));
  });
@@ -142,6 +142,7 @@ function cardFor(item){
  const info=[item.kind==='Берём'?item.kind:'',item.size,item.duration].filter(Boolean).join(' · ');
  if(info)card.append(create('small',info));
  if(item.channel==='Pinterest')card.append(create('small',item.video?'Видео':'Визуальный референс'));
+ if(item.note)card.append(create('small',item.note,'footage-note'));
  const source=create('div','','footage-source');
  source.append(link(name==='Pinterest'&&item.url.includes('pinimg.com')?(item.video?'Pinterest · MP4':'Pinterest · изображение'):item.url?name:'Открыть MP4',url,true));
  card.append(source);
@@ -170,6 +171,35 @@ function taskRank(n,name){
  return name===archiveTask?3:2;
 }
 
+function addRefinedGroup(task,items){
+ const picks=create('section','','catalog-refined');
+ picks.id=task.id+'-new';
+ picks.append(create('h4','Новая подборка'));
+ const sources=groupBy(items,sourceGroup);
+ const nav=create('nav','','task-links');
+ nav.setAttribute('aria-label','Новые варианты по площадкам');
+ for(const label of ['Envato','Pinterest']){
+  if(!sources.has(label))continue;
+  const href='#'+picks.id+'-'+slugs[label];
+  nav.append(link(label,href));
+ }
+ picks.append(nav);
+ for(const label of ['Envato','Pinterest']){
+  const rows=sources.get(label);
+  if(!rows)continue;
+  const source=create('div','','source-group');
+  source.id=picks.id+'-'+slugs[label];
+  source.append(create('h5',label+' · '+rows.length+'/15'));
+  if(label==='Pinterest'){
+   const videos=rows.filter(item=>item.video).length;
+   source.append(create('p',videos+' видео · '+(rows.length-videos)+' визуальных референсов','task-context'));
+  }
+  source.append(grid(rows));
+  picks.append(source);
+ }
+ task.append(picks);
+}
+
 function courseBlock(n,items){
  const block=create('section','','catalog-course');
  const heading=create('div','','course-heading');
@@ -195,8 +225,24 @@ function courseBlock(n,items){
   const spec=Object.entries(footageTasks).find(([,entry])=>entry[0]===n&&entry[1]===name);
   if(spec)task.id='course-'+n+'-'+spec[0];
   task.append(create('h3',name==='Основа ролика'?'Выбранные исходники':name));
-  if(spec)task.append(create('p',spec[1][2],'task-context'));
-  const sources=groupBy(entries,sourceGroup);
+  const refinement=spec&&footageRefinements[spec[0]];
+  if(spec)task.append(create('p',refinement||spec[1][2],'task-context'));
+  if(spec?.[0]==='eagle'||spec?.[0]==='eye'){
+   const material=spec[0]==='eagle'
+    ?link('Металлический золотой орёл на альфе · Envato','https://elements.envato.com/gold-eagle-flying-transition-i-8JSVQNE',true)
+    :link('Наш ключевой кадр золотого глаза','assets/course-production/eagle-eye-home-flat.webp',true);
+   task.append(material);
+  }
+  const latest=entries.filter(item=>item.round===2);
+  if(latest.length)addRefinedGroup(task,latest);
+  const previous=entries.filter(item=>item.round!==2);
+  if(!previous.length){block.append(task);continue;}
+  const older=refinement?create('details','','catalog-archive'):task;
+  if(refinement){
+   older.append(create('summary','Предыдущая подборка · '+previous.length));
+   older.open=Boolean(search.value.trim()||onlyVideo.checked||location.hash.startsWith('#'+task.id+'-')&&!location.hash.includes('-new'));
+  }
+  const sources=groupBy(previous,sourceGroup);
   if(spec&&location.hash!=='#pinterest'&&!search.value.trim()&&!onlyVideo.checked){
    for(const label of Object.keys(targets))if(!sources.has(label))sources.set(label,[]);
   }
@@ -205,7 +251,7 @@ function courseBlock(n,items){
    const jump=create('nav','','task-links');
    jump.setAttribute('aria-label','Источники · '+name);
    for(const [label] of ordered)if(targets[label])jump.append(link(label,'#'+task.id+'-'+slugs[label]));
-   task.append(jump);
+   older.append(jump);
   }
   for(const [label,variants] of ordered){
    const group=create('div','','source-group');
@@ -220,8 +266,9 @@ function courseBlock(n,items){
    }
    if(variants.length)group.append(grid(variants));
    else group.append(create('p','Подходящие варианты пока не подтверждены.','task-context'));
-   task.append(group);
+   older.append(group);
   }
+  if(refinement)task.append(older);
   block.append(task);
  }
  return block;

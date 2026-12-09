@@ -29,3 +29,7 @@
 .catalog-archive .catalog-cards{margin-top:.7rem}
 .task-context{max-width:70ch;margin:.4rem 0 .65rem;color:#cab6a0;font-size:.92rem}
 .source-group{scroll-margin-top:1rem}
+.catalog-refined{border-left:2px solid #bc9660;padding-left:.8rem;margin-top:.85rem;scroll-margin-top:1rem}
+.catalog-refined>h4{margin:.65rem 0;color:#f2d5a5;font-size:1.04rem}
+.catalog-refined .source-group>h5{color:#e8c291;margin:1.05rem 0 .45rem;font-size:.95rem}
+.footage-note{margin-top:.35rem}

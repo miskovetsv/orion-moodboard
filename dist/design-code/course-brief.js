@@ -73,8 +73,18 @@ if(brief){
  $('materials').append(requiredFont);
  const road=el('li');road.append(link('Озвучка и музыка · Яндекс Диск','https://disk.yandex.ru/d/nF-CTEXWrctpIw'));$('materials').append(road);
  const tasks=stockTasks[course];
- if(tasks)materialList($('research'),tasks.map(([name,slug])=>[name+' · варианты','footage-review.html#course-'+course+'-'+slug]));
- else $('research').append(el('p',course===3?'Орбиты уже выбраны. Дороги и связи собираем моушном.':'Оба футажа выбраны.'));
+ if(tasks){
+  const featured={
+   4:[['Металлический орёл в полёте · Envato','https://elements.envato.com/gold-eagle-flying-transition-i-8JSVQNE'],['Золотой глаз · наш ключевой кадр',asset+'eagle-eye-home-flat.webp']],
+   5:[['Несколько циферблатов и шестерён на дереве · Envato','https://elements.envato.com/rotating-stock-footage-shot-of-antique-and-weather-9JBCSLN'],['Золотой компас с вращающейся стрелкой · Envato','https://elements.envato.com/compass-movement-alpha-channel-R7JNVJF']],
+   6:[['Пролёт над золотыми зданиями · Envato','https://elements.envato.com/golden-luxury-city-8MNKSWD'],['Движение луча над крышами · Envato','https://elements.envato.com/dark-night-city-street-03-4k-W9SBMDF'],['Золотой импульс для хвоста кометы · Envato','https://elements.envato.com/fire-particles-and-sparks-3-HH5X69D']]
+  };
+  if(featured[course]){
+   $('research').append(el('h4','Футажи для первого теста'));
+   materialList($('research'),featured[course]);
+  }
+  materialList($('research'),tasks.map(([name,slug])=>[name+' · '+(course>=4?'новая подборка':'варианты'),'footage-review.html#course-'+course+'-'+slug+(course>=4?'-new':'')]));
+ }else $('research').append(el('p',course===3?'Орбиты уже выбраны. Дороги и связи собираем моушном.':'Оба футажа выбраны.'));
  if(course===6)materialList($('research'),[['Тест финала · вариант 2 «Золотые искры»',legacy+'6-bbe39096.mp4']]);
  if(course===2){
   materialList($('refs'),[['Присланный анимированный граф · исходный MP4','https://v1.pinimg.com/videos/mc/720p/e4/83/6f/e4836fda87159264c3498aef4ba0b686.mp4']]);
