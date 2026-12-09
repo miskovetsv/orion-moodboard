@@ -96,6 +96,13 @@ if(brief){
  if(course===4){
   for(const [n,t] of [[1,'Геометрия'],[2,'Преломления'],[3,'Раскрытие золотой формы']])$('four-frames').append(figure(asset+'course4-frame-'+n+'.webp',t));
   $('refs').append(figure(asset+'eagle-flight-source.webp','Исходный кадр · 00:07,2'),figure(asset+'eagle-flight-plates.webp','Золотой орёл вместо фигуры · полный план'),figure(asset+'eagle-eye-gold.webp','Золотой глаз · референс приближения'));
+  const returnScene=el('h3','Возвращение домой');
+  const returnFrames=el('div');returnFrames.className='refs';
+  for(const [file,caption] of [['eagle-eye-home.webp','Дом с тёплым окном в отражении зрачка'],['eagle-home-arrival.webp','Общий план · орёл летит к дому']]){
+   const src=asset+file,frame=figure(src,caption),image=frame.querySelector('img'),full=link('',src);
+   image.before(full);full.append(image);returnFrames.append(frame);
+  }
+  $('reference-section').append(returnScene,returnFrames);
  }
  if(course===5)$('refs').append(figure(asset+'clock-concept.webp','Деревянные блоки и часовой механизм'));
  if(course===6)$('refs').append(figure(asset+'comets-concept.webp','Кометы · референс фактуры и сплетения'));
