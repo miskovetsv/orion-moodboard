@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Футажи по курсам · Orion Hall</title>
+<link rel="stylesheet" href="course-brief.css">
+<link rel="stylesheet" href="footage-review.css">
+<script defer src="footage-review-data.js"></script>
+<script defer src="footage-review.js"></script>
+</head>
+<body>
+<main class="catalog">
+<nav class="catalog-nav" aria-label="Навигация"><a href="courses-tz.html">ТЗ по курсам</a><a href="courses.html">Превью зала</a></nav>
+<h1>Футажи по курсам</h1>
+<p>Выбранные исходники, B-варианты и кандидаты на замену. Видео с доступным превью открываются прямо на странице.</p>
+<nav id="course-filters" class="catalog-nav" aria-label="Фильтр по курсам"></nav>
+<div class="catalog-tools">
+<label><input type="checkbox" id="video-only"> Только с видео</label>
+<label>Поиск <input type="search" id="catalog-search" placeholder="Например, граф или кометы"></label>
+<button id="download" type="button">Скачать таблицу CSV</button>
+</div>
+<p id="result-count" aria-live="polite"></p>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Курс и задача</th><th scope="col">Футаж</th><th scope="col">Превью</th><th scope="col">Источник</th></tr></thead>
+<tbody id="catalog-rows"></tbody>
+</table></div>
+</main>
+</body>
+</html>

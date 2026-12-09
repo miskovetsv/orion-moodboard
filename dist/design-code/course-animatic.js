@@ -30,6 +30,7 @@ if(brief){
  }
  function fill(src, dest, opacity=1, region=null, contain=false){
   if(!src||opacity<=0)return;
+  const copper=course===2&&src===second;
   if('readyState' in src){
    let entry=cached.get(src);
    if(src.readyState>=2&&!src.seeking&&src.videoWidth){
@@ -52,9 +53,10 @@ if(brief){
    return;
   }
   const ratio=dw/dh, sw=Math.min(iw,ih*ratio), sh=sw/ratio;
-  ctx.globalAlpha=opacity;
+  ctx.save();ctx.globalAlpha=opacity;
+  if(copper)ctx.filter='grayscale(1) sepia(1) saturate(2.5) hue-rotate(339deg) brightness(.93)';
   ctx.drawImage(src,ix+(iw-sw)*.5,iy+(ih-sh)*.5,sw,sh,x,y,dw,dh);
-  ctx.globalAlpha=1;
+  ctx.restore();
  }
  function roundedAlpha(t,a,b,d){
   const n=limit(Math.min((t-a)/d,(b-t)/d),0,1);
@@ -74,9 +76,45 @@ if(brief){
   const [x,y,w,h]=rect;
   ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
   ctx.globalAlpha=opacity*.64;
-  ctx.fillStyle='#ffeed6';ctx.font='400 '+Math.round(h*1.52)+'px '+titleFamily+', Arial, sans-serif';
-  ctx.textAlign='center';ctx.textBaseline='middle';
-  ctx.fillText(text,x+w/2,y+h*.51,w*.94);ctx.restore();
+  ctx.fillStyle='#ffeed6';
+  ctx.textAlign='center';ctx.textBaseline='alphabetic';
+  const face='px '+titleFamily+', Arial, sans-serif';
+  ctx.font='400 '+h+face;
+  const preliminary=ctx.measureText(text);
+  const height=preliminary.actualBoundingBoxAscent+preliminary.actualBoundingBoxDescent;
+  ctx.font='400 '+(height>0?h*h*1.11/height:h*1.56)+face;
+  const ink=ctx.measureText(text);
+  const cy=y+h/2+(ink.actualBoundingBoxAscent-ink.actualBoundingBoxDescent)/2;
+  const cx=x+w/2+(ink.actualBoundingBoxLeft-ink.actualBoundingBoxRight)/2;
+  ctx.fillText(text,cx,cy,w*.96);ctx.restore();
+ }
+ const lines=[[-155,56,-47,17],[-119,59,-29,9],[-75,54,-10,5],[-31,54,-3,6],[24,54,10,6],[69,53,21,5],[116,54,41,12],[162,58,66,21]];
+ function roads(t){
+  if(t<14||t>42)return;
+  const arrive=limit((t-14)/9,0,1),connection=limit((t-24)/11,0,1),fade=1-limit((t-36)/6,0,1);
+  ctx.save();ctx.beginPath();ctx.rect(...segments[1].r);ctx.clip();
+  ctx.fillStyle='rgba(12,8,7,'+(arrive*.36*fade)+')';ctx.fillRect(...segments[1].r);
+  const points=[];
+  lines.forEach(([x,y,a,b],i)=>{
+   const startX=512+x,startY=185+y,finishX=512+a,finishY=185+b-19;
+   const move=limit(arrive*1.23-i*.027,0,1);
+   ctx.beginPath();ctx.moveTo(startX,startY);ctx.quadraticCurveTo(startX,finishY,finishX,finishY);
+   ctx.strokeStyle='rgba(213,125,69,'+(.70*move*fade)+')';ctx.lineWidth=1.5;
+   ctx.setLineDash([260*move,260]);ctx.stroke();ctx.setLineDash([]);
+   const u=(t*.29+i*.147)%1;
+   const drawX=(1-u*u)*startX+u*u*finishX,drawY=(1-u)*(1-u)*startY+(1-(1-u)*(1-u))*finishY;
+   if(u<move){
+    ctx.beginPath();ctx.arc(drawX,drawY,2.1,0,Math.PI*2);ctx.fillStyle='rgba(255,209,147,'+(.9*fade)+')';ctx.fill();
+   }
+   points.push([finishX,finishY]);
+  });
+  points.slice(1).forEach(([x,y],i)=>{
+   if(connection<i*.115)return;
+   ctx.beginPath();ctx.moveTo(...points[i]);ctx.lineTo(x,y);
+   ctx.strokeStyle='rgba(244,178,108,'+(.78*connection*fade)+')';ctx.stroke();
+   ctx.beginPath();ctx.arc(x,y,1.9,0,Math.PI*2);ctx.fillStyle='rgba(244,192,126,'+(connection*fade)+')';ctx.fill();
+  });
+  ctx.restore();
  }
  function paint(t){
   const span=brief.duration, fade=limit((t-(span-3))/3,0,1);
@@ -106,6 +144,7 @@ if(brief){
    ctx.strokeStyle='#c3987336';ctx.stroke()
   }
   led.forEach((rect,i)=>{paintPanel(rect,i===0||i===5?1:0);ctx.strokeStyle='#b594706a';ctx.strokeRect(...rect)});
+  if(course===3)roads(t);
   const label=brief.labels.filter(([a,b])=>t>=a&&t<b).at(-1);
   if(label){
    const [start,end,txt]=label,opacity=roundedAlpha(t,start,end,1.9);
@@ -130,11 +169,11 @@ if(brief){
    ctx.fillStyle='#ebc097';ctx.font='13px Arial,sans-serif';ctx.textAlign='center';ctx.fillText('Место морфа · черновой переход',512,28);
   }
   if(course===6&&t<span-10){ctx.fillStyle='#ebc097';ctx.font='13px Arial,sans-serif';ctx.textAlign='center';ctx.fillText('Футаж комет подбирается',512,28)}
-  scrub.value=soundtrack.readyState>=1?soundtrack.currentTime:t;
+  scrub.value=t;
   $('counter').value=ts(Number(scrub.value))+' / '+ts(Number(scrub.max));
  }
  function seek(to){
-  time=to%brief.duration;if(Number.isFinite(soundtrack.duration))soundtrack.currentTime=Math.min(to,soundtrack.duration-.01);paint(time)
+  time=limit(to,0,brief.duration);if(Number.isFinite(soundtrack.duration))soundtrack.currentTime=Math.max(0,Math.min(time,soundtrack.duration-.01));paint(time)
  }
  function stop(){
   running=false;play.textContent='Смотреть со звуком';cancelAnimationFrame(frame);soundtrack.pause();
@@ -144,14 +183,13 @@ if(brief){
   if(!running)return;
   if(stamp)time+=(now-stamp)/1000;
   stamp=now;
-  if(soundtrack.ended){stop();return}
-  if(!soundtrack.paused&&soundtrack.readyState>=2)time=soundtrack.currentTime%brief.duration;
-  else time%=brief.duration;
+  if(soundtrack.ended||soundtrack.currentTime>=brief.duration||time>=brief.duration){time=brief.duration;stop();paint(time);return}
+  if(!soundtrack.paused&&soundtrack.readyState>=2)time=Math.min(soundtrack.currentTime,brief.duration);
   paint(time);frame=requestAnimationFrame(tick)
  }
  play.addEventListener('click',()=>{
   if(running){stop();return}
-  if(time>=brief.duration)time=0;
+  if(time>=brief.duration)seek(0);
   running=true;solo.pause();stamp=0;play.textContent='Пауза';
   if(soundtrack.ended)soundtrack.currentTime=0;
   soundtrack.play().catch(()=>{});frame=requestAnimationFrame(tick)
@@ -159,7 +197,7 @@ if(brief){
  scrub.max=brief.duration;
  scrub.addEventListener('input',()=>seek(Number(scrub.value)));
  solo.addEventListener('play',stop);
- soundtrack.addEventListener('loadedmetadata',()=>{scrub.max=soundtrack.duration;paint(time)});
+ soundtrack.addEventListener('loadedmetadata',()=>paint(time));
  document.fonts.load('400 28px VariantHouse').then(()=>paint(time)).catch(()=>{});
  let previewFont;
  $('title-font-file').addEventListener('change',async event=>{
