@@ -14,9 +14,6 @@
     h2 { font-size: 1.2rem; margin: 2rem 0 .55rem; }
     p { margin: 0 0 .75rem; }
     .rules { color: var(--muted); max-width: 49rem; }
-    .search { margin: 1.4rem 0 1.1rem; }
-    .search label { display: block; font-weight: 650; margin-bottom: .35rem; }
-    input { width: min(100%, 30rem); padding: .65rem .8rem; border: 1px solid #aa9785; border-radius: .4rem; background: #fff; font: inherit; }
     details { border-top: 1px solid var(--line); background: #fff; }
     details:last-child { border-bottom: 1px solid var(--line); }
     summary { cursor: pointer; display: grid; grid-template-columns: 2.8rem 1fr auto; align-items: baseline; gap: .45rem; padding: .62rem .75rem; font-weight: 630; list-style: none; }
@@ -40,11 +37,6 @@
     <div class="rules">
       <p>У каждого ролика своя папка. Начинайте название папки и каждого файла с трёхзначного номера позиции. Используйте латиницу, цифры и подчёркивания.</p>
       <p>Для полного комплекта на зал сдаём один файл на три стены (<code>WALLS</code>) и шесть файлов на сцену (<code>SCREEN_01</code> – <code>SCREEN_06</code>, слева направо из зала). Если в ТЗ указаны отдельные поверхности, сдаём только их.</p>
-      <p>Ставьте <code>_IN</code>, <code>_LOOP</code> или <code>_OUT</code> в конце имени, если есть отдельный вход, луп или выход. Для замены добавляйте версию перед расширением, например <code>_LOOP_v2.mov</code>.</p>
-    </div>
-    <div class="search" hidden>
-      <label for="find">Найти ролик по номеру или названию</label>
-      <input id="find" type="search" autocomplete="off">
     </div>
     <h2>Оглавление</h2>
     <p class="rules">001–011 идут по нумерации проекта. Части и варианты внутри одной позиции имеют общий номер и разные имена папок. 012–016 – рабочие номера для дополнительных форматов.</p>
@@ -410,19 +402,9 @@
             <p>Статичные файлы называйте <code>016_Urgant_Photos_001.png</code>, <code>016_Urgant_Photos_002.jpg</code> и далее по порядку показа.</p>
           </div>
         </details></div>
-    <p id="empty" hidden>По этому запросу ничего не нашлось.</p>
     <p id="status" class="status" role="status"></p>
   </main>
   <script>
-    const search = document.querySelector(".search");
-    const find = document.querySelector("#find");
-    const entries = Array.from(document.querySelectorAll("details"));
-    search.hidden = false;
-    find.addEventListener("input", () => {
-      const query = find.value.trim().toLowerCase();
-      for (const entry of entries) entry.hidden = !entry.textContent.toLowerCase().includes(query);
-      document.querySelector("#empty").hidden = entries.some(entry => !entry.hidden);
-    });
     document.querySelector("#list").addEventListener("click", async event => {
       const button = event.target.closest(".copy");
       if (!button) return;
