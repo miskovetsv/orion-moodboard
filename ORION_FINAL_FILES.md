@@ -3,7 +3,7 @@
 Найдите свой ролик по номеру или названию и раскройте строку. В ней указаны имя папки и имена файлов.
 
 - Для каждого ролика создаём отдельную папку. Имя папки и каждого файла начинается с трёхзначного номера позиции. Используем латиницу, цифры и подчёркивания.
-- Для полного комплекта на зал сдаём один мастер на три стены (`WALLS`) и шесть файлов на сцену (`SCREEN_01` – `SCREEN_06` слева направо, если смотреть из зала). Для остальных роликов сдаём поверхности по ТЗ.
+- Для полного комплекта на зал сдаём два файла: один панорамный мастер на три стены (`WALLS`) и один мастер на сцену по общей маске (`STAGE_MASK`). Если в ТЗ указана только одна поверхность, сдаём файл для неё.
 - Для отдельных файлов входа, лупа и выхода ставим суффиксы `_IN`, `_LOOP` и `_OUT`. Для новой версии добавляем `_v2`, `_v3` перед расширением.
 
 ## Оглавление
@@ -25,12 +25,7 @@
 Папка `002_Guest_Welcome/`
 
 - `002_Guest_Welcome_WALLS_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_01_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_02_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_03_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_04_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_05_LOOP.mov`
-- `002_Guest_Welcome_SCREEN_06_LOOP.mov`
+- `002_Guest_Welcome_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -40,12 +35,7 @@
 Папка `003_Urgant_Main/`
 
 - `003_Urgant_Main_WALLS.mov`
-- `003_Urgant_Main_SCREEN_01.mov`
-- `003_Urgant_Main_SCREEN_02.mov`
-- `003_Urgant_Main_SCREEN_03.mov`
-- `003_Urgant_Main_SCREEN_04.mov`
-- `003_Urgant_Main_SCREEN_05.mov`
-- `003_Urgant_Main_SCREEN_06.mov`
+- `003_Urgant_Main_STAGE_MASK.mov`
 
 </details>
 
@@ -55,12 +45,7 @@
 Папка `003_Urgant_Main_LOOP/`
 
 - `003_Urgant_Main_WALLS_LOOP.mov`
-- `003_Urgant_Main_SCREEN_01_LOOP.mov`
-- `003_Urgant_Main_SCREEN_02_LOOP.mov`
-- `003_Urgant_Main_SCREEN_03_LOOP.mov`
-- `003_Urgant_Main_SCREEN_04_LOOP.mov`
-- `003_Urgant_Main_SCREEN_05_LOOP.mov`
-- `003_Urgant_Main_SCREEN_06_LOOP.mov`
+- `003_Urgant_Main_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -70,12 +55,7 @@
 Папка `003_Urgant_Presentation/`
 
 - `003_Urgant_Presentation_WALLS.mov`
-- `003_Urgant_Presentation_SCREEN_01.mov`
-- `003_Urgant_Presentation_SCREEN_02.mov`
-- `003_Urgant_Presentation_SCREEN_03.mov`
-- `003_Urgant_Presentation_SCREEN_04.mov`
-- `003_Urgant_Presentation_SCREEN_05.mov`
-- `003_Urgant_Presentation_SCREEN_06.mov`
+- `003_Urgant_Presentation_STAGE_MASK.mov`
 
 </details>
 
@@ -85,12 +65,7 @@
 Папка `003_Urgant_Opener_02/`
 
 - `003_Urgant_Opener_02_WALLS.mov`
-- `003_Urgant_Opener_02_SCREEN_01.mov`
-- `003_Urgant_Opener_02_SCREEN_02.mov`
-- `003_Urgant_Opener_02_SCREEN_03.mov`
-- `003_Urgant_Opener_02_SCREEN_04.mov`
-- `003_Urgant_Opener_02_SCREEN_05.mov`
-- `003_Urgant_Opener_02_SCREEN_06.mov`
+- `003_Urgant_Opener_02_STAGE_MASK.mov`
 
 </details>
 
@@ -100,12 +75,7 @@
 Папка `003_Urgant_Mogli_Priyti/`
 
 - `003_Urgant_Mogli_Priyti_WALLS.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_01.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_02.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_03.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_04.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_05.mov`
-- `003_Urgant_Mogli_Priyti_SCREEN_06.mov`
+- `003_Urgant_Mogli_Priyti_STAGE_MASK.mov`
 
 </details>
 
@@ -115,12 +85,7 @@
 Папка `004_Background_01_LOOP/`
 
 - `004_Background_01_WALLS_LOOP.mov`
-- `004_Background_01_SCREEN_01_LOOP.mov`
-- `004_Background_01_SCREEN_02_LOOP.mov`
-- `004_Background_01_SCREEN_03_LOOP.mov`
-- `004_Background_01_SCREEN_04_LOOP.mov`
-- `004_Background_01_SCREEN_05_LOOP.mov`
-- `004_Background_01_SCREEN_06_LOOP.mov`
+- `004_Background_01_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -130,12 +95,7 @@
 Папка `004_Background_02_LOOP/`
 
 - `004_Background_02_WALLS_LOOP.mov`
-- `004_Background_02_SCREEN_01_LOOP.mov`
-- `004_Background_02_SCREEN_02_LOOP.mov`
-- `004_Background_02_SCREEN_03_LOOP.mov`
-- `004_Background_02_SCREEN_04_LOOP.mov`
-- `004_Background_02_SCREEN_05_LOOP.mov`
-- `004_Background_02_SCREEN_06_LOOP.mov`
+- `004_Background_02_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -145,12 +105,7 @@
 Папка `005_Yakuty_Part_01/`
 
 - `005_Yakuty_Part_01_WALLS.mov`
-- `005_Yakuty_Part_01_SCREEN_01.mov`
-- `005_Yakuty_Part_01_SCREEN_02.mov`
-- `005_Yakuty_Part_01_SCREEN_03.mov`
-- `005_Yakuty_Part_01_SCREEN_04.mov`
-- `005_Yakuty_Part_01_SCREEN_05.mov`
-- `005_Yakuty_Part_01_SCREEN_06.mov`
+- `005_Yakuty_Part_01_STAGE_MASK.mov`
 
 </details>
 
@@ -160,12 +115,7 @@
 Папка `005_Yakuty_Part_02_LOOP/`
 
 - `005_Yakuty_Part_02_WALLS_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_01_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_02_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_03_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_04_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_05_LOOP.mov`
-- `005_Yakuty_Part_02_SCREEN_06_LOOP.mov`
+- `005_Yakuty_Part_02_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -175,12 +125,7 @@
 Папка `006_Crest/`
 
 - `006_Crest_WALLS.mov`
-- `006_Crest_SCREEN_01.mov`
-- `006_Crest_SCREEN_02.mov`
-- `006_Crest_SCREEN_03.mov`
-- `006_Crest_SCREEN_04.mov`
-- `006_Crest_SCREEN_05.mov`
-- `006_Crest_SCREEN_06.mov`
+- `006_Crest_STAGE_MASK.mov`
 
 </details>
 
@@ -190,12 +135,7 @@
 Папка `007_Cake/`
 
 - `007_Cake_WALLS.mov`
-- `007_Cake_SCREEN_01.mov`
-- `007_Cake_SCREEN_02.mov`
-- `007_Cake_SCREEN_03.mov`
-- `007_Cake_SCREEN_04.mov`
-- `007_Cake_SCREEN_05.mov`
-- `007_Cake_SCREEN_06.mov`
+- `007_Cake_STAGE_MASK.mov`
 
 </details>
 
@@ -205,12 +145,7 @@
 Папка `008_Intro_01/`
 
 - `008_Intro_01_WALLS.mov`
-- `008_Intro_01_SCREEN_01.mov`
-- `008_Intro_01_SCREEN_02.mov`
-- `008_Intro_01_SCREEN_03.mov`
-- `008_Intro_01_SCREEN_04.mov`
-- `008_Intro_01_SCREEN_05.mov`
-- `008_Intro_01_SCREEN_06.mov`
+- `008_Intro_01_STAGE_MASK.mov`
 
 </details>
 
@@ -220,12 +155,7 @@
 Папка `009_Intro_02/`
 
 - `009_Intro_02_WALLS.mov`
-- `009_Intro_02_SCREEN_01.mov`
-- `009_Intro_02_SCREEN_02.mov`
-- `009_Intro_02_SCREEN_03.mov`
-- `009_Intro_02_SCREEN_04.mov`
-- `009_Intro_02_SCREEN_05.mov`
-- `009_Intro_02_SCREEN_06.mov`
+- `009_Intro_02_STAGE_MASK.mov`
 
 </details>
 
@@ -235,12 +165,7 @@
 Папка `010_Irina/`
 
 - `010_Irina_WALLS.mov`
-- `010_Irina_SCREEN_01.mov`
-- `010_Irina_SCREEN_02.mov`
-- `010_Irina_SCREEN_03.mov`
-- `010_Irina_SCREEN_04.mov`
-- `010_Irina_SCREEN_05.mov`
-- `010_Irina_SCREEN_06.mov`
+- `010_Irina_STAGE_MASK.mov`
 
 </details>
 
@@ -250,12 +175,7 @@
 Папка `011_Course_01_LOOP/`
 
 - `011_Course_01_WALLS_LOOP.mov`
-- `011_Course_01_SCREEN_01_LOOP.mov`
-- `011_Course_01_SCREEN_02_LOOP.mov`
-- `011_Course_01_SCREEN_03_LOOP.mov`
-- `011_Course_01_SCREEN_04_LOOP.mov`
-- `011_Course_01_SCREEN_05_LOOP.mov`
-- `011_Course_01_SCREEN_06_LOOP.mov`
+- `011_Course_01_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -265,12 +185,7 @@
 Папка `011_Course_02_LOOP/`
 
 - `011_Course_02_WALLS_LOOP.mov`
-- `011_Course_02_SCREEN_01_LOOP.mov`
-- `011_Course_02_SCREEN_02_LOOP.mov`
-- `011_Course_02_SCREEN_03_LOOP.mov`
-- `011_Course_02_SCREEN_04_LOOP.mov`
-- `011_Course_02_SCREEN_05_LOOP.mov`
-- `011_Course_02_SCREEN_06_LOOP.mov`
+- `011_Course_02_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -280,12 +195,7 @@
 Папка `011_Course_03_LOOP/`
 
 - `011_Course_03_WALLS_LOOP.mov`
-- `011_Course_03_SCREEN_01_LOOP.mov`
-- `011_Course_03_SCREEN_02_LOOP.mov`
-- `011_Course_03_SCREEN_03_LOOP.mov`
-- `011_Course_03_SCREEN_04_LOOP.mov`
-- `011_Course_03_SCREEN_05_LOOP.mov`
-- `011_Course_03_SCREEN_06_LOOP.mov`
+- `011_Course_03_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -295,12 +205,7 @@
 Папка `011_Course_04_LOOP/`
 
 - `011_Course_04_WALLS_LOOP.mov`
-- `011_Course_04_SCREEN_01_LOOP.mov`
-- `011_Course_04_SCREEN_02_LOOP.mov`
-- `011_Course_04_SCREEN_03_LOOP.mov`
-- `011_Course_04_SCREEN_04_LOOP.mov`
-- `011_Course_04_SCREEN_05_LOOP.mov`
-- `011_Course_04_SCREEN_06_LOOP.mov`
+- `011_Course_04_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -310,12 +215,7 @@
 Папка `011_Course_05_LOOP/`
 
 - `011_Course_05_WALLS_LOOP.mov`
-- `011_Course_05_SCREEN_01_LOOP.mov`
-- `011_Course_05_SCREEN_02_LOOP.mov`
-- `011_Course_05_SCREEN_03_LOOP.mov`
-- `011_Course_05_SCREEN_04_LOOP.mov`
-- `011_Course_05_SCREEN_05_LOOP.mov`
-- `011_Course_05_SCREEN_06_LOOP.mov`
+- `011_Course_05_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -325,12 +225,7 @@
 Папка `011_Course_06_LOOP/`
 
 - `011_Course_06_WALLS_LOOP.mov`
-- `011_Course_06_SCREEN_01_LOOP.mov`
-- `011_Course_06_SCREEN_02_LOOP.mov`
-- `011_Course_06_SCREEN_03_LOOP.mov`
-- `011_Course_06_SCREEN_04_LOOP.mov`
-- `011_Course_06_SCREEN_05_LOOP.mov`
-- `011_Course_06_SCREEN_06_LOOP.mov`
+- `011_Course_06_STAGE_MASK_LOOP.mov`
 
 </details>
 
@@ -359,12 +254,7 @@
 
 Папка `014_Stage_Slideshow/`
 
-- `014_Stage_Slideshow_SCREEN_01.mov`
-- `014_Stage_Slideshow_SCREEN_02.mov`
-- `014_Stage_Slideshow_SCREEN_03.mov`
-- `014_Stage_Slideshow_SCREEN_04.mov`
-- `014_Stage_Slideshow_SCREEN_05.mov`
-- `014_Stage_Slideshow_SCREEN_06.mov`
+- `014_Stage_Slideshow_STAGE_MASK.mov`
 
 </details>
 
