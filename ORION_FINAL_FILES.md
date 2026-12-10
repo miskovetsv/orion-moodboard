@@ -65,6 +65,21 @@
 </details>
 
 <details>
+<summary><strong>003 · Ургант · Фоновая заставка для презентации</strong></summary>
+
+Папка `003_Urgant_Presentation/`
+
+- `003_Urgant_Presentation_WALLS.mov`
+- `003_Urgant_Presentation_SCREEN_01.mov`
+- `003_Urgant_Presentation_SCREEN_02.mov`
+- `003_Urgant_Presentation_SCREEN_03.mov`
+- `003_Urgant_Presentation_SCREEN_04.mov`
+- `003_Urgant_Presentation_SCREEN_05.mov`
+- `003_Urgant_Presentation_SCREEN_06.mov`
+
+</details>
+
+<details>
 <summary><strong>003 · Ургант · Заставка 2</strong></summary>
 
 Папка `003_Urgant_Opener_02/`
