@@ -335,11 +335,13 @@
 </details>
 
 <details>
-<summary><strong>012 · Логотип на альфа-канале</strong></summary>
+<summary><strong>012 · Логотипы на альфа-канале · 3 версии</strong></summary>
 
 Папка `012_Logo_Alpha/`
 
-- `012_Logo_Alpha_ALPHA.mov`
+- Версия 1 – `012_Logo_Alpha_01_ALPHA.mov`
+- Версия 2 – `012_Logo_Alpha_02_ALPHA.mov`
+- Версия 3 – `012_Logo_Alpha_03_ALPHA.mov`
 
 </details>
 
