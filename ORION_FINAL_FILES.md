@@ -65,6 +65,21 @@
 </details>
 
 <details>
+<summary><strong>003 · Ургант · Заставка 2 «Дождь»</strong></summary>
+
+Папка `003_Urgant_Rain/`
+
+- `003_Urgant_Rain_WALLS.mov`
+- `003_Urgant_Rain_SCREEN_01.mov`
+- `003_Urgant_Rain_SCREEN_02.mov`
+- `003_Urgant_Rain_SCREEN_03.mov`
+- `003_Urgant_Rain_SCREEN_04.mov`
+- `003_Urgant_Rain_SCREEN_05.mov`
+- `003_Urgant_Rain_SCREEN_06.mov`
+
+</details>
+
+<details>
 <summary><strong>003 · Ургант · «Могли прийти, но не пришли»</strong></summary>
 
 Папка `003_Urgant_Mogli_Priyti/`
