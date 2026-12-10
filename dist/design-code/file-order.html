@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Имена финальных файлов · Orion Hall</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; --ink: #292621; --muted: #62574e; --accent: #784b32; --line: #dfd6cc; }
+    body { margin: 0; color: var(--ink); background: #fbf8f4; font: 16px/1.55 Manrope, system-ui, sans-serif; }
+    main { max-width: 62rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
+    a { color: var(--accent); text-underline-offset: .17em; }
+    h1 { margin: 1.15rem 0 .45rem; line-height: 1.13; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 .55rem; }
+    p { margin: 0 0 .75rem; }
+    .rules { color: var(--muted); max-width: 49rem; }
+    .search { margin: 1.4rem 0 1.1rem; }
+    .search label { display: block; font-weight: 650; margin-bottom: .35rem; }
+    input { width: min(100%, 30rem); padding: .65rem .8rem; border: 1px solid #aa9785; border-radius: .4rem; background: #fff; font: inherit; }
+    details { border-top: 1px solid var(--line); background: #fff; }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; display: grid; grid-template-columns: 2.8rem 1fr auto; align-items: baseline; gap: .45rem; padding: .62rem .75rem; font-weight: 630; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--accent); }
+    details[open] summary::after { content: "−"; }
+    .num, code { font: .9em/1.5 ui-monospace, Consolas, monospace; }
+    .num { color: var(--accent); font-weight: 650; }
+    code { overflow-wrap: anywhere; }
+    .detail { padding: .15rem .75rem .7rem; }
+    .entry { display: flex; align-items: center; justify-content: space-between; gap: .5rem; border-top: 1px solid #efe9e2; padding: .34rem 0; }
+    .copy { flex: 0 0 auto; border: 1px solid #cdbba9; border-radius: .3rem; padding: .25rem .4rem; background: #fff; color: var(--accent); font: inherit; font-size: .73rem; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./index.html">Мудборд Orion Hall</a>
+    <h1>Имена финальных файлов</h1>
+    <div class="rules">
+      <p>У каждого ролика своя папка. Начинайте название папки и каждого файла с трёхзначного номера позиции. Используйте латиницу, цифры и подчёркивания.</p>
+      <p>Для полного комплекта на зал сдаём один файл на три стены (<code>WALLS</code>) и шесть файлов на сцену (<code>SCREEN_01</code> – <code>SCREEN_06</code>, слева направо из зала). Если в ТЗ указаны отдельные поверхности, сдаём только их.</p>
+      <p>Ставьте <code>_IN</code>, <code>_LOOP</code> или <code>_OUT</code> в конце имени, если есть отдельный вход, луп или выход. Для замены добавляйте версию перед расширением, например <code>_LOOP_v2.mov</code>.</p>
+    </div>
+    <div class="search" hidden>
+      <label for="find">Найти ролик по номеру или названию</label>
+      <input id="find" type="search" autocomplete="off">
+    </div>
+    <h2>Оглавление</h2>
+    <p class="rules">001–011 идут по нумерации проекта. Части и варианты внутри одной позиции имеют общий номер и разные имена папок. 012–016 – рабочие номера для дополнительных форматов.</p>
+    <div id="list">
+        <details id="001_stair_wall">
+          <summary><span class="num">001</span><span>Видео на лестницу</span></summary>
+          <div class="detail">
+            <div class="entry"><code>001_Stair_Wall/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>001_Stair_Wall_STAIR.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="002_guest_welcome">
+          <summary><span class="num">002</span><span>Заставка на встречу гостей</span></summary>
+          <div class="detail">
+            <div class="entry"><code>002_Guest_Welcome/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>002_Guest_Welcome_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="003_urgant_main">
+          <summary><span class="num">003</span><span>Ургант · основная заставка</span></summary>
+          <div class="detail">
+            <div class="entry"><code>003_Urgant_Main/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="003_urgant_main_loop">
+          <summary><span class="num">003</span><span>Ургант · фоновый луп</span></summary>
+          <div class="detail">
+            <div class="entry"><code>003_Urgant_Main_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Main_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="003_urgant_mogli_priyti">
+          <summary><span class="num">003</span><span>Ургант · «Могли прийти, но не пришли»</span></summary>
+          <div class="detail">
+            <div class="entry"><code>003_Urgant_Mogli_Priyti/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>003_Urgant_Mogli_Priyti_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="004_background_01_loop">
+          <summary><span class="num">004</span><span>Фоновая заставка №1</span></summary>
+          <div class="detail">
+            <div class="entry"><code>004_Background_01_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_01_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="004_background_02_loop">
+          <summary><span class="num">004</span><span>Фоновая заставка №2</span></summary>
+          <div class="detail">
+            <div class="entry"><code>004_Background_02_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>004_Background_02_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="005_yakuty_part_01">
+          <summary><span class="num">005</span><span>Номер «Якуты» · часть 1</span></summary>
+          <div class="detail">
+            <div class="entry"><code>005_Yakuty_Part_01/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_01_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="005_yakuty_part_02_loop">
+          <summary><span class="num">005</span><span>Номер «Якуты» · часть 2</span></summary>
+          <div class="detail">
+            <div class="entry"><code>005_Yakuty_Part_02_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>005_Yakuty_Part_02_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="006_crest">
+          <summary><span class="num">006</span><span>Заставка с гербом · фон, презентация и логотип</span></summary>
+          <div class="detail">
+            <div class="entry"><code>006_Crest/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>006_Crest_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>006_Crest_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="007_cake">
+          <summary><span class="num">007</span><span>Заставка на вынос торта</span></summary>
+          <div class="detail">
+            <div class="entry"><code>007_Cake/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>007_Cake_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>007_Cake_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="008_intro_01">
+          <summary><span class="num">008</span><span>Интро 1</span></summary>
+          <div class="detail">
+            <div class="entry"><code>008_Intro_01/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>008_Intro_01_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="009_intro_02">
+          <summary><span class="num">009</span><span>Интро 2</span></summary>
+          <div class="detail">
+            <div class="entry"><code>009_Intro_02/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>009_Intro_02_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="010_irina">
+          <summary><span class="num">010</span><span>Номер Ирины</span></summary>
+          <div class="detail">
+            <div class="entry"><code>010_Irina/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>010_Irina_WALLS.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>010_Irina_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_01_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 1</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_01_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_01_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_02_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 2</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_02_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_02_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_03_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 3</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_03_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_03_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_04_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 4</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_04_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_04_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_05_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 5</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_05_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_05_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="011_course_06_loop">
+          <summary><span class="num">011</span><span>Вынос курсов · курс 6</span></summary>
+          <div class="detail">
+            <div class="entry"><code>011_Course_06_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_WALLS_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_01_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_02_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_03_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_04_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_05_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>011_Course_06_SCREEN_06_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="012_logo_alpha">
+          <summary><span class="num">012</span><span>Логотип на альфа-канале</span></summary>
+          <div class="detail">
+            <div class="entry"><code>012_Logo_Alpha/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>012_Logo_Alpha_ALPHA.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="013_ceiling_loop">
+          <summary><span class="num">013</span><span>Луп на потолочный экран</span></summary>
+          <div class="detail">
+            <div class="entry"><code>013_Ceiling_LOOP/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>013_Ceiling_CEILING_LOOP.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="014_stage_slideshow">
+          <summary><span class="num">014</span><span>Фотослайд-шоу на экраны сцены</span></summary>
+          <div class="detail">
+            <div class="entry"><code>014_Stage_Slideshow/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_01.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_02.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_03.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_04.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_05.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+            <div class="entry"><code>014_Stage_Slideshow_SCREEN_06.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="015_congratulations_01">
+          <summary><span class="num">015</span><span>Видеопоздравления · ролик 1</span></summary>
+          <div class="detail">
+            <div class="entry"><code>015_Congratulations_01/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>015_Congratulations_01_PLAYBACK.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="015_congratulations_02">
+          <summary><span class="num">015</span><span>Видеопоздравления · ролик 2</span></summary>
+          <div class="detail">
+            <div class="entry"><code>015_Congratulations_02/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>015_Congratulations_02_PLAYBACK.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="015_congratulations_03">
+          <summary><span class="num">015</span><span>Видеопоздравления · ролик 3</span></summary>
+          <div class="detail">
+            <div class="entry"><code>015_Congratulations_03/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+            <div class="entry"><code>015_Congratulations_03_PLAYBACK.mov</code><button type="button" class="copy" aria-label="Скопировать имя файла">Копировать</button></div>
+
+          </div>
+        </details>
+
+        <details id="016_urgant_photos">
+          <summary><span class="num">016</span><span>Фото для блока Урганта</span></summary>
+          <div class="detail">
+            <div class="entry"><code>016_Urgant_Photos/</code><button type="button" class="copy" aria-label="Скопировать имя папки">Копировать</button></div>
+
+            <p>Статичные файлы называйте <code>016_Urgant_Photos_001.png</code>, <code>016_Urgant_Photos_002.jpg</code> и далее по порядку показа.</p>
+          </div>
+        </details></div>
+    <p id="empty" hidden>По этому запросу ничего не нашлось.</p>
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script>
+    const search = document.querySelector(".search");
+    const find = document.querySelector("#find");
+    const entries = Array.from(document.querySelectorAll("details"));
+    search.hidden = false;
+    find.addEventListener("input", () => {
+      const query = find.value.trim().toLowerCase();
+      for (const entry of entries) entry.hidden = !entry.textContent.toLowerCase().includes(query);
+      document.querySelector("#empty").hidden = entries.some(entry => !entry.hidden);
+    });
+    document.querySelector("#list").addEventListener("click", async event => {
+      const button = event.target.closest(".copy");
+      if (!button) return;
+      const name = button.previousElementSibling;
+      const status = document.querySelector("#status");
+      try {
+        await navigator.clipboard.writeText(name.textContent);
+        status.textContent = "Скопировано: " + name.textContent;
+        button.textContent = "Готово";
+        setTimeout(() => { button.textContent = "Копировать"; }, 1200);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(name);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = "Имя выделено. Скопируйте его с клавиатуры.";
+      }
+    });
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  </script>
+</body>
+</html>
