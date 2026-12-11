@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вынос торта · ТЗ · Orion Hall</title>
+  <link rel="stylesheet" href="course-brief.css">
+  <style>
+    .cake-brief .ref-videos{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .cake-brief .ref-videos video{display:block;width:100%;height:auto;max-height:380px;aspect-ratio:9/16;object-fit:contain;background:#0d0b09;border:1px solid var(--stroke);border-radius:8px}
+    .cake-brief .ref-videos h3{line-height:1.26;margin:10px 0 4px}
+    .cake-brief .frame-copy{display:grid;align-content:center;min-height:130px;text-align:center;padding:18px}
+    .cake-brief .frame-copy strong{font-family:VariantHouse,system-ui,sans-serif;font-size:clamp(21px,4vw,36px);line-height:1.2;color:var(--accent)}
+    .cake-brief .frame-copy p{margin:8px 0 0}
+    .cake-brief .sources li{margin:8px 0}
+    .cake-brief code{overflow-wrap:anywhere}
+    @media(max-width:620px){.cake-brief .ref-videos{grid-template-columns:1fr}.cake-brief .ref-videos video{max-height:340px}}
+  </style>
+</head>
+<body class="cake-brief">
+<header><nav class="shell" aria-label="Проект"><a href="courses-tz.html">ORION HALL / ТЗ</a><a href="file-order.html">Финальные файлы</a></nav></header>
+<main>
+  <h1>Вынос торта</h1>
+  <p class="muted">Позиция 007 · Ориентир 1:30 · Стены и сцена</p>
+  <p class="summary">На тёмном фоне звёзды соединяются и собираются в солнце. Вспышка в его центре открывает логотип Геннадия. От солнца расходятся золотые волны, свет проходит через зал и стихает к финальной фразе благодарности.</p>
+  <nav class="toc" aria-label="Оглавление">
+    <a href="#edit">Что сделать</a><a href="#demo">Референсы</a><a href="#assets">Футажи и материалы</a><a href="#tech">Технические требования</a>
+  </nav>
+
+  <section id="edit">
+    <h2>Что сделать</h2>
+    <p>Созвездие – люди. Солнце – энергия общего дела. Логотип появляется в центре этой энергии, а каждая вспышка напоминает об отдельной встрече, эмоции или истории. Вынос торта – кульминация и момент благодарности.</p>
+    <ol class="steps">
+      <li><strong>00:00–00:17 · Созвездие</strong><p>На почти чёрном фоне по очереди загораются звёзды разных размеров и яркости. Они медленно сближаются, между ними проступают тонкие линии. На самой широкой стене читается рисунок созвездия целиком. На боковых стенах и LED отдельные звёзды продолжают рисунок.</p></li>
+      <li><strong>00:17–00:34 · Сборка солнца</strong><p>Связи переходят в общий направленный поток. Он стягивается к центру широкой стены и собирается в светящуюся сферу. Солнце начинает вращаться, по краю нарастает тёплая золотая корона. На боковых стенах видны дуги и частицы, которые уходят к центру. На сцене – мягкие световые импульсы в том же ритме.</p></li>
+      <li><strong>00:34–00:53 · Вспышка и логотип</strong><p>Сфера набирает яркость, затем даёт одну выраженную вспышку. Из её центра проявляется исходный логотип Геннадия. Сохранить форму знака, добавить объём и свет по граням. Дать логотипу несколько секунд на чистом фоне. Титр «ВКУС ЖИЗНИ» и подпись «Свет. Энергия. Люди. Истории.» появляются после того, как знак уже прочитан.</p></li>
+      <li><strong>00:53–01:13 · Волны по залу</strong><p>Солнце продолжает вращаться. Из центра расходятся несколько волн золотых частиц. Часть вспышек крупнее и держится дольше, часть мелькает на разных расстояниях. Волна пересекает стыки, проходит по боковым стенам и подхватывается на сцене. На каждом экране свой фрагмент движения.</p></li>
+      <li><strong>01:13–01:30 · Вынос торта</strong><p>Ритм успокаивается. На центральной стене проявляется фраза «Спасибо за историю, которую мы создаём вместе». Свет на стенах и сцене остаётся мягким, чтобы сохранить внимание на выходе с тортом. Удержать финальную композицию до конца.</p></li>
+    </ol>
+    <div class="grid" aria-label="Титры">
+      <div class="box frame-copy"><strong>ВКУС ЖИЗНИ</strong><p>Свет. Энергия. Люди. Истории.</p></div>
+      <div class="box frame-copy"><strong>Спасибо за историю, которую мы создаём вместе</strong></div>
+    </div>
+    <p class="cue"><strong>Синхронизация.</strong> Таймкоды рабочие. Вспышку и финальную фразу привязать к музыке и моменту выноса после сверки с режиссурой. Если выход сдвинется, оставить чистую финальную отбивку для удержания.</p>
+  </section>
+
+  <section id="demo">
+    <h2>Видеореференсы по сценам</h2>
+    <div class="refs ref-videos">
+      <figure><video controls playsinline preload="none" poster="assets/cake-tz/stars.webp" aria-label="Созвездие из светящихся точек"><source src="assets/cake-tz/stars.mp4" type="video/mp4"></video><h3>Созвездие</h3><figcaption>Светящиеся узлы, тонкие связи и сборка рисунка. Для нашей сцены разнести звёзды по ширине стены.</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="assets/cake-tz/sun.webp" aria-label="Золотая корона вокруг солнца"><source src="assets/cake-tz/sun.mp4" type="video/mp4"></video><h3>Солнце и корона</h3><figcaption>Золотая пыль по краю сферы и выразительный силуэт. В нашей сцене центр раскрывается вспышкой.</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="assets/cake-tz/burst.webp" aria-label="Разлёт золотых вспышек"><source src="assets/cake-tz/burst.mp4" type="video/mp4"></video><h3>Разлёт энергии</h3><figcaption>Разный размер вспышек и глубина движения. Развернуть потоки вдоль стен и связать их со сценой.</figcaption></figure>
+    </div>
+    <p class="muted">Вертикальные клипы показывают характер движения и света. Композицию собираем заново под развёртку Orion Hall.</p>
+  </section>
+
+  <section id="assets">
+    <h2>Футажи и материалы</h2>
+    <h3>Подборка Envato</h3>
+    <ul class="sources">
+      <li><a href="https://elements.envato.com/depiction-of-the-constellation-cassiopeia-animatio-SM6ZN6S">Constellation Connects Dots and Stars</a> – посмотреть, как точки соединяются линиями. Рисунок созвездия собрать под нашу стену.</li>
+      <li><a href="https://elements.envato.com/consciousness-of-the-magical-s-DCDE9RU">Energetic Abstract Particle Sphere</a> – 4K-референс вращения, короны и орбиты частиц для сборки солнца.</li>
+      <li><a href="https://elements.envato.com/spectrum-particles-03-EJ24FY3">Golden Particle Burst Reveal</a> – 4K-основа для одной короткой вспышки в момент раскрытия логотипа.</li>
+      <li><a href="https://elements.envato.com/abstract-black-background-with-golden-flowing-wave-R8VYCLJ">Elegant Golden Light Waves</a> – горизонтальное движение для продолжения волны на боковых стенах и сцене.</li>
+    </ul>
+    <h3>Что нужно для сборки</h3>
+    <ul class="sources">
+      <li>Оригинал логотипа Геннадия с прозрачностью или вектором. Геометрию и пропорции знака сохранить.</li>
+      <li>Музыкальный трек или монтажный ориентир и точка выхода торта. До согласования можно собрать первый проход по рабочим таймкодам.</li>
+      <li>Палитра – почти чёрный фон, тёплое золото, бело-золотой пик вспышки. Держать титры и логотип читаемыми. Исключить строб и последовательность частых полноэкранных вспышек.</li>
+    </ul>
+  </section>
+
+  <section id="tech">
+    <h2>Технические требования</h2>
+    <div class="grid">
+      <div class="box"><h3>Три стены</h3><p>Сначала собрать основную композицию на самой широкой стене. На боковых продублировать и дополнить фон, дуги и частицы, подогнав направление и скорость на стыках. Солнце, логотип и основные титры держать на центральной стене.</p></div>
+      <div class="box"><h3>Шесть экранов сцены</h3><p>Подхватить свет со стен с небольшим сдвигом по времени в направлении волны. На экранах собрать отдельные фрагменты потока по общей маске. Соединить их в одном синхронном мастере сцены.</p></div>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Мастер</th><th>Растр</th><th>Формат</th><th>Имя файла</th></tr></thead>
+        <tbody>
+          <tr><td>Три стены</td><td>11 444 × 848</td><td>MOV HAP, 25 fps</td><td><code>007_Cake_WALLS.mov</code></td></tr>
+          <tr><td>Сцена, общая маска</td><td>2 304 × 1 216</td><td>MOV DXV3, 25 fps</td><td><code>007_Cake_STAGE_MASK.mov</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Оба мастера – прогрессивная развёртка, квадратный пиксель, одинаковые старт и длительность. Сложить их в <code>007_Cake/</code>. Для первого просмотра достаточно одного прохода с раскладкой зала, чтобы проверить стыки, направление волны и читаемость титров.</p>
+    <div class="schemes">
+      <figure><img src="assets/courses-tz/wall.webp" loading="lazy" alt="Развёртка трёх стен Orion Hall"><figcaption>Развёртка трёх стен</figcaption></figure>
+      <figure><img src="assets/courses-tz/stage.webp" loading="lazy" alt="Общая маска шести сценических экранов Orion Hall"><figcaption>Маска сценических LED</figcaption></figure>
+    </div>
+    <p><a href="https://drive.google.com/file/d/1VGdWHzip2E3hsvHAUO51Uxnf97IGKRbx/view">Маска стен 1:1</a> · <a href="https://drive.google.com/file/d/1pgd3JFDkntx-ehRhiFYlylyAS5-lufl1/view">Маска сцены</a> · <a href="https://drive.google.com/file/d/1_1_oyaNakfnpifMT0BoGKsU8TFtlpk6S/view">Схема сцены</a> · <a href="https://docs.google.com/document/d/1buAqSsT0Qv54XbfyidxWIJqs3y7941POg-jSJtb2m0Q/edit">Техкарта Orion</a></p>
+  </section>
+</main>
+</body>
+</html>
