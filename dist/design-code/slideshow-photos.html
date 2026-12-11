@@ -1,0 +1,1871 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Фото для слайд-шоу · Orion Hall</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #151311;
+      --panel: #211d19;
+      --border: #473a31;
+      --text: #f5ede4;
+      --muted: #cbbbaa;
+      --accent: #edbe8d;
+      --matte: #0e0d0c;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 20px; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    main {
+      width: min(1512px, 100%);
+      margin-inline: auto;
+      padding: clamp(18px, 3.1vw, 46px);
+    }
+    header { padding-block: 12px 30px; border-bottom: 1px solid var(--border); }
+    .project { margin: 0 0 7px; color: var(--accent); font-size: .89rem; }
+    h1 { margin: 0; font-size: clamp(29px, 4vw, 54px); line-height: 1.12; letter-spacing: -.035em; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    nav a, .source {
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 11px;
+      text-decoration: none;
+      font-size: .88rem;
+    }
+    a:hover, button:hover { border-color: var(--accent); }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    section { margin-block: 30px 52px; }
+    .section-heading {
+      display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center;
+      justify-content: space-between; margin-bottom: 13px;
+    }
+    h2 { margin: 0; font-size: clamp(20px, 2.45vw, 34px); line-height: 1.2; letter-spacing: -.023em; }
+    .count { margin-left: .4em; color: var(--muted); font-size: .56em; font-weight: 500; white-space: nowrap; }
+    .source { color: var(--accent); }
+    .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(7px, 1vw, 14px); }
+    .card {
+      color: inherit; background: var(--panel); border: 1px solid var(--border);
+      padding: 0; border-radius: 7px; min-width: 0; overflow: hidden;
+      cursor: zoom-in; text-align: left;
+    }
+    .photo { display: block; position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: var(--matte); }
+    .photo img {
+      display: block; position: absolute; width: 400%; height: 400%;
+      max-width: none; left: calc(var(--x) * -100%); top: calc(var(--y) * -100%);
+    }
+    .file-name {
+      display: block; padding: 8px 10px; white-space: nowrap; overflow: hidden;
+      text-overflow: ellipsis; color: var(--muted);
+      font: .78rem/1.25 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    dialog {
+      width: min(720px, calc(100vw - 28px)); max-width: none;
+      background: var(--panel); color: var(--text); border: 1px solid var(--border);
+      border-radius: 11px; padding: 0; overflow: clip;
+    }
+    dialog::backdrop { background: rgb(0 0 0 / 82%); }
+    .viewer-head, .viewer-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px; }
+    .viewer-head .file-name { font-size: .88rem; padding: 3px; }
+    .viewer-frame { max-width: min(100%, 92vh); margin-inline: auto; }
+    .control {
+      border: 1px solid var(--border); background: var(--panel); color: var(--text);
+      border-radius: 5px; cursor: pointer; min-width: 37px; min-height: 36px;
+      padding-inline: 9px; font: inherit;
+    }
+    .control:disabled { opacity: .38; cursor: default; }
+    #position { color: var(--muted); font-variant-numeric: tabular-nums; }
+    @media (max-width: 690px) {
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-heading { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="project">Orion Hall</p>
+      <h1>Фото для слайд-шоу</h1>
+      <nav aria-label="Подборки">
+        <a href="#main-picks">Основная подборка · 96</a>
+        <a href="#supplemental-picks">Дополнительная подборка · 90</a>
+        <a href="#new-picks">Новая подборка · 150</a>
+      </nav>
+    </header>
+        <section id="main-picks" aria-labelledby="main-picks-title">
+      <div class="section-heading">
+        <h2 id="main-picks-title">Основная подборка <span class="count">96 фото</span></h2>
+        <a class="source" href="https://disk.yandex.ru/d/MVwhHx47n3lPzw" target="_blank" rel="noopener">Оригиналы на Яндекс.Диске</a>
+      </div>
+      <div class="gallery">
+        <button class="card" type="button" data-name="01_S1_N0006.jpg" title="01_S1_N0006.jpg" aria-label="Открыть 01_S1_N0006.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">01_S1_N0006.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="01_S2_N0015.jpg" title="01_S2_N0015.jpg" aria-label="Открыть 01_S2_N0015.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">01_S2_N0015.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="01_S3_N0012.jpg" title="01_S3_N0012.jpg" aria-label="Открыть 01_S3_N0012.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">01_S3_N0012.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="01_S4_N0008.jpg" title="01_S4_N0008.jpg" aria-label="Открыть 01_S4_N0008.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">01_S4_N0008.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="01_S5_N0021.jpg" title="01_S5_N0021.jpg" aria-label="Открыть 01_S5_N0021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">01_S5_N0021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="01_S6_F0065.jpg" title="01_S6_F0065.jpg" aria-label="Открыть 01_S6_F0065.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">01_S6_F0065.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S1_N0119.jpg" title="02_S1_N0119.jpg" aria-label="Открыть 02_S1_N0119.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">02_S1_N0119.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S2_N0136.jpg" title="02_S2_N0136.jpg" aria-label="Открыть 02_S2_N0136.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">02_S2_N0136.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S3_F0083.jpg" title="02_S3_F0083.jpg" aria-label="Открыть 02_S3_F0083.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">02_S3_F0083.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S4_N0127.jpg" title="02_S4_N0127.jpg" aria-label="Открыть 02_S4_N0127.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">02_S4_N0127.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S5_N0173.jpg" title="02_S5_N0173.jpg" aria-label="Открыть 02_S5_N0173.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">02_S5_N0173.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_S6_N0128.jpg" title="02_S6_N0128.jpg" aria-label="Открыть 02_S6_N0128.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">02_S6_N0128.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S1_N0167.jpg" title="03_S1_N0167.jpg" aria-label="Открыть 03_S1_N0167.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">03_S1_N0167.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S2_N0098.jpg" title="03_S2_N0098.jpg" aria-label="Открыть 03_S2_N0098.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">03_S2_N0098.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S3_N0194.jpg" title="03_S3_N0194.jpg" aria-label="Открыть 03_S3_N0194.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">03_S3_N0194.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S4_N0319.jpg" title="03_S4_N0319.jpg" aria-label="Открыть 03_S4_N0319.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">03_S4_N0319.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S5_N0346.jpg" title="03_S5_N0346.jpg" aria-label="Открыть 03_S5_N0346.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">03_S5_N0346.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_S6_N0190.jpg" title="03_S6_N0190.jpg" aria-label="Открыть 03_S6_N0190.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">03_S6_N0190.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S1_N0105.jpg" title="04_S1_N0105.jpg" aria-label="Открыть 04_S1_N0105.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">04_S1_N0105.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S2_N0297.jpg" title="04_S2_N0297.jpg" aria-label="Открыть 04_S2_N0297.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">04_S2_N0297.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S3_F0404.jpg" title="04_S3_F0404.jpg" aria-label="Открыть 04_S3_F0404.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">04_S3_F0404.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S4_F0399.jpg" title="04_S4_F0399.jpg" aria-label="Открыть 04_S4_F0399.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">04_S4_F0399.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S5_F0415.jpg" title="04_S5_F0415.jpg" aria-label="Открыть 04_S5_F0415.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">04_S5_F0415.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_S6_N0308.jpg" title="04_S6_N0308.jpg" aria-label="Открыть 04_S6_N0308.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">04_S6_N0308.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S1_N0022.jpg" title="05_S1_N0022.jpg" aria-label="Открыть 05_S1_N0022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">05_S1_N0022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S2_N0046.jpg" title="05_S2_N0046.jpg" aria-label="Открыть 05_S2_N0046.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">05_S2_N0046.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S3_N0087.jpg" title="05_S3_N0087.jpg" aria-label="Открыть 05_S3_N0087.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">05_S3_N0087.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S4_N0394.jpg" title="05_S4_N0394.jpg" aria-label="Открыть 05_S4_N0394.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">05_S4_N0394.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S5_N0433.jpg" title="05_S5_N0433.jpg" aria-label="Открыть 05_S5_N0433.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">05_S5_N0433.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_S6_N0390.jpg" title="05_S6_N0390.jpg" aria-label="Открыть 05_S6_N0390.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">05_S6_N0390.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S1_F0192.jpg" title="06_S1_F0192.jpg" aria-label="Открыть 06_S1_F0192.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">06_S1_F0192.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S2_N0253.jpg" title="06_S2_N0253.jpg" aria-label="Открыть 06_S2_N0253.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">06_S2_N0253.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S3_N0257.jpg" title="06_S3_N0257.jpg" aria-label="Открыть 06_S3_N0257.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">06_S3_N0257.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S4_N0579.jpg" title="06_S4_N0579.jpg" aria-label="Открыть 06_S4_N0579.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">06_S4_N0579.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S5_N0384.jpg" title="06_S5_N0384.jpg" aria-label="Открыть 06_S5_N0384.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">06_S5_N0384.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_S6_N0252.jpg" title="06_S6_N0252.jpg" aria-label="Открыть 06_S6_N0252.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">06_S6_N0252.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S1_N0372.jpg" title="07_S1_N0372.jpg" aria-label="Открыть 07_S1_N0372.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">07_S1_N0372.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S2_N0377.jpg" title="07_S2_N0377.jpg" aria-label="Открыть 07_S2_N0377.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">07_S2_N0377.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S3_F0358.jpg" title="07_S3_F0358.jpg" aria-label="Открыть 07_S3_F0358.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">07_S3_F0358.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S4_F0411.jpg" title="07_S4_F0411.jpg" aria-label="Открыть 07_S4_F0411.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">07_S4_F0411.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S5_F0410.jpg" title="07_S5_F0410.jpg" aria-label="Открыть 07_S5_F0410.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">07_S5_F0410.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_S6_F0373.jpg" title="07_S6_F0373.jpg" aria-label="Открыть 07_S6_F0373.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">07_S6_F0373.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S1_N0835.jpg" title="08_S1_N0835.jpg" aria-label="Открыть 08_S1_N0835.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">08_S1_N0835.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S2_N0837.jpg" title="08_S2_N0837.jpg" aria-label="Открыть 08_S2_N0837.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">08_S2_N0837.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S3_N0833.jpg" title="08_S3_N0833.jpg" aria-label="Открыть 08_S3_N0833.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">08_S3_N0833.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S4_N0920.jpg" title="08_S4_N0920.jpg" aria-label="Открыть 08_S4_N0920.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">08_S4_N0920.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S5_N0917.jpg" title="08_S5_N0917.jpg" aria-label="Открыть 08_S5_N0917.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">08_S5_N0917.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_S6_N0831.jpg" title="08_S6_N0831.jpg" aria-label="Открыть 08_S6_N0831.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">08_S6_N0831.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S1_N0676.jpg" title="09_S1_N0676.jpg" aria-label="Открыть 09_S1_N0676.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">09_S1_N0676.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S2_N0492.jpg" title="09_S2_N0492.jpg" aria-label="Открыть 09_S2_N0492.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">09_S2_N0492.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S3_N0682.jpg" title="09_S3_N0682.jpg" aria-label="Открыть 09_S3_N0682.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">09_S3_N0682.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S4_N0841.jpg" title="09_S4_N0841.jpg" aria-label="Открыть 09_S4_N0841.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">09_S4_N0841.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S5_N0855.jpg" title="09_S5_N0855.jpg" aria-label="Открыть 09_S5_N0855.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">09_S5_N0855.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_S6_N0850.jpg" title="09_S6_N0850.jpg" aria-label="Открыть 09_S6_N0850.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">09_S6_N0850.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S1_N0927.jpg" title="10_S1_N0927.jpg" aria-label="Открыть 10_S1_N0927.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">10_S1_N0927.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S2_N0931.jpg" title="10_S2_N0931.jpg" aria-label="Открыть 10_S2_N0931.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">10_S2_N0931.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S3_N0940.jpg" title="10_S3_N0940.jpg" aria-label="Открыть 10_S3_N0940.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">10_S3_N0940.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S4_N0948.jpg" title="10_S4_N0948.jpg" aria-label="Открыть 10_S4_N0948.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">10_S4_N0948.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S5_N0951.jpg" title="10_S5_N0951.jpg" aria-label="Открыть 10_S5_N0951.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">10_S5_N0951.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_S6_N0959.jpg" title="10_S6_N0959.jpg" aria-label="Открыть 10_S6_N0959.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">10_S6_N0959.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S1_F0503.jpg" title="11_S1_F0503.jpg" aria-label="Открыть 11_S1_F0503.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">11_S1_F0503.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S2_F0436.jpg" title="11_S2_F0436.jpg" aria-label="Открыть 11_S2_F0436.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">11_S2_F0436.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S3_F0565.jpg" title="11_S3_F0565.jpg" aria-label="Открыть 11_S3_F0565.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">11_S3_F0565.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S4_N0650.jpg" title="11_S4_N0650.jpg" aria-label="Открыть 11_S4_N0650.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">11_S4_N0650.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S5_F0725.jpg" title="11_S5_F0725.jpg" aria-label="Открыть 11_S5_F0725.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">11_S5_F0725.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_S6_F1073.jpg" title="11_S6_F1073.jpg" aria-label="Открыть 11_S6_F1073.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">11_S6_F1073.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S1_N0826.jpg" title="12_S1_N0826.jpg" aria-label="Открыть 12_S1_N0826.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">12_S1_N0826.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S2_N0825.jpg" title="12_S2_N0825.jpg" aria-label="Открыть 12_S2_N0825.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">12_S2_N0825.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S3_N0820.jpg" title="12_S3_N0820.jpg" aria-label="Открыть 12_S3_N0820.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">12_S3_N0820.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S4_N0902.jpg" title="12_S4_N0902.jpg" aria-label="Открыть 12_S4_N0902.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">12_S4_N0902.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S5_N0906.jpg" title="12_S5_N0906.jpg" aria-label="Открыть 12_S5_N0906.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">12_S5_N0906.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_S6_N0976.jpg" title="12_S6_N0976.jpg" aria-label="Открыть 12_S6_N0976.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">12_S6_N0976.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S1_N0439.jpg" title="13_S1_N0439.jpg" aria-label="Открыть 13_S1_N0439.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">13_S1_N0439.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S2_N0548.jpg" title="13_S2_N0548.jpg" aria-label="Открыть 13_S2_N0548.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">13_S2_N0548.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S3_N0543.jpg" title="13_S3_N0543.jpg" aria-label="Открыть 13_S3_N0543.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">13_S3_N0543.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S4_N0704.jpg" title="13_S4_N0704.jpg" aria-label="Открыть 13_S4_N0704.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">13_S4_N0704.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S5_N0703.jpg" title="13_S5_N0703.jpg" aria-label="Открыть 13_S5_N0703.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">13_S5_N0703.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_S6_N0529.jpg" title="13_S6_N0529.jpg" aria-label="Открыть 13_S6_N0529.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">13_S6_N0529.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S1_F0911.jpg" title="14_S1_F0911.jpg" aria-label="Открыть 14_S1_F0911.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">14_S1_F0911.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S2_N0937.jpg" title="14_S2_N0937.jpg" aria-label="Открыть 14_S2_N0937.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">14_S2_N0937.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S3_N0950.jpg" title="14_S3_N0950.jpg" aria-label="Открыть 14_S3_N0950.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">14_S3_N0950.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S4_F0913.jpg" title="14_S4_F0913.jpg" aria-label="Открыть 14_S4_F0913.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">14_S4_F0913.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S5_N0910.jpg" title="14_S5_N0910.jpg" aria-label="Открыть 14_S5_N0910.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">14_S5_N0910.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_S6_F1034.jpg" title="14_S6_F1034.jpg" aria-label="Открыть 14_S6_F1034.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">14_S6_F1034.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S1_F1170.jpg" title="15_S1_F1170.jpg" aria-label="Открыть 15_S1_F1170.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">15_S1_F1170.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S2_F1089.jpg" title="15_S2_F1089.jpg" aria-label="Открыть 15_S2_F1089.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">15_S2_F1089.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S3_F1106.jpg" title="15_S3_F1106.jpg" aria-label="Открыть 15_S3_F1106.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">15_S3_F1106.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S4_F1161.jpg" title="15_S4_F1161.jpg" aria-label="Открыть 15_S4_F1161.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">15_S4_F1161.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S5_F1163.jpg" title="15_S5_F1163.jpg" aria-label="Открыть 15_S5_F1163.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">15_S5_F1163.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_S6_F1150.jpg" title="15_S6_F1150.jpg" aria-label="Открыть 15_S6_F1150.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">15_S6_F1150.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S1_N0914.jpg" title="16_S1_N0914.jpg" aria-label="Открыть 16_S1_N0914.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">16_S1_N0914.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S2_N0665.jpg" title="16_S2_N0665.jpg" aria-label="Открыть 16_S2_N0665.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">16_S2_N0665.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S3_N0747.jpg" title="16_S3_N0747.jpg" aria-label="Открыть 16_S3_N0747.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">16_S3_N0747.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S4_N0808.jpg" title="16_S4_N0808.jpg" aria-label="Открыть 16_S4_N0808.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">16_S4_N0808.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S5_N0829.jpg" title="16_S5_N0829.jpg" aria-label="Открыть 16_S5_N0829.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">16_S5_N0829.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_S6_N0912.jpg" title="16_S6_N0912.jpg" aria-label="Открыть 16_S6_N0912.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/main-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">16_S6_N0912.jpg</span>
+        </button>
+      </div>
+    </section>
+    <section id="supplemental-picks" aria-labelledby="supplemental-picks-title">
+      <div class="section-heading">
+        <h2 id="supplemental-picks-title">Дополнительная подборка <span class="count">90 фото</span></h2>
+        <a class="source" href="https://disk.yandex.ru/d/MVwhHx47n3lPzw" target="_blank" rel="noopener">Оригиналы на Яндекс.Диске</a>
+      </div>
+      <div class="gallery">
+        <button class="card" type="button" data-name="01_2019_F0016.jpg" title="01_2019_F0016.jpg" aria-label="Открыть 01_2019_F0016.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">01_2019_F0016.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="02_2019_F0033.jpg" title="02_2019_F0033.jpg" aria-label="Открыть 02_2019_F0033.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">02_2019_F0033.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="03_2019_F0040.jpg" title="03_2019_F0040.jpg" aria-label="Открыть 03_2019_F0040.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">03_2019_F0040.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="04_2019_F0047.jpg" title="04_2019_F0047.jpg" aria-label="Открыть 04_2019_F0047.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">04_2019_F0047.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="05_2019_F0054.jpg" title="05_2019_F0054.jpg" aria-label="Открыть 05_2019_F0054.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">05_2019_F0054.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="06_2019_F0068.jpg" title="06_2019_F0068.jpg" aria-label="Открыть 06_2019_F0068.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">06_2019_F0068.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="07_2019_F0076.jpg" title="07_2019_F0076.jpg" aria-label="Открыть 07_2019_F0076.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">07_2019_F0076.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="08_2019_F0081.jpg" title="08_2019_F0081.jpg" aria-label="Открыть 08_2019_F0081.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">08_2019_F0081.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="09_2020_F0093.jpg" title="09_2020_F0093.jpg" aria-label="Открыть 09_2020_F0093.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">09_2020_F0093.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="10_2020_F0096.jpg" title="10_2020_F0096.jpg" aria-label="Открыть 10_2020_F0096.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">10_2020_F0096.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="11_2020_F0097.jpg" title="11_2020_F0097.jpg" aria-label="Открыть 11_2020_F0097.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">11_2020_F0097.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="12_2021_F0142.jpg" title="12_2021_F0142.jpg" aria-label="Открыть 12_2021_F0142.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">12_2021_F0142.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="13_2021_F0165.jpg" title="13_2021_F0165.jpg" aria-label="Открыть 13_2021_F0165.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">13_2021_F0165.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="14_2021_F0168.jpg" title="14_2021_F0168.jpg" aria-label="Открыть 14_2021_F0168.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">14_2021_F0168.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="15_2021_F0208.jpg" title="15_2021_F0208.jpg" aria-label="Открыть 15_2021_F0208.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">15_2021_F0208.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="16_2021_F0234.jpg" title="16_2021_F0234.jpg" aria-label="Открыть 16_2021_F0234.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">16_2021_F0234.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="17_2022_F0256.jpg" title="17_2022_F0256.jpg" aria-label="Открыть 17_2022_F0256.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">17_2022_F0256.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="18_2022_F0271.jpg" title="18_2022_F0271.jpg" aria-label="Открыть 18_2022_F0271.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">18_2022_F0271.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="19_2022_F0291.jpg" title="19_2022_F0291.jpg" aria-label="Открыть 19_2022_F0291.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">19_2022_F0291.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="20_2022_F0331.jpg" title="20_2022_F0331.jpg" aria-label="Открыть 20_2022_F0331.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">20_2022_F0331.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="21_2022_F0336.jpg" title="21_2022_F0336.jpg" aria-label="Открыть 21_2022_F0336.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">21_2022_F0336.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="22_2022_F0340.jpg" title="22_2022_F0340.jpg" aria-label="Открыть 22_2022_F0340.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">22_2022_F0340.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="23_2023_F0364.jpg" title="23_2023_F0364.jpg" aria-label="Открыть 23_2023_F0364.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">23_2023_F0364.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="24_2023_F0381.jpg" title="24_2023_F0381.jpg" aria-label="Открыть 24_2023_F0381.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">24_2023_F0381.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="25_2023_F0385.jpg" title="25_2023_F0385.jpg" aria-label="Открыть 25_2023_F0385.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">25_2023_F0385.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="26_2023_F0401.jpg" title="26_2023_F0401.jpg" aria-label="Открыть 26_2023_F0401.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">26_2023_F0401.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="27_2023_F0405.jpg" title="27_2023_F0405.jpg" aria-label="Открыть 27_2023_F0405.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">27_2023_F0405.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="28_2023_F0406.jpg" title="28_2023_F0406.jpg" aria-label="Открыть 28_2023_F0406.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">28_2023_F0406.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="29_2023_F0423.jpg" title="29_2023_F0423.jpg" aria-label="Открыть 29_2023_F0423.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">29_2023_F0423.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="30_2023_F0425.jpg" title="30_2023_F0425.jpg" aria-label="Открыть 30_2023_F0425.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">30_2023_F0425.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="31_2023_F0433.jpg" title="31_2023_F0433.jpg" aria-label="Открыть 31_2023_F0433.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">31_2023_F0433.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="32_2023_F0435.jpg" title="32_2023_F0435.jpg" aria-label="Открыть 32_2023_F0435.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">32_2023_F0435.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="33_2023_F0438.jpg" title="33_2023_F0438.jpg" aria-label="Открыть 33_2023_F0438.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">33_2023_F0438.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="34_2023_F0442.jpg" title="34_2023_F0442.jpg" aria-label="Открыть 34_2023_F0442.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">34_2023_F0442.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="35_2023_F0446.jpg" title="35_2023_F0446.jpg" aria-label="Открыть 35_2023_F0446.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">35_2023_F0446.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="36_2023_F0473.jpg" title="36_2023_F0473.jpg" aria-label="Открыть 36_2023_F0473.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">36_2023_F0473.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="37_2023_F0502.jpg" title="37_2023_F0502.jpg" aria-label="Открыть 37_2023_F0502.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">37_2023_F0502.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="38_2023_F0513.jpg" title="38_2023_F0513.jpg" aria-label="Открыть 38_2023_F0513.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">38_2023_F0513.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="39_2023_F0519.jpg" title="39_2023_F0519.jpg" aria-label="Открыть 39_2023_F0519.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">39_2023_F0519.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="40_2024_F0568.jpg" title="40_2024_F0568.jpg" aria-label="Открыть 40_2024_F0568.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">40_2024_F0568.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="41_2024_F0580.jpg" title="41_2024_F0580.jpg" aria-label="Открыть 41_2024_F0580.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">41_2024_F0580.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="42_2024_F0594.jpg" title="42_2024_F0594.jpg" aria-label="Открыть 42_2024_F0594.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">42_2024_F0594.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="43_2024_F0603.jpg" title="43_2024_F0603.jpg" aria-label="Открыть 43_2024_F0603.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">43_2024_F0603.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="44_2024_F0631.jpg" title="44_2024_F0631.jpg" aria-label="Открыть 44_2024_F0631.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">44_2024_F0631.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="45_2024_F0634.jpg" title="45_2024_F0634.jpg" aria-label="Открыть 45_2024_F0634.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">45_2024_F0634.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="46_2024_F0661.jpg" title="46_2024_F0661.jpg" aria-label="Открыть 46_2024_F0661.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">46_2024_F0661.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="47_2025_F0712.jpg" title="47_2025_F0712.jpg" aria-label="Открыть 47_2025_F0712.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">47_2025_F0712.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="48_2025_F0723.jpg" title="48_2025_F0723.jpg" aria-label="Открыть 48_2025_F0723.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">48_2025_F0723.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="49_2025_F0745.jpg" title="49_2025_F0745.jpg" aria-label="Открыть 49_2025_F0745.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">49_2025_F0745.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="50_2025_F0752.jpg" title="50_2025_F0752.jpg" aria-label="Открыть 50_2025_F0752.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">50_2025_F0752.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="51_2025_F0755.jpg" title="51_2025_F0755.jpg" aria-label="Открыть 51_2025_F0755.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">51_2025_F0755.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="52_2025_F0760.jpg" title="52_2025_F0760.jpg" aria-label="Открыть 52_2025_F0760.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">52_2025_F0760.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="53_2025_F0781.jpg" title="53_2025_F0781.jpg" aria-label="Открыть 53_2025_F0781.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">53_2025_F0781.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="54_2025_F0792.jpg" title="54_2025_F0792.jpg" aria-label="Открыть 54_2025_F0792.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">54_2025_F0792.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="55_2025_F0804.jpg" title="55_2025_F0804.jpg" aria-label="Открыть 55_2025_F0804.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">55_2025_F0804.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="56_2025_F0819.jpg" title="56_2025_F0819.jpg" aria-label="Открыть 56_2025_F0819.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">56_2025_F0819.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="57_2025_F0834.jpg" title="57_2025_F0834.jpg" aria-label="Открыть 57_2025_F0834.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">57_2025_F0834.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="58_2025_F0879.jpg" title="58_2025_F0879.jpg" aria-label="Открыть 58_2025_F0879.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">58_2025_F0879.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="59_2025_F0883.jpg" title="59_2025_F0883.jpg" aria-label="Открыть 59_2025_F0883.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">59_2025_F0883.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="60_2025_F0898.jpg" title="60_2025_F0898.jpg" aria-label="Открыть 60_2025_F0898.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">60_2025_F0898.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="61_2025_F0902.jpg" title="61_2025_F0902.jpg" aria-label="Открыть 61_2025_F0902.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">61_2025_F0902.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="62_2025_F0906.jpg" title="62_2025_F0906.jpg" aria-label="Открыть 62_2025_F0906.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">62_2025_F0906.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="63_2025_F0914.jpg" title="63_2025_F0914.jpg" aria-label="Открыть 63_2025_F0914.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">63_2025_F0914.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="64_2025_F0921.jpg" title="64_2025_F0921.jpg" aria-label="Открыть 64_2025_F0921.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">64_2025_F0921.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="65_2025_F0925.jpg" title="65_2025_F0925.jpg" aria-label="Открыть 65_2025_F0925.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">65_2025_F0925.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="66_2025_F0945.jpg" title="66_2025_F0945.jpg" aria-label="Открыть 66_2025_F0945.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">66_2025_F0945.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="67_2025_F0950.jpg" title="67_2025_F0950.jpg" aria-label="Открыть 67_2025_F0950.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">67_2025_F0950.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="68_2025_F0980.jpg" title="68_2025_F0980.jpg" aria-label="Открыть 68_2025_F0980.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">68_2025_F0980.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="69_2025_F1019.jpg" title="69_2025_F1019.jpg" aria-label="Открыть 69_2025_F1019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">69_2025_F1019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="70_2025_F1053.jpg" title="70_2025_F1053.jpg" aria-label="Открыть 70_2025_F1053.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">70_2025_F1053.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="71_2026_F1082.jpg" title="71_2026_F1082.jpg" aria-label="Открыть 71_2026_F1082.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">71_2026_F1082.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="72_2026_F1104.jpg" title="72_2026_F1104.jpg" aria-label="Открыть 72_2026_F1104.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">72_2026_F1104.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="73_2026_F1105.jpg" title="73_2026_F1105.jpg" aria-label="Открыть 73_2026_F1105.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">73_2026_F1105.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="74_2026_F1108.jpg" title="74_2026_F1108.jpg" aria-label="Открыть 74_2026_F1108.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">74_2026_F1108.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="75_2026_F1117.jpg" title="75_2026_F1117.jpg" aria-label="Открыть 75_2026_F1117.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">75_2026_F1117.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="76_2026_F1128.jpg" title="76_2026_F1128.jpg" aria-label="Открыть 76_2026_F1128.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">76_2026_F1128.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="77_2026_F1129.jpg" title="77_2026_F1129.jpg" aria-label="Открыть 77_2026_F1129.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">77_2026_F1129.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="78_2026_F1134.jpg" title="78_2026_F1134.jpg" aria-label="Открыть 78_2026_F1134.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">78_2026_F1134.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="79_2026_F1136.jpg" title="79_2026_F1136.jpg" aria-label="Открыть 79_2026_F1136.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">79_2026_F1136.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="80_2026_F1144.jpg" title="80_2026_F1144.jpg" aria-label="Открыть 80_2026_F1144.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">80_2026_F1144.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="81_2026_F1145.jpg" title="81_2026_F1145.jpg" aria-label="Открыть 81_2026_F1145.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">81_2026_F1145.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="82_2026_F1146.jpg" title="82_2026_F1146.jpg" aria-label="Открыть 82_2026_F1146.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">82_2026_F1146.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="83_2026_F1159.jpg" title="83_2026_F1159.jpg" aria-label="Открыть 83_2026_F1159.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">83_2026_F1159.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="84_2026_F1162.jpg" title="84_2026_F1162.jpg" aria-label="Открыть 84_2026_F1162.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">84_2026_F1162.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="85_2026_F1167.jpg" title="85_2026_F1167.jpg" aria-label="Открыть 85_2026_F1167.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">85_2026_F1167.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="86_2026_F1181.jpg" title="86_2026_F1181.jpg" aria-label="Открыть 86_2026_F1181.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">86_2026_F1181.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="87_2026_F1182.jpg" title="87_2026_F1182.jpg" aria-label="Открыть 87_2026_F1182.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">87_2026_F1182.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="88_2026_F1188.jpg" title="88_2026_F1188.jpg" aria-label="Открыть 88_2026_F1188.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">88_2026_F1188.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="89_2026_F1199.jpg" title="89_2026_F1199.jpg" aria-label="Открыть 89_2026_F1199.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">89_2026_F1199.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="90_2026_F1206.jpg" title="90_2026_F1206.jpg" aria-label="Открыть 90_2026_F1206.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/supplemental-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">90_2026_F1206.jpg</span>
+        </button>
+      </div>
+    </section>
+    <section id="new-picks" aria-labelledby="new-picks-title">
+      <div class="section-heading">
+        <h2 id="new-picks-title">Новая подборка <span class="count">150 фото</span></h2>
+        <a class="source" href="https://disk.yandex.ru/d/V6C_bm86UQW9bQ" target="_blank" rel="noopener">Оригиналы на Яндекс.Диске</a>
+      </div>
+      <div class="gallery">
+        <button class="card" type="button" data-name="001_2017.jpg" title="001_2017.jpg" aria-label="Открыть 001_2017.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">001_2017.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="002_2018.jpg" title="002_2018.jpg" aria-label="Открыть 002_2018.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">002_2018.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="003_2018.jpg" title="003_2018.jpg" aria-label="Открыть 003_2018.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">003_2018.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="004_2018.jpg" title="004_2018.jpg" aria-label="Открыть 004_2018.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">004_2018.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="005_2018.jpg" title="005_2018.jpg" aria-label="Открыть 005_2018.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">005_2018.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="006_2018.jpg" title="006_2018.jpg" aria-label="Открыть 006_2018.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">006_2018.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="007_2019.jpg" title="007_2019.jpg" aria-label="Открыть 007_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">007_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="008_2019.jpg" title="008_2019.jpg" aria-label="Открыть 008_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">008_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="009_2019.jpg" title="009_2019.jpg" aria-label="Открыть 009_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">009_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="010_2019.jpg" title="010_2019.jpg" aria-label="Открыть 010_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">010_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="011_2019.jpg" title="011_2019.jpg" aria-label="Открыть 011_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">011_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="012_2019.jpg" title="012_2019.jpg" aria-label="Открыть 012_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">012_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="013_2019.jpg" title="013_2019.jpg" aria-label="Открыть 013_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">013_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="014_2019.jpg" title="014_2019.jpg" aria-label="Открыть 014_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">014_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="015_2019.jpg" title="015_2019.jpg" aria-label="Открыть 015_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">015_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="016_2019.jpg" title="016_2019.jpg" aria-label="Открыть 016_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-01.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">016_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="017_2019.jpg" title="017_2019.jpg" aria-label="Открыть 017_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">017_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="018_2019.jpg" title="018_2019.jpg" aria-label="Открыть 018_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">018_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="019_2019.jpg" title="019_2019.jpg" aria-label="Открыть 019_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">019_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="020_2019.jpg" title="020_2019.jpg" aria-label="Открыть 020_2019.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">020_2019.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="021_2020.jpg" title="021_2020.jpg" aria-label="Открыть 021_2020.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">021_2020.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="022_2020.jpg" title="022_2020.jpg" aria-label="Открыть 022_2020.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">022_2020.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="023_2020.jpg" title="023_2020.jpg" aria-label="Открыть 023_2020.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">023_2020.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="024_2020.jpg" title="024_2020.jpg" aria-label="Открыть 024_2020.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">024_2020.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="025_2020.jpg" title="025_2020.jpg" aria-label="Открыть 025_2020.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">025_2020.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="026_2021.jpg" title="026_2021.jpg" aria-label="Открыть 026_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">026_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="027_2021.jpg" title="027_2021.jpg" aria-label="Открыть 027_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">027_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="028_2021.jpg" title="028_2021.jpg" aria-label="Открыть 028_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">028_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="029_2021.jpg" title="029_2021.jpg" aria-label="Открыть 029_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">029_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="030_2021.jpg" title="030_2021.jpg" aria-label="Открыть 030_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">030_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="031_2021.jpg" title="031_2021.jpg" aria-label="Открыть 031_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">031_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="032_2021.jpg" title="032_2021.jpg" aria-label="Открыть 032_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-02.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">032_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="033_2021.jpg" title="033_2021.jpg" aria-label="Открыть 033_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">033_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="034_2021.jpg" title="034_2021.jpg" aria-label="Открыть 034_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">034_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="035_2021.jpg" title="035_2021.jpg" aria-label="Открыть 035_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">035_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="036_2021.jpg" title="036_2021.jpg" aria-label="Открыть 036_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">036_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="037_2021.jpg" title="037_2021.jpg" aria-label="Открыть 037_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">037_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="038_2021.jpg" title="038_2021.jpg" aria-label="Открыть 038_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">038_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="039_2021.jpg" title="039_2021.jpg" aria-label="Открыть 039_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">039_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="040_2021.jpg" title="040_2021.jpg" aria-label="Открыть 040_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">040_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="041_2021.jpg" title="041_2021.jpg" aria-label="Открыть 041_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">041_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="042_2021.jpg" title="042_2021.jpg" aria-label="Открыть 042_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">042_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="043_2021.jpg" title="043_2021.jpg" aria-label="Открыть 043_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">043_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="044_2021.jpg" title="044_2021.jpg" aria-label="Открыть 044_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">044_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="045_2021.jpg" title="045_2021.jpg" aria-label="Открыть 045_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">045_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="046_2021.jpg" title="046_2021.jpg" aria-label="Открыть 046_2021.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">046_2021.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="047_2022.jpg" title="047_2022.jpg" aria-label="Открыть 047_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">047_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="048_2022.jpg" title="048_2022.jpg" aria-label="Открыть 048_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-03.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">048_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="049_2022.jpg" title="049_2022.jpg" aria-label="Открыть 049_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">049_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="050_2022.jpg" title="050_2022.jpg" aria-label="Открыть 050_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">050_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="051_2022.jpg" title="051_2022.jpg" aria-label="Открыть 051_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">051_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="052_2022.jpg" title="052_2022.jpg" aria-label="Открыть 052_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">052_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="053_2022.jpg" title="053_2022.jpg" aria-label="Открыть 053_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">053_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="054_2022.jpg" title="054_2022.jpg" aria-label="Открыть 054_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">054_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="055_2022.jpg" title="055_2022.jpg" aria-label="Открыть 055_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">055_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="056_2022.jpg" title="056_2022.jpg" aria-label="Открыть 056_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">056_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="057_2022.jpg" title="057_2022.jpg" aria-label="Открыть 057_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">057_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="058_2022.jpg" title="058_2022.jpg" aria-label="Открыть 058_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">058_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="059_2022.jpg" title="059_2022.jpg" aria-label="Открыть 059_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">059_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="060_2022.jpg" title="060_2022.jpg" aria-label="Открыть 060_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">060_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="061_2022.jpg" title="061_2022.jpg" aria-label="Открыть 061_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">061_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="062_2022.jpg" title="062_2022.jpg" aria-label="Открыть 062_2022.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">062_2022.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="063_2023.jpg" title="063_2023.jpg" aria-label="Открыть 063_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">063_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="064_2023.jpg" title="064_2023.jpg" aria-label="Открыть 064_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-04.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">064_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="065_2023.jpg" title="065_2023.jpg" aria-label="Открыть 065_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">065_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="066_2023.jpg" title="066_2023.jpg" aria-label="Открыть 066_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">066_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="067_2023.jpg" title="067_2023.jpg" aria-label="Открыть 067_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">067_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="068_2023.jpg" title="068_2023.jpg" aria-label="Открыть 068_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">068_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="069_2023.jpg" title="069_2023.jpg" aria-label="Открыть 069_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">069_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="070_2023.jpg" title="070_2023.jpg" aria-label="Открыть 070_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">070_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="071_2023.jpg" title="071_2023.jpg" aria-label="Открыть 071_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">071_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="072_2023.jpg" title="072_2023.jpg" aria-label="Открыть 072_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">072_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="073_2023.jpg" title="073_2023.jpg" aria-label="Открыть 073_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">073_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="074_2023.jpg" title="074_2023.jpg" aria-label="Открыть 074_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">074_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="075_2023.jpg" title="075_2023.jpg" aria-label="Открыть 075_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">075_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="076_2023.jpg" title="076_2023.jpg" aria-label="Открыть 076_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">076_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="077_2023.jpg" title="077_2023.jpg" aria-label="Открыть 077_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">077_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="078_2023.jpg" title="078_2023.jpg" aria-label="Открыть 078_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">078_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="079_2023.jpg" title="079_2023.jpg" aria-label="Открыть 079_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">079_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="080_2023.jpg" title="080_2023.jpg" aria-label="Открыть 080_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-05.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">080_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="081_2023.jpg" title="081_2023.jpg" aria-label="Открыть 081_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">081_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="082_2023.jpg" title="082_2023.jpg" aria-label="Открыть 082_2023.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">082_2023.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="083_2024.jpg" title="083_2024.jpg" aria-label="Открыть 083_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">083_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="084_2024.jpg" title="084_2024.jpg" aria-label="Открыть 084_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">084_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="085_2024.jpg" title="085_2024.jpg" aria-label="Открыть 085_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">085_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="086_2024.jpg" title="086_2024.jpg" aria-label="Открыть 086_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">086_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="087_2024.jpg" title="087_2024.jpg" aria-label="Открыть 087_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">087_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="088_2024.jpg" title="088_2024.jpg" aria-label="Открыть 088_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">088_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="089_2024.jpg" title="089_2024.jpg" aria-label="Открыть 089_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">089_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="090_2024.jpg" title="090_2024.jpg" aria-label="Открыть 090_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">090_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="091_2024.jpg" title="091_2024.jpg" aria-label="Открыть 091_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">091_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="092_2024.jpg" title="092_2024.jpg" aria-label="Открыть 092_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">092_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="093_2024.jpg" title="093_2024.jpg" aria-label="Открыть 093_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">093_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="094_2024.jpg" title="094_2024.jpg" aria-label="Открыть 094_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">094_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="095_2024.jpg" title="095_2024.jpg" aria-label="Открыть 095_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">095_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="096_2024.jpg" title="096_2024.jpg" aria-label="Открыть 096_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-06.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">096_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="097_2024.jpg" title="097_2024.jpg" aria-label="Открыть 097_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">097_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="098_2024.jpg" title="098_2024.jpg" aria-label="Открыть 098_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">098_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="099_2024.jpg" title="099_2024.jpg" aria-label="Открыть 099_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">099_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="100_2024.jpg" title="100_2024.jpg" aria-label="Открыть 100_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">100_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="101_2024.jpg" title="101_2024.jpg" aria-label="Открыть 101_2024.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">101_2024.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="102_2025.jpg" title="102_2025.jpg" aria-label="Открыть 102_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">102_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="103_2025.jpg" title="103_2025.jpg" aria-label="Открыть 103_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">103_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="104_2025.jpg" title="104_2025.jpg" aria-label="Открыть 104_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">104_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="105_2025.jpg" title="105_2025.jpg" aria-label="Открыть 105_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">105_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="106_2025.jpg" title="106_2025.jpg" aria-label="Открыть 106_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">106_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="107_2025.jpg" title="107_2025.jpg" aria-label="Открыть 107_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">107_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="108_2025.jpg" title="108_2025.jpg" aria-label="Открыть 108_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">108_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="109_2025.jpg" title="109_2025.jpg" aria-label="Открыть 109_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">109_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="110_2025.jpg" title="110_2025.jpg" aria-label="Открыть 110_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">110_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="111_2025.jpg" title="111_2025.jpg" aria-label="Открыть 111_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">111_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="112_2025.jpg" title="112_2025.jpg" aria-label="Открыть 112_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-07.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">112_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="113_2025.jpg" title="113_2025.jpg" aria-label="Открыть 113_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">113_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="114_2025.jpg" title="114_2025.jpg" aria-label="Открыть 114_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">114_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="115_2025.jpg" title="115_2025.jpg" aria-label="Открыть 115_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">115_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="116_2025.jpg" title="116_2025.jpg" aria-label="Открыть 116_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">116_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="117_2025.jpg" title="117_2025.jpg" aria-label="Открыть 117_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">117_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="118_2025.jpg" title="118_2025.jpg" aria-label="Открыть 118_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">118_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="119_2025.jpg" title="119_2025.jpg" aria-label="Открыть 119_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">119_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="120_2025.jpg" title="120_2025.jpg" aria-label="Открыть 120_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">120_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="121_2025.jpg" title="121_2025.jpg" aria-label="Открыть 121_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">121_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="122_2025.jpg" title="122_2025.jpg" aria-label="Открыть 122_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">122_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="123_2025.jpg" title="123_2025.jpg" aria-label="Открыть 123_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">123_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="124_2025.jpg" title="124_2025.jpg" aria-label="Открыть 124_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">124_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="125_2025.jpg" title="125_2025.jpg" aria-label="Открыть 125_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">125_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="126_2025.jpg" title="126_2025.jpg" aria-label="Открыть 126_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">126_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="127_2025.jpg" title="127_2025.jpg" aria-label="Открыть 127_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">127_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="128_2025.jpg" title="128_2025.jpg" aria-label="Открыть 128_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-08.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">128_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="129_2025.jpg" title="129_2025.jpg" aria-label="Открыть 129_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">129_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="130_2025.jpg" title="130_2025.jpg" aria-label="Открыть 130_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">130_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="131_2025.jpg" title="131_2025.jpg" aria-label="Открыть 131_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">131_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="132_2025.jpg" title="132_2025.jpg" aria-label="Открыть 132_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">132_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="133_2025.jpg" title="133_2025.jpg" aria-label="Открыть 133_2025.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">133_2025.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="134_2026.jpg" title="134_2026.jpg" aria-label="Открыть 134_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">134_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="135_2026.jpg" title="135_2026.jpg" aria-label="Открыть 135_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:1"></span>
+          <span class="file-name">135_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="136_2026.jpg" title="136_2026.jpg" aria-label="Открыть 136_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:1"></span>
+          <span class="file-name">136_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="137_2026.jpg" title="137_2026.jpg" aria-label="Открыть 137_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:2"></span>
+          <span class="file-name">137_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="138_2026.jpg" title="138_2026.jpg" aria-label="Открыть 138_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:2"></span>
+          <span class="file-name">138_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="139_2026.jpg" title="139_2026.jpg" aria-label="Открыть 139_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:2"></span>
+          <span class="file-name">139_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="140_2026.jpg" title="140_2026.jpg" aria-label="Открыть 140_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:2"></span>
+          <span class="file-name">140_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="141_2026.jpg" title="141_2026.jpg" aria-label="Открыть 141_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:3"></span>
+          <span class="file-name">141_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="142_2026.jpg" title="142_2026.jpg" aria-label="Открыть 142_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:3"></span>
+          <span class="file-name">142_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="143_2026.jpg" title="143_2026.jpg" aria-label="Открыть 143_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:3"></span>
+          <span class="file-name">143_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="144_2026.jpg" title="144_2026.jpg" aria-label="Открыть 144_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-09.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:3"></span>
+          <span class="file-name">144_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="145_2026.jpg" title="145_2026.jpg" aria-label="Открыть 145_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:0"></span>
+          <span class="file-name">145_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="146_2026.jpg" title="146_2026.jpg" aria-label="Открыть 146_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:0"></span>
+          <span class="file-name">146_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="147_2026.jpg" title="147_2026.jpg" aria-label="Открыть 147_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:2;--y:0"></span>
+          <span class="file-name">147_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="148_2026.jpg" title="148_2026.jpg" aria-label="Открыть 148_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:3;--y:0"></span>
+          <span class="file-name">148_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="149_2026.jpg" title="149_2026.jpg" aria-label="Открыть 149_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:0;--y:1"></span>
+          <span class="file-name">149_2026.jpg</span>
+        </button>
+        <button class="card" type="button" data-name="150_2026.jpg" title="150_2026.jpg" aria-label="Открыть 150_2026.jpg">
+          <span class="photo"><img src="assets/slideshow-photos/new-picks-10.webp" width="2048" height="1536"
+               loading="lazy" decoding="async" alt="" style="--x:1;--y:1"></span>
+          <span class="file-name">150_2026.jpg</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="viewer" aria-labelledby="selected-name">
+    <div class="viewer-head">
+      <span class="file-name" id="selected-name"></span>
+      <button class="control" id="close" type="button" aria-label="Закрыть" autofocus>×</button>
+    </div>
+    <div class="viewer-frame">
+      <span class="photo"><img id="enlarged" alt="" width="2048" height="1536"></span>
+    </div>
+    <div class="viewer-controls">
+      <button class="control" id="previous" type="button" aria-label="Предыдущее фото">←</button>
+      <span id="position" aria-live="polite"></span>
+      <button class="control" id="next" type="button" aria-label="Следующее фото">→</button>
+    </div>
+  </dialog>
+  <script>
+    const viewer = document.querySelector('#viewer');
+    const enlarged = document.querySelector('#enlarged');
+    const selectedName = document.querySelector('#selected-name');
+    const position = document.querySelector('#position');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    let photos = [];
+    let current = 0;
+
+    function display(index) {
+      if (index < 0 || index >= photos.length) return;
+      current = index;
+      const card = photos[current];
+      const thumb = card.querySelector('img');
+      enlarged.src = thumb.src;
+      enlarged.alt = card.dataset.name;
+      enlarged.style.cssText = thumb.style.cssText;
+      selectedName.textContent = card.dataset.name;
+      position.textContent = `${current + 1} из ${photos.length}`;
+      previous.disabled = current === 0;
+      next.disabled = current === photos.length - 1;
+    }
+
+    document.querySelectorAll('.gallery').forEach(gallery => {
+      gallery.addEventListener('click', event => {
+        const card = event.target.closest('.card');
+        if (!card) return;
+        photos = Array.from(gallery.querySelectorAll('.card'));
+        display(photos.indexOf(card));
+        viewer.showModal();
+      });
+    });
+    document.querySelector('#close').addEventListener('click', () => viewer.close());
+    previous.addEventListener('click', () => display(current - 1));
+    next.addEventListener('click', () => display(current + 1));
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') display(current - 1);
+      if (event.key === 'ArrowRight') display(current + 1);
+    });
+  </script>
+</body>
+</html>
