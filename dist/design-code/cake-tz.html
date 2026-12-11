@@ -13,6 +13,14 @@
     .cake-brief .frame-copy strong{font-family:VariantHouse,system-ui,sans-serif;font-size:clamp(21px,4vw,36px);line-height:1.2;color:var(--accent)}
     .cake-brief .frame-copy p{margin:8px 0 0}
     .cake-brief .sources li{margin:8px 0}
+    .cake-brief .shot{padding:9px;margin:12px 0}
+    .cake-brief .shot img{width:100%;height:auto;display:block;border-radius:4px}
+    .cake-brief .shot figcaption{padding:8px 6px 0}
+    .cake-brief .shot figcaption strong{font-size:17px;color:var(--accent)}
+    .cake-brief .shot figcaption p{margin:2px 0 0}
+    .cake-brief .stock ol{padding-left:24px}
+    .cake-brief .stock li small{display:block}
+    .cake-brief .stock small{font-size:14px}
     .cake-brief code{overflow-wrap:anywhere}
     @media(max-width:620px){.cake-brief .ref-videos{grid-template-columns:1fr}.cake-brief .ref-videos video{max-height:340px}}
   </style>
@@ -21,10 +29,10 @@
 <header><nav class="shell" aria-label="Проект"><a href="courses-tz.html">ORION HALL / ТЗ</a><a href="file-order.html">Финальные файлы</a></nav></header>
 <main>
   <h1>Вынос торта</h1>
-  <p class="muted">Позиция 007 · Ориентир 1:30 · Стены и сцена</p>
+  <p class="muted">Позиция 007 · 1:30 · Стены и сцена · Редакция 11 декабря 2026</p>
   <p class="summary">На тёмном фоне звёзды соединяются и собираются в солнце. Вспышка в его центре открывает логотип Геннадия. От солнца расходятся золотые волны, свет проходит через зал и стихает к финальной фразе благодарности.</p>
   <nav class="toc" aria-label="Оглавление">
-    <a href="#edit">Что сделать</a><a href="#demo">Референсы</a><a href="#assets">Футажи и материалы</a><a href="#tech">Технические требования</a>
+    <a href="#edit">Что сделать</a><a href="#storyboard">Раскадровка</a><a href="#demo">Видеореференсы</a><a href="#assets">Футажи и материалы</a><a href="#tech">Технические требования</a>
   </nav>
 
   <section id="edit">
@@ -33,17 +41,38 @@
     <ol class="steps">
       <li><strong>00:00–00:17 · Созвездие</strong><p>На почти чёрном фоне по очереди загораются звёзды разных размеров и яркости. Они медленно сближаются, между ними проступают тонкие линии. На самой широкой стене читается рисунок созвездия целиком. На боковых стенах и LED отдельные звёзды продолжают рисунок.</p></li>
       <li><strong>00:17–00:34 · Сборка солнца</strong><p>Связи переходят в общий направленный поток. Он стягивается к центру широкой стены и собирается в светящуюся сферу. Солнце начинает вращаться, по краю нарастает тёплая золотая корона. На боковых стенах видны дуги и частицы, которые уходят к центру. На сцене – мягкие световые импульсы в том же ритме.</p></li>
-      <li><strong>00:34–00:53 · Вспышка и логотип</strong><p>Сфера набирает яркость, затем даёт одну выраженную вспышку. Из её центра проявляется исходный логотип Геннадия. Сохранить форму знака, добавить объём и свет по граням. Дать логотипу несколько секунд на чистом фоне. Титр «ВКУС ЖИЗНИ» и подпись «Свет. Энергия. Люди. Истории.» появляются после того, как знак уже прочитан.</p></li>
+      <li><strong>00:34–00:53 · Вспышка и логотип</strong><p>Сфера набирает яркость, затем даёт одну выраженную вспышку. Из её центра проявляется исходный логотип Геннадия. Сохранить форму знака, добавить объём и свет по граням. Дать логотипу несколько секунд на чистом фоне. После раскрытия герба титр «ВКУС ЖИЗНИ» прорисовывается золотым светом по штрихам букв. Затем тем же приёмом появляется подпись «Свет. Энергия. Люди. Истории.».</p></li>
       <li><strong>00:53–01:13 · Волны по залу</strong><p>Солнце продолжает вращаться. Из центра расходятся несколько волн золотых частиц. Часть вспышек крупнее и держится дольше, часть мелькает на разных расстояниях. Волна пересекает стыки, проходит по боковым стенам и подхватывается на сцене. На каждом экране свой фрагмент движения.</p></li>
-      <li><strong>01:13–01:30 · Вынос торта</strong><p>Ритм успокаивается. На центральной стене проявляется фраза «Спасибо за историю, которую мы создаём вместе». Свет на стенах и сцене остаётся мягким, чтобы сохранить внимание на выходе с тортом. Удержать финальную композицию до конца.</p></li>
+      <li><strong>01:13–01:30 · Вынос торта</strong><p>Ритм успокаивается. На центральной стене по штрихам букв прорисовывается фраза «Спасибо за историю, которую мы создаём вместе». Свет на стенах и сцене остаётся мягким, чтобы сохранить внимание на выходе с тортом. Удержать финальную композицию до конца.</p></li>
     </ol>
     <div class="grid" aria-label="Титры">
       <div class="box frame-copy"><strong>ВКУС ЖИЗНИ</strong><p>Свет. Энергия. Люди. Истории.</p></div>
       <div class="box frame-copy"><strong>Спасибо за историю, которую мы создаём вместе</strong></div>
     </div>
+    <h3>Анимация титров и композиция</h3>
+    <ul class="sources">
+      <li><strong>00:44–00:47.</strong> Прорисовать «ВКУС ЖИЗНИ» слева направо по штрихам утверждённого шрифта. Ведущая точка на кончике штриха даёт короткую золотую искру. По завершении буква остаётся чёткой и неподвижной.</li>
+      <li><strong>00:47–00:50.</strong> Аналогичным движением вывести подпись «Свет. Энергия. Люди. Истории.». Искр меньше, яркость ниже. Положение строки фиксировано с первого кадра.</li>
+      <li><strong>01:14–01:20.</strong> «Спасибо за историю, которую мы создаём вместе» прорисовать двумя строками, с паузой между ними. Затем удержать целиком до 01:30. Сохранить чистый фон под фразой.</li>
+      <li>Искрение – на активных штрихах и в нескольких точках после прорисовки. Оставить внутренние просветы букв чистыми. Титры собрать отдельным управляемым слоем и запечь в мастер стен. Не менять начертание и пропорции шрифта при раскладке.</li>
+      <li>Блок с гербом и титрами держать внутри широкой стены. На первом тесте взять герб примерно в 65–70% высоты стены, заголовок в 22–26%, подпись в 8–10%. Сбалансировать блок по оптическому центру: герб слева, титр и подпись справа с заметным интервалом. Финальную фразу центрировать как отдельную композицию. Сценические LED поддерживают титры светом.</li>
+    </ul>
     <p class="cue"><strong>Синхронизация.</strong> Таймкоды рабочие. Вспышку и финальную фразу привязать к музыке и моменту выноса после сверки с режиссурой. Если выход сдвинется, оставить чистую финальную отбивку для удержания.</p>
   </section>
 
+<section id="storyboard"><h2>Раскадровка · 11 ключевых кадров</h2><p><a href="assets/cake-tz-v2/007_Cake_Review_2026-12-11.mp4">Открыть MP4 · просмотрочная версия от 11 декабря</a></p><p>В каждой карточке сверху три стены, снизу шесть LED по маске площадки. Это кадры текущего аниматика с исходным гербом. Таймкоды привязаны к версии 1:30.</p>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-03.webp" loading="lazy" alt="Звёзды загораются"><figcaption><strong>00:03 · Звёзды загораются</strong><p>По широкой стене начинают появляться отдельные точки. По бокам и на LED виден редкий дальний план.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-12.webp" loading="lazy" alt="Связи между звёздами"><figcaption><strong>00:12 · Связи между звёздами</strong><p>Линии проявляют рисунок в центре. На боковых стенах – звёзды и спокойное движение к центру.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-23.webp" loading="lazy" alt="Поток собирается"><figcaption><strong>00:23 · Поток собирается</strong><p>Частицы идут с краёв к центру. На сцене мелкие слои поддерживают общий ритм.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-31.webp" loading="lazy" alt="Солнце набирает энергию"><figcaption><strong>00:31 · Солнце набирает энергию</strong><p>Корона и золотая пыль читаются на широкой стене. Боковые поверхности сохраняют глубину и движение.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-35.webp" loading="lazy" alt="Вспышка в центре"><figcaption><strong>00:35 · Вспышка в центре</strong><p>Один световой пик локально в короне. Боковые стены подхватывают свет после центра.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-41.webp" loading="lazy" alt="Открывается герб"><figcaption><strong>00:41 · Открывается герб</strong><p>Форма исходного знака читается целиком. Сцена остаётся спокойнее центральной стены.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-47.webp" loading="lazy" alt="Прорисовываются титры"><figcaption><strong>00:47 · Прорисовываются титры</strong><p>Герб и заголовок выстроены в один блок. Подпись проявляется следом, искра движется по штрихам.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-57.webp" loading="lazy" alt="Свет расходится по залу"><figcaption><strong>00:57 · Свет расходится по залу</strong><p>На боковых стенах продолжается встречное движение от центра, на LED появляется следующая фаза волны.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-66.webp" loading="lazy" alt="Волна достигает краёв"><figcaption><strong>01:06 · Волна достигает краёв</strong><p>Свет проходит через крайние LED, крупные вспышки остаются редкими.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-77.webp" loading="lazy" alt="Появляется благодарность"><figcaption><strong>01:17 · Появляется благодарность</strong><p>Первая строка держится на центральной стене, вторая прорисовывается. Яркость на сцене снижается.</p></figcaption></figure>
+<figure class="box shot"><img src="assets/cake-tz-v2/frame-87.webp" loading="lazy" alt="Финальный кадр"><figcaption><strong>01:27 · Финальный кадр</strong><p>Фраза целиком читается на стене. На сцене и по бокам остаётся мягкое движение.</p></figcaption></figure>
+</section>
   <section id="demo">
     <h2>Видеореференсы по сценам</h2>
     <div class="refs ref-videos">
@@ -56,16 +85,39 @@
 
   <section id="assets">
     <h2>Футажи и материалы</h2>
-    <h3>Подборка Envato</h3>
-    <ul class="sources">
-      <li><a href="https://elements.envato.com/depiction-of-the-constellation-cassiopeia-animatio-SM6ZN6S">Constellation Connects Dots and Stars</a> – посмотреть, как точки соединяются линиями. Рисунок созвездия собрать под нашу стену.</li>
-      <li><a href="https://elements.envato.com/consciousness-of-the-magical-s-DCDE9RU">Energetic Abstract Particle Sphere</a> – 4K-референс вращения, короны и орбиты частиц для сборки солнца.</li>
-      <li><a href="https://elements.envato.com/spectrum-particles-03-EJ24FY3">Golden Particle Burst Reveal</a> – 4K-основа для одной короткой вспышки в момент раскрытия логотипа.</li>
-      <li><a href="https://elements.envato.com/abstract-black-background-with-golden-flowing-wave-R8VYCLJ">Elegant Golden Light Waves</a> – горизонтальное движение для продолжения волны на боковых стенах и сцене.</li>
-    </ul>
+<h3>20 футажей Envato</h3><p>По стилю держимся трёх видео выше. Берём тёмное поле звёзд, тонкую солнечную корону, мелкую золотую пыль и мягкий оптический свет. Крупные брызги и фейерверки исключить. Для первого прохода достаточно взять по одному варианту из каждого блока.</p><div class="grid stock">
+<div class="box"><h3>Звёздное поле и глубина</h3><ol start="1">
+<li><a href="https://elements.envato.com/deep-space-starfield-with-faint-nebula-clouds-and--L8KJUNQ">Сдержанное поле звёзд</a><small>Основной вариант тёмного дальнего плана.</small></li>
+<li><a href="https://elements.envato.com/space-360-view-stars-galaxies-nebulae-BXBWE7Z">Движение в глубине космоса</a><small>Ориентир по глубине и медленному параллаксу.</small></li>
+<li><a href="https://elements.envato.com/galaxies-rotate-in-the-universe-S84FRRV">Движение к светящемуся ядру</a><small>Ориентир по направлению потока к центру.</small></li>
+<li><a href="https://elements.envato.com/timelapse-of-the-milky-way-galaxy-moves-above-the--K9FW3EX">Съёмка Млечного Пути</a><small>Использовать тёмный участок неба, без горизонта.</small></li>
+<li><a href="https://elements.envato.com/fantastic-space-widescreen-PB4HSSW">Широкое поле мелких звёзд</a><small>Кандидат для боковых стен, убрать фиолетовый оттенок.</small></li>
+</ol></div>
+<div class="box"><h3>Солнце и корона</h3><ol start="6">
+<li><a href="https://elements.envato.com/total-solar-eclipse-black-background-6RPX92Q">Солнечная корона в затмении</a><small>Основной референс тонкого горячего края на чёрном.</small></li>
+<li><a href="https://elements.envato.com/realistic-full-solar-eclipse-phenomenon-that-moon--HWDJ5MT">Тёмная сфера и корональный свет</a><small>Подход к проявлению объёма через свет по контуру.</small></li>
+<li><a href="https://elements.envato.com/sun-9CGJD9Z">Медленно вращающееся солнце</a><small>Движение поверхности и дуг вокруг сферы.</small></li>
+<li><a href="https://elements.envato.com/blazing-celestial-orb-featuring-eruptive-arcs-and--3KGS7A9">Крупный план солнечных дуг</a><small>Отдельные дуги короны, использовать локально.</small></li>
+<li><a href="https://elements.envato.com/close-view-of-the-sun-with-powerful-solar-flares-BM4NUUV">Фактура солнечной плазмы</a><small>Текстурный слой для сферы, приглушить оранжевый.</small></li>
+</ol></div>
+<div class="box"><h3>Золотая пыль и оптические акценты</h3><ol start="11">
+<li><a href="https://elements.envato.com/dust-particles-close-up-floating-and-falling-on-bl-FMZ8HSK">Макросъёмка золотой пыли</a><small>Основной вариант для мелких искр и ближнего плана.</small></li>
+<li><a href="https://elements.envato.com/particles-009-VKSB2EE">Частицы в контровом свете</a><small>Редкий слой пыли, ориентир по разной резкости частиц.</small></li>
+<li><a href="https://elements.envato.com/abstract-smoke-rises-up-in-beautiful-swirls-on-a-b-TQWPQUW">Тонкая дымка</a><small>Добавить глубину за короной, тонировать в тёплое золото.</small></li>
+<li><a href="https://elements.envato.com/beautiful-abstract-backdrop-of-sparks-and-fire-TYU89ME">Живые тлеющие частицы</a><small>Взять отдельные мелкие частицы для штрихов текста.</small></li>
+<li><a href="https://elements.envato.com/lucent-vista-collection-quick-anamorphic-lens-flar-ABKXXCK">Тёплый анаморфный блик</a><small>Один тонкий проход света при раскрытии герба.</small></li>
+</ol></div>
+<div class="box"><h3>Боковые стены, сцена и финал</h3><ol start="16">
+<li><a href="https://elements.envato.com/lights-optical-lens-flares-overlay-shine-spotlight-4TTH4XM">Оптика для одного светового акцента</a><small>Тонкая световая полоска, сократить яркие цветные ореолы.</small></li>
+<li><a href="https://elements.envato.com/slow-motion-bokeh-surface-1-hd-6WP7LD5">Блики на тёмной воде</a><small>Медленная волна света для боковых стен и LED.</small></li>
+<li><a href="https://elements.envato.com/orange-fabric-flowing-on-black-background-slow-mot-VRTPPRC">Складки золотой ткани</a><small>Референс мягкой волны и перехода света по поверхности.</small></li>
+<li><a href="https://elements.envato.com/ink-in-water-colour-golden-glitter-paint-reacting--ANK2JE6">Текучее золото в макро</a><small>Размытый дальний слой финала.</small></li>
+<li><a href="https://app.envato.com/stock-video/d1c2c8b2-e651-4bcb-82d6-6a0305fd1960">Медленная волна на медной фактуре</a><small>Референс №06 из ТЗ с гербом. Повторить движение света в цвете проекта.</small></li>
+</ol></div>
+</div>
     <h3>Что нужно для сборки</h3>
     <ul class="sources">
-      <li>Оригинал логотипа Геннадия с прозрачностью или вектором. Геометрию и пропорции знака сохранить.</li>
+      <li><a href="https://drive.google.com/file/d/1Xa0gxpERASrD7yvSsCWG22SbppZrE9R0/view">Исходный герб Геннадия</a>. Геометрию знака и кончики лучей сохранить.</li>
       <li>Музыкальный трек или монтажный ориентир и точка выхода торта. До согласования можно собрать первый проход по рабочим таймкодам.</li>
       <li>Палитра – почти чёрный фон, тёплое золото, бело-золотой пик вспышки. Держать титры и логотип читаемыми. Исключить строб и последовательность частых полноэкранных вспышек.</li>
     </ul>
@@ -75,7 +127,7 @@
     <h2>Технические требования</h2>
     <div class="grid">
       <div class="box"><h3>Три стены</h3><p>Сначала собрать основную композицию на самой широкой стене. На боковых продублировать и дополнить фон, дуги и частицы, подогнав направление и скорость на стыках. Солнце, логотип и основные титры держать на центральной стене.</p></div>
-      <div class="box"><h3>Шесть экранов сцены</h3><p>Подхватить свет со стен с небольшим сдвигом по времени в направлении волны. На экранах собрать отдельные фрагменты потока по общей маске. Соединить их в одном синхронном мастере сцены.</p></div>
+      <div class="box"><h3>Шесть экранов сцены</h3><p>Подхватить свет со стен по порядку от внутренних LED №3 и №4 к №2 и №5, затем к №1 и №6. Внешние LED несут широкую волну, внутренние – короткий локальный импульс. Общая маска 2 304 × 1 216, шесть элементов слева направо. На узких LED держать крупный световой рисунок. Если фактура распадается при кадрировании, апскейлить исходник до раскладки.</p></div>
     </div>
     <div class="tablewrap">
       <table>
@@ -86,12 +138,13 @@
         </tbody>
       </table>
     </div>
+    <p>Раскладка LED в мастере слева направо: 640 × 1 024, 256 × 1 024, 256 × 1 216, 256 × 1 216, 256 × 1 024, 640 × 1 024. Экраны высотой 1 024 px центрировать по вертикали. Утром на площадке проверить стыки, круг солнца, пропорции герба, читаемость титров и скорость световой волны.</p>
     <p>Оба мастера – прогрессивная развёртка, квадратный пиксель, одинаковые старт и длительность. Сложить их в <code>007_Cake/</code>. Для первого просмотра достаточно одного прохода с раскладкой зала, чтобы проверить стыки, направление волны и читаемость титров.</p>
     <div class="schemes">
       <figure><img src="assets/courses-tz/wall.webp" loading="lazy" alt="Развёртка трёх стен Orion Hall"><figcaption>Развёртка трёх стен</figcaption></figure>
       <figure><img src="assets/courses-tz/stage.webp" loading="lazy" alt="Общая маска шести сценических экранов Orion Hall"><figcaption>Маска сценических LED</figcaption></figure>
     </div>
-    <p><a href="https://drive.google.com/file/d/1VGdWHzip2E3hsvHAUO51Uxnf97IGKRbx/view">Маска стен 1:1</a> · <a href="https://drive.google.com/file/d/1pgd3JFDkntx-ehRhiFYlylyAS5-lufl1/view">Маска сцены</a> · <a href="https://drive.google.com/file/d/1_1_oyaNakfnpifMT0BoGKsU8TFtlpk6S/view">Схема сцены</a> · <a href="https://docs.google.com/document/d/1buAqSsT0Qv54XbfyidxWIJqs3y7941POg-jSJtb2m0Q/edit">Техкарта Orion</a></p>
+    <p><a href="https://disk.yandex.ru/i/j4PG85r88ypTEQ">Маска стен 1:1</a> · <a href="https://disk.yandex.ru/i/CRlWEqeTQ0OzMw">Актуальная маска сцены 1:1</a> · <a href="https://drive.google.com/file/d/1_1_oyaNakfnpifMT0BoGKsU8TFtlpk6S/view">Схема сцены</a> · <a href="https://docs.google.com/document/d/1buAqSsT0Qv54XbfyidxWIJqs3y7941POg-jSJtb2m0Q/edit">Техкарта Orion</a></p>
   </section>
 </main>
 </body>
