@@ -1,0 +1,1028 @@
+{
+  "size": [
+    3840,
+    1200
+  ],
+  "faces": [
+    {
+      "id": 1,
+      "xy": [
+        [
+          0,
+          654.375
+        ],
+        [
+          37.5,
+          324.375
+        ],
+        [
+          577.5,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "xy": [
+        [
+          0,
+          654.375
+        ],
+        [
+          577.5,
+          0
+        ],
+        [
+          581.25,
+          1200
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "xy": [
+        [
+          581.25,
+          1200
+        ],
+        [
+          577.5,
+          0
+        ],
+        [
+          1621.875,
+          202.5
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "xy": [
+        [
+          581.25,
+          1200
+        ],
+        [
+          1621.875,
+          202.5
+        ],
+        [
+          1865.625,
+          911.25
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "xy": [
+        [
+          1865.625,
+          911.25
+        ],
+        [
+          1621.875,
+          202.5
+        ],
+        [
+          2321.25,
+          37.5
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "xy": [
+        [
+          1865.625,
+          911.25
+        ],
+        [
+          2321.25,
+          37.5
+        ],
+        [
+          2947.5,
+          1188.75
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "xy": [
+        [
+          2947.5,
+          1188.75
+        ],
+        [
+          2321.25,
+          37.5
+        ],
+        [
+          3105,
+          620.625
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "xy": [
+        [
+          3105,
+          620.625
+        ],
+        [
+          2321.25,
+          37.5
+        ],
+        [
+          3840,
+          256.875
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "xy": [
+        [
+          3105,
+          620.625
+        ],
+        [
+          3840,
+          256.875
+        ],
+        [
+          3840,
+          669.375
+        ]
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "05",
+      "title": {
+        "text": "СИЛА",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#c8ff01",
+        "center": [
+          2306.25,
+          558.75
+        ],
+        "width": 793.125,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2
+          ],
+          "source": "05_Boxing.png",
+          "x": -22.5,
+          "y": 11.25,
+          "width": 3243.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            3
+          ],
+          "source": "05_Boxing.png",
+          "x": -22.5,
+          "y": 11.25,
+          "width": 3243.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 20.625,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            4,
+            5
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            6,
+            7
+          ],
+          "source": "05_Boxing.png",
+          "x": 847.5,
+          "y": -375,
+          "width": 4743.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 1.875,
+          "tint": "shadow"
+        },
+        {
+          "faces": [
+            8,
+            9
+          ],
+          "source": "coal"
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1,
+            2,
+            3
+          ],
+          "source": "05_Boxing.png",
+          "x": -22.5,
+          "y": 11.25,
+          "width": 3243.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            4
+          ],
+          "source": "05_Boxing.png",
+          "x": -303.75,
+          "y": -101.25,
+          "width": 4050,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 7.5,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            8,
+            9
+          ],
+          "source": "06_Football.png",
+          "x": 1852.5,
+          "y": -421.875,
+          "width": 3618.75,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 0,
+          "tint": "shadow",
+          "pivot": [
+            2938.125,
+            301.875
+          ]
+        }
+      ],
+      "highlight": [
+        [
+          581.25,
+          1200
+        ],
+        [
+          1621.875,
+          202.5
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "title": {
+        "text": "СКОРОСТЬ",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#f5f6f7",
+        "center": [
+          1012.5,
+          446.25
+        ],
+        "width": 841.875,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2,
+            3
+          ],
+          "source": "05_Boxing.png",
+          "x": -22.5,
+          "y": 11.25,
+          "width": 3243.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            4
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            5,
+            6
+          ],
+          "source": "06_Football.png",
+          "x": 1503.75,
+          "y": 90,
+          "width": 1805.625,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 0,
+          "tint": "none",
+          "pivot": [
+            2045.4375,
+            451.125
+          ]
+        },
+        {
+          "faces": [
+            7,
+            8
+          ],
+          "source": "06_Football.png",
+          "x": 1503.75,
+          "y": 90,
+          "width": 1805.625,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 16.875,
+          "tint": "smoke",
+          "pivot": [
+            2045.4375,
+            451.125
+          ]
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "06_Football.png",
+          "x": 772.5,
+          "y": -202.5,
+          "width": 3768.75,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 18.75,
+          "tint": "ice",
+          "pivot": [
+            1903.125,
+            551.25
+          ]
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1,
+            2
+          ],
+          "source": "05_Boxing.png",
+          "x": -1185,
+          "y": -328.125,
+          "width": 4950,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 1.875,
+          "tint": "shadow"
+        },
+        {
+          "faces": [
+            3,
+            4
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source": "06_Football.png",
+          "x": 1503.75,
+          "y": 90,
+          "width": 1805.625,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 0,
+          "tint": "none",
+          "pivot": [
+            2045.4375,
+            451.125
+          ]
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "06_Football.png",
+          "x": 918.75,
+          "y": -217.5,
+          "width": 3356.25,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 22.5,
+          "tint": "ice",
+          "pivot": [
+            1925.625,
+            453.75
+          ]
+        }
+      ],
+      "highlight": [
+        [
+          577.5,
+          0
+        ],
+        [
+          581.25,
+          1200
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "title": {
+        "text": "ТОЧНОСТЬ",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#080a0c",
+        "center": [
+          2625,
+          386.25
+        ],
+        "width": 851.25,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2
+          ],
+          "source": "06_Football.png",
+          "x": -800.625,
+          "y": -423.75,
+          "width": 3600,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 5.625,
+          "tint": "shadow",
+          "pivot": [
+            279.375,
+            296.25
+          ]
+        },
+        {
+          "faces": [
+            3,
+            4
+          ],
+          "source": "07_Basketball.png",
+          "x": 183.75,
+          "y": 61.875,
+          "width": 2835,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source": "06_Football.png",
+          "x": 1503.75,
+          "y": 90,
+          "width": 1805.625,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 0,
+          "tint": "none",
+          "pivot": [
+            2045.4375,
+            451.125
+          ]
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "coal"
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1
+          ],
+          "source": "06_Football.png",
+          "x": -800.625,
+          "y": -423.75,
+          "width": 3600,
+          "lockAspect": true,
+          "rotationRadians": -0.16,
+          "blurPx": 5.625,
+          "tint": "shadow",
+          "pivot": [
+            279.375,
+            296.25
+          ]
+        },
+        {
+          "faces": [
+            2,
+            3,
+            4
+          ],
+          "source": "07_Basketball.png",
+          "x": 183.75,
+          "y": 61.875,
+          "width": 2835,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            5
+          ],
+          "source": "07_Basketball.png",
+          "x": 271.875,
+          "y": -281.25,
+          "width": 4143.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 15,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            6,
+            7,
+            8
+          ],
+          "source": "silver"
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "08_Running.png",
+          "x": 581.25,
+          "y": -491.25,
+          "width": 3900,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 1.875,
+          "tint": "shadow"
+        }
+      ],
+      "highlight": [
+        [
+          1865.625,
+          911.25
+        ],
+        [
+          2321.25,
+          37.5
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "title": {
+        "text": "ВЫНОСЛИВОСТЬ",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#c8ff01",
+        "center": [
+          847.5,
+          474.375
+        ],
+        "width": 1115.625,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2
+          ],
+          "source": "07_Basketball.png",
+          "x": -1061.25,
+          "y": -341.25,
+          "width": 3881.25,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 11.25,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            3,
+            4
+          ],
+          "source": "07_Basketball.png",
+          "x": 183.75,
+          "y": 61.875,
+          "width": 2835,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source": "08_Running.png",
+          "x": 1269.375,
+          "y": 0,
+          "width": 1995,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "08_Running.png",
+          "x": 69.375,
+          "y": -716.25,
+          "width": 4312.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 7.5,
+          "tint": "ice"
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1
+          ],
+          "source": "07_Basketball.png",
+          "x": -1342.5,
+          "y": -358.125,
+          "width": 3881.25,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            2,
+            3,
+            4
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source": "08_Running.png",
+          "x": 1269.375,
+          "y": 0,
+          "width": 1995,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "08_Running.png",
+          "x": 69.375,
+          "y": -716.25,
+          "width": 4312.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 16.875,
+          "tint": "ice"
+        }
+      ],
+      "highlight": [
+        [
+          1621.875,
+          202.5
+        ],
+        [
+          1865.625,
+          911.25
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "title": {
+        "text": "РЕАКЦИЯ",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#c8ff01",
+        "center": [
+          2443.125,
+          654.375
+        ],
+        "width": 787.5,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2,
+            3
+          ],
+          "source": "09_Tennis.png",
+          "x": -112.5,
+          "y": 37.5,
+          "width": 3562.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            4
+          ],
+          "source": "09_Tennis.png",
+          "x": -183.75,
+          "y": 16.875,
+          "width": 3375,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 15,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source": "08_Running.png",
+          "x": 1269.375,
+          "y": 0,
+          "width": 1995,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            9
+          ],
+          "source": "coal"
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "source": "09_Tennis.png",
+          "x": -112.5,
+          "y": 37.5,
+          "width": 3562.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            5
+          ],
+          "source": "09_Tennis.png",
+          "x": 0,
+          "y": -116.25,
+          "width": 6093.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 24.375,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            6,
+            7
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            8,
+            9
+          ],
+          "source": "10_Ice.png",
+          "x": 493.125,
+          "y": -189.375,
+          "width": 3881.25,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "shadow"
+        }
+      ],
+      "highlight": [
+        [
+          1865.625,
+          911.25
+        ],
+        [
+          2321.25,
+          37.5
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "title": {
+        "text": "ДРАЙВ",
+        "font": "Geologica",
+        "weight": 900,
+        "color": "#f5f6f7",
+        "center": [
+          901.875,
+          390
+        ],
+        "width": 768.75,
+        "skewX": -0.14
+      },
+      "entry": [
+        {
+          "faces": [
+            1,
+            2
+          ],
+          "source": "09_Tennis.png",
+          "x": -465,
+          "y": -181.875,
+          "width": 4425,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 1.875,
+          "tint": "shadow"
+        },
+        {
+          "faces": [
+            3,
+            4
+          ],
+          "source": "09_Tennis.png",
+          "x": -112.5,
+          "y": 37.5,
+          "width": 3562.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            5
+          ],
+          "source": "10_Ice.png",
+          "x": 249.375,
+          "y": -121.875,
+          "width": 3318.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 22.5,
+          "tint": "smoke"
+        },
+        {
+          "faces": [
+            6,
+            7
+          ],
+          "source": "10_Ice.png",
+          "x": 249.375,
+          "y": -121.875,
+          "width": 3318.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            8,
+            9
+          ],
+          "source": "10_Ice.png",
+          "x": -643.125,
+          "y": -1008.75,
+          "width": 5662.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 3.75,
+          "tint": "ice"
+        }
+      ],
+      "hold": [
+        {
+          "faces": [
+            1,
+            2,
+            3
+          ],
+          "source": "coal"
+        },
+        {
+          "faces": [
+            4
+          ],
+          "source": "09_Tennis.png",
+          "x": -725.625,
+          "y": -556.875,
+          "width": 5437.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 11.25,
+          "tint": "shadow"
+        },
+        {
+          "faces": [
+            5,
+            6,
+            7
+          ],
+          "source": "10_Ice.png",
+          "x": 249.375,
+          "y": -121.875,
+          "width": 3318.75,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 0,
+          "tint": "none"
+        },
+        {
+          "faces": [
+            8,
+            9
+          ],
+          "source": "10_Ice.png",
+          "x": -643.125,
+          "y": -1008.75,
+          "width": 5662.5,
+          "lockAspect": true,
+          "rotationRadians": 0,
+          "blurPx": 3.75,
+          "tint": "ice"
+        }
+      ],
+      "highlight": [
+        [
+          581.25,
+          1200
+        ],
+        [
+          1621.875,
+          202.5
+        ]
+      ]
+    }
+  ]
+}

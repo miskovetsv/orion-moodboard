@@ -30,3 +30,18 @@ dialog{background:#111213;color:white;border:1px solid #363737;width:min(95vw,13
 .sportGo{display:flex;gap:26px;margin:12px 0 15px;border-top:1px solid #282c31;padding-top:14px;font-size:14px}
 .sportGo button+button{color:var(--accent)}.sportGo button span{font-size:12px;margin-left:6px;color:#bdc1c6}
 @media(max-width:500px){.sportGo{gap:16px;font-size:13px}.sportGo button span{font-size:11px}#steps button{font-size:12px;padding:5px 10px}.strip button{font-size:11px}}
+
+#arts{margin-top:76px;padding-top:52px;border-top:1px solid var(--ln);scroll-margin-top:0}
+#arts .row{align-items:center;gap:15px}.agintro{max-width:76ch;margin-top:18px}
+#agzip{border-radius:26px;padding:13px 20px;font-size:14px;color:#0b0c0e;background:var(--accent);font-weight:620;white-space:nowrap}#agzip span{margin-left:14px}#agzip:hover{background:#fff}#agzip:disabled{opacity:.67}
+.artgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 22px}
+.agpic{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:2.5;background:#020305;overflow:hidden;cursor:zoom-in}
+.agpic img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.agpic span{position:absolute;top:8px;right:13px;font-size:21px;color:#fff9}.agpic:hover span{color:var(--accent)}
+.aginfo{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:10px}.aginfo h3{margin-top:6px;font-size:clamp(20px,1.8vw,26px)}.aginfo h3 button{text-align:left}.aginfo .label{font-size:11px;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.agfile{display:inline-block;font-size:13px;border:1px solid #3e4246;border-radius:22px;padding:7px 12px;white-space:nowrap}.agfile span{color:var(--accent)}.agfile:hover{border-color:var(--accent)}
+.agname{line-height:1.55}.agtools{flex-wrap:wrap}.agimage{margin:15px 0 0;background:#030406;display:grid;place-items:center;position:relative;overflow:hidden}.agimage>img{display:block;width:100%;height:min(49vh,42vw);object-fit:contain}.agimage .picture,.agmap{width:100%}.agmap{position:relative;background:black;aspect-ratio:16/5}.agmap img{display:block;width:100%}.agmap .agoverlay{position:absolute;inset:0;pointer-events:none}
+#artView .agdesc{max-width:95ch;margin:15px 0 18px}.aglinks{display:flex;align-items:center;flex-wrap:wrap;gap:8px}#artView [data-exit]{font-size:32px;line-height:1}
+.agguide{margin-top:54px;padding-top:22px;border-top:1px solid var(--ln)}.agguide summary{font-size:22px;font-weight:600;cursor:pointer;letter-spacing:-.03em}.agguide summary::marker{color:var(--accent)}
+.aghow{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;padding-top:24px}.aghow h3{font-size:20px}.aghow p{font-size:15px}.agguide .aglinks{margin-top:15px}
+@media(min-width:781px) and (max-width:980px){nav{gap:14px}nav a{font-size:13px}}
+@media(max-width:780px){#arts{margin-top:44px;padding-top:34px}#arts .row{align-items:start}.artgrid,.aghow{grid-template-columns:1fr;gap:30px}.aginfo{margin-top:10px}.agintro{margin-top:14px}.agtools button{padding:7px 9px;font-size:12px}.agbottom{flex-wrap:wrap;gap:14px}.agfile{padding:6px 10px;font-size:12px}#artView .agimage{margin:13px -11px 0}.agimage>img{height:clamp(152px,47vw,42vh)}#artView .agdesc{font-size:14px}.agguide summary{font-size:19px}.aginfo .label{font-size:10px}.agtools{border-radius:18px}.aghow p{font-size:14px}}
