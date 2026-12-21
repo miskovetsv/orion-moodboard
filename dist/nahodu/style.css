@@ -20,3 +20,13 @@ dialog{background:#111213;color:white;border:1px solid #363737;width:min(95vw,13
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 .photo{display:block;width:100%}.photo .picture:after{font-size:20px}
 .play:before{content:"";display:inline-block;border:6px solid transparent;border-left:10px solid #111;vertical-align:-1px}.play{line-height:20px}
+
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:18px}
+.strip button{text-align:left;color:#b9bdbb;font-size:12px}
+.strip .picture{border-top:2px solid #44494d;margin-bottom:5px}
+.strip .picture:after{display:none}
+.strip button:hover .picture,.strip button:focus-visible .picture{border-color:var(--accent)}
+.strip button:hover{color:var(--accent)}
+.sportGo{display:flex;gap:26px;margin:12px 0 15px;border-top:1px solid #282c31;padding-top:14px;font-size:14px}
+.sportGo button+button{color:var(--accent)}.sportGo button span{font-size:12px;margin-left:6px;color:#bdc1c6}
+@media(max-width:500px){.sportGo{gap:16px;font-size:13px}.sportGo button span{font-size:11px}#steps button{font-size:12px;padding:5px 10px}.strip button{font-size:11px}}
