@@ -2,8 +2,8 @@ const $=q=>document.querySelector(q), $$=q=>[...document.querySelectorAll(q)], p
 const id=n=>String(n).padStart(2,'0'), tm=t=>t.toFixed(1).replace('.',',').padStart(4,'0'), span=n=>tm(shots[n-1][0])+' – '+tm(n===17?36:shots[n][0])+' с'
 let version='A',current=1,filter=0,mode='hall',variant='A',sub=0
 const shot=(n,v)=>n===16&&v==='B'?shots[17]:n===15&&v==='B'?[28.6,'Fight the Ball','Название появляется в две строки на графитовом фоне. Контур букв остаётся ровным.']:shots[n-1]
-const stages=(n,v)=>({1:[[1,'Первый скол'],[25,'Темнота']],2:[[2,'Два силуэта'],[21,'Боксёр'],[22,'Баскетболистка']],3:[[3,'Логотип'],[23,'Первый свет']]})[n]||[[v==='B'&&n===16?18:v==='B'&&n===15?24:n,'']]
-function pic(n,v,step=0){return '<span class="picture"><img loading="lazy" src="'+id(stages(n,v)[step][0])+'.webp" alt="'+shot(n,v)[1]+'"></span>'}
+const stages=(n,v)=>({1:[[1,'Свет в стыках'],[25,'Темнота']],2:[[2,'Два силуэта'],[21,'Боксёр'],[22,'Баскетболистка']],3:[[3,'Логотип'],[23,'Свет в камне']],10:[[10,'Торможение'],[26,'Конёк на одной грани']],11:[[11,'Разлёт'],[26,'Перед разлётом'],[12,'Сборка']]})[n]||[[v==='B'&&n===16?18:v==='B'&&n===15?24:n,'']]
+function pic(n,v,step=0){return '<span class="picture"><img loading="lazy" src="'+id(stages(n,v)[step][0])+'.webp?v=5" alt="'+shot(n,v)[1]+'"></span>'}
 function tile(n,v,compare=false){
  const [t,name,copy]=shot(n,v)
  let label=compare?(v==='A'?'А · Фирменные плашки':'Б · Без плашек'):name
@@ -23,10 +23,10 @@ function focusShot(n,v=variant,step=0){
  $('#steps').innerHTML=l.length===1?'':l.map(([k,label],i)=>'<button data-sub="'+i+'" class="'+(step===i?'active':'')+'">'+label+'</button>').join('')
  if(!box.open){player.pause();box.showModal()}
 }
-function change(v){if(v===version)return;version=v;state('[data-ver]','ver',v);player.src=v+'.mp4';player.load();draw()}
+function change(v){if(v===version)return;version=v;state('[data-ver]','ver',v);player.src=v+'.mp4?v=5';player.load();draw()}
 function start(t,v=version,scroll=true){
  if(box.open)box.close();change(v);cover.hidden=true
- player.currentTime=t;player.play().catch(e=>{if(e.name!=='AbortError'){$('#seconds').textContent='Открыть MP4';$('#act').innerHTML='<a href="'+version+'.mp4">Аниматик ↗</a>'}})
+ player.currentTime=t;player.play().catch(e=>{if(e.name!=='AbortError'){$('#seconds').textContent='Открыть MP4';$('#act').innerHTML='<a href="'+version+'.mp4?v=5">Аниматик ↗</a>'}})
  if(scroll)$('.player').scrollIntoView({block:'center'})
 }
 $('#marks').innerHTML=shots.slice(0,17).map(([t,name],i)=>'<button data-t="'+t+'" aria-label="Смотреть с кадра '+(i+1)+'" title="'+name+'">'+id(i+1)+'</button>').join('')
