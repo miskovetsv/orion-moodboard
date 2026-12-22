@@ -81,9 +81,15 @@ function montage(c,t){
  txt(c,s,997+(1-ease(p*5))*500,343,186,lime,900,.12,'center',1310)}
 }
 function drawWall(c,num,t,mode,rect=false){
- c.save();block(c,0,0,2048,640,'#030404');if(!rect)clip(c,all)
+ c.save();block(c,0,0,2048,640,'#030404')
+ if(num===3&&((mode===0&&t>=12)||mode===4)){
+  assembly(c,t)
+  if(!rect){c.beginPath();for(let face of faces)poly(c,face);c.rect(0,0,2048,640);c.fillStyle='#030404';c.fill('evenodd')}
+  c.restore();return
+ }
+ if(!rect)clip(c,all)
  if(num===2)montage(c,t)
- if(num===3){if(t<16||mode)typeField(c,t,mode);else{c.save();c.globalAlpha=1-ease((t-16)/1.5);typeField(c,15.95,3);c.restore();c.save();c.globalAlpha=ease((t-16)/.65);flatEnd(c);c.restore()}}
+ if(num===3)typeField(c,t,mode)
  if(num===4)grad(c,t)
  c.restore()
 }

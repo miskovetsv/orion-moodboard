@@ -23,15 +23,17 @@ function fighters(){
 function demo(el){
  let n=+el.dataset.demo,d=n===4?16:20,t=n===2?.86:n===3?1.2:.5,mode=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=false,last=0,frame
  el.innerHTML='<canvas aria-label="Анимационный эскиз '+n+'" width="2048" height="640"></canvas><div class="controls"><button aria-label="Воспроизвести или поставить на паузу"></button><input aria-label="Позиция" type="range" min="0" max="'+d+'" step=".01"><span></span><button aria-label="На весь экран">⛶</button></div>'
+ const loopStart=()=>mode===4?12:0
  let canvas=el.firstChild,c=canvas.getContext('2d'),[btn,range,timer,fs]=el.lastChild.children
  function paint(){drawWall(c,n,t,mode);range.value=t;timer.textContent=t.toFixed(1).replace('.',',')+' / '+d+' с';btn.textContent=playing?'Ⅱ':'▶'}
- function run(ms){if(!visible||!playing)return;if(!last)last=ms;if(ms-last>=50){t=(t+Math.min(.2,(ms-last)/1000))%d;last=ms;paint()}frame=requestAnimationFrame(run)}
+ function run(ms){if(!visible||!playing)return;if(!last)last=ms;if(ms-last>=50){t=loopStart()+(t-loopStart()+Math.min(.2,(ms-last)/1000))%(d-loopStart());last=ms;paint()}frame=requestAnimationFrame(run)}
  function update(){cancelAnimationFrame(frame);last=0;paint();if(visible&&playing)frame=requestAnimationFrame(run)}
  new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible)update();else cancelAnimationFrame(frame)}).observe(el)
  canvas.onclick=btn.onclick=()=>{playing=!playing;update()}
  range.oninput=()=>{t=+range.value;playing=false;update()}
  fs.onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen();else el.classList.toggle('zoom')}
- if(n===3)tab('#forms',0,i=>{mode=i;t=i*4;playing=true;update()})
+ if(n===3){tab('#forms',0,i=>{mode=i;t=i===4?12:i*4;range.min=loopStart();playing=true;update()})
+ if(location.hash==='#finish'){q('#forms button:last-child').click();if(matchMedia('(prefers-reduced-motion: reduce)').matches){playing=false;t=16.4;update()}}}
  paint()
 }
 function adapt(){
