@@ -21,7 +21,7 @@ function fighters(){
  q('#download').onclick=e=>{e.currentTarget.href=c.toDataURL('image/png')}
 }
 function demo(el){
- let n=+el.dataset.demo,d=n===4?16:20,t=n===2?.86:n===3?1.2:.5,mode=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=false,last=0,frame
+ let n=+el.dataset.demo,d=20,t=n===2?.86:n===3?1.2:.5,mode=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=false,last=0,frame
  el.innerHTML='<canvas aria-label="Анимационный эскиз '+n+'" width="2048" height="640"></canvas><div class="controls"><button aria-label="Воспроизвести или поставить на паузу"></button><input aria-label="Позиция" type="range" min="0" max="'+d+'" step=".01"><span></span><button aria-label="На весь экран">⛶</button></div>'
  const loopStart=()=>mode===4?12:0
  let canvas=el.firstChild,c=canvas.getContext('2d'),[btn,range,timer,fs]=el.lastChild.children
@@ -44,3 +44,27 @@ function adapt(){
  let g=q('#kv4').getContext('2d');halo(g,0,130,906,'#607b14');halo(g,1200,667,600,'#293309');txt(g,'FIGHT THE BALL',588,321,121,white,900,.15,'center',986);logos(g,588,422,348)
 }
 Promise.all([document.fonts.load('900 130px Geo'),document.fonts.load('600 18px Geo'),loadImages({n:pack.n,r:pack.r,flags:pack.flags,sports:pack.sports,nik:'v7/nik.webp',alex:'v7/alex.webp'})]).then(()=>{fighters();document.querySelectorAll('.demo').forEach(demo);adapt()}).catch(e=>{console.error(e);q('#stage').insertAdjacentHTML('beforebegin','<p>Не удалось загрузить превью. Обновите страницу.</p>')})
+
+;(()=>{
+ const film=document.getElementById('photoFilm')
+ if(!film)return
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ let visible=false,resume=!reduced
+ film.defaultMuted=film.muted=true
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(([entry])=>{
+   const next=entry.isIntersecting
+   if(next===visible)return
+   visible=next
+   if(visible){if(resume)film.play().catch(()=>{})}
+   else{resume=!film.paused;film.pause()}
+  },{threshold:0}).observe(film)
+ }else if(resume)film.play().catch(()=>{})
+ if(location.hash==='#photo'){
+   let userMoved=false
+   for(const k of ['wheel','touchstart','keydown','pointerdown'])window.addEventListener(k,()=>{userMoved=true},{once:true,passive:true})
+   window.addEventListener('load',()=>requestAnimationFrame(()=>{
+    if(!userMoved&&location.hash==='#photo')document.getElementById('photo').scrollIntoView({behavior:'instant'})
+   }),{once:true})
+ }
+})()

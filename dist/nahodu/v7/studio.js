@@ -55,7 +55,7 @@ function flatEnd(c,light=false){
  logos(c,1024,377,430,light?'black':'white')
 }
 function grad(c,t){
- const a=t*tau/16,phase=-Math.cos(a),light=phase>0
+ const a=t*tau/20,phase=lim(.5-.625*Math.cos(a))*2-1,light=phase>0
  const mix=ease((phase+.101)/.202)
  const left=186+115*Math.sin(2*a),right=1860+97*Math.cos(2*a+.6)
  const tilt=330*Math.sin(a+.6)
