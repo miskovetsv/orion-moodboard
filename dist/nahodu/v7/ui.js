@@ -37,10 +37,6 @@ function demo(el){
  paint()
 }
 function adapt(){
- let a=q('#kv2').getContext('2d');block(a,0,0,1176,672,'#101010')
- for(let j=0;j<2;j++){a.save();a.beginPath();poly(a,j?[[720,0],[1176,0],[1176,672],[460,672]]:[[0,0],[715,0],[455,672],[0,672]]);a.clip();sportPic(a,j?3:0,j?842:292,366,767);a.restore()}
- txt(a,'ВКЛЮЧАЙСЯ',588,390,154,white,900,.12,'center',1072);logos(a,588,583,275)
- let b=q('#kv3').getContext('2d');b.save();b.translate(-160,0);b.scale(1.05,1.05);typeField(b,9,2);b.restore();txt(b,'НА ХОДУ',588,388,157,white,900,.1)
  let g=q('#kv4').getContext('2d');halo(g,0,130,906,'#607b14');halo(g,1200,667,600,'#293309');txt(g,'FIGHT THE BALL',588,321,121,white,900,.15,'center',986);logos(g,588,422,348)
 }
 const demosReady=Promise.all([document.fonts.load('900 130px Geo'),document.fonts.load('600 18px Geo'),loadImages({n:pack.n,r:pack.r,flags:pack.flags,sports:pack.sports,nik:'v7/nik.webp',alex:'v7/alex.webp'})]).then(()=>{fighters();document.querySelectorAll('.demo').forEach(demo);adapt()}).catch(e=>{console.error(e);q('#stage').insertAdjacentHTML('beforebegin','<p>Не удалось загрузить превью. Обновите страницу.</p>')})
@@ -61,7 +57,7 @@ const demosReady=Promise.all([document.fonts.load('900 130px Geo'),document.font
   },{threshold:0}).observe(film)
  }else if(resume)film.play().catch(()=>{})
  const requested=location.hash
- if(requested==='#photo'||requested==='#photoFilm'){
+ if(requested==='#photo'||requested==='#photoFilm'||requested==='#hall'){
    let userMoved=false
    const target=document.getElementById(requested.slice(1))
    function align(){
