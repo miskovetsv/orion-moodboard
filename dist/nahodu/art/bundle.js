@@ -22,15 +22,16 @@ button.onclick=async()=>{
   const list=window.artSet.files,items=[],queue=list.slice();let loaded=0
   button.textContent='Собираем архив…'
   await Promise.all(Array.from({length:5},async()=>{while(queue.length){
-   const f=queue.shift(),reply=await fetch(f+'?kit=6a')
+   const f=queue.shift(),reply=await fetch(f+'?kit=7')
    if(!reply.ok)throw Error(f)
    const arr=new Uint8Array(await reply.arrayBuffer())
    if(!arr.length)throw Error(f)
    items.push([f==='art/offline.html'?'index.html':f,arr]);loaded+=arr.length;button.textContent='Загружено · '+(loaded/1048576).toFixed(1)+' МБ'
   }}))
   const href=URL.createObjectURL(zipFiles(items.sort((a,b)=>a[0].localeCompare(b[0]))))
-  let a=document.createElement('a');a.href=href;a.download='NaHodu_01_Arts_v06.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);button.innerHTML=original
+  let a=document.createElement('a');a.href=href;a.download='NaHodu_01_Arts_v07.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);button.innerHTML=original
  }catch(err){button.textContent='Повторить загрузку ↓'}
  finally{button.disabled=false}
 }
 })()
+
