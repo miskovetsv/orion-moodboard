@@ -8,15 +8,15 @@ function block(c,x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h)}
 function halo(c,x,y,r,color){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');block(c,x-r,y-r,r*2,r*2,g)}
 function txt(c,s,x,y,size,color=white,w=800,slant=0,align='center',max=3000){c.save();c.translate(x,y);c.transform(1,0,-slant,1,0,0);c.font=w+' '+size+'px Geo';c.textAlign=align;c.fillStyle=color;let ratio=Math.min(1,max/c.measureText(s).width);c.scale(ratio,1);c.fillText(s,0,0);c.restore()}
 function sportPic(c,n,x,y,s){c.drawImage(im.sports,512*(n%3)+2,Math.floor(n/3)*512+2,508,508,x-s/2,y-s/2,s,s)}
-function logo(c,k,x,y,w,color='white'){let m=im[k];c.save();let h=w*(k==='r'?153/292:k==='n'?489/950:k==='flags'?794/760:1);if(color==='black')c.filter='brightness(0)';if(color==='white'&&k==='n')c.filter='brightness(0) invert(1)';c.drawImage(m,x-w/2,y-h/2,w,h);c.restore()}
-function logos(c,x,y,w,color='white'){logo(c,'n',x-w*.29,y,w*.43,color);logo(c,'r',x+w*.29,y,w*.41,color);txt(c,'×',x,y+w*.022,w*.07,color==='white'?white:black,300)}
+function logo(c,k,x,y,w,color='white'){let m=im[k];c.save();let h=w*(k==='r'?455.77/2301.42:k==='n'?489/950:k==='flags'?794/760:1);if(color==='black')c.filter='brightness(0)';if(color==='white'&&(k==='n'||k==='r'))c.filter='brightness(0) invert(1)';c.drawImage(m,x-w/2,y-h/2,w,h);c.restore()}
+function logos(c,x,y,w,color='white'){logo(c,'n',x-w*.29,y,w*.43,color);logo(c,'r',x+w*.30,y,w*.445,color);txt(c,'×',x,y+w*.022,w*.07,color==='white'?white:black,300)}
 function lock(c,flag,show,logosIn){
  c.save();c.globalAlpha*=show
  if(flag)logo(c,'flags',1275,222,279);else{txt(c,'FIGHT',1275,226,137,lime,900,.15);txt(c,'THE BALL',1275,329,128,lime,900,.15)}
  c.globalAlpha*=logosIn;logos(c,463,237,538)
  txt(c,'новый формат событий',1282,414,40,white,400,0,'center',458);c.restore()
 }
-const pack={n:'v7/nahodu.png',r:'v7/35.svg',flags:'v7/flags.png',ball:'art/13_Ball.webp',sports:'v7/sports.webp',rock:'v7/rock.webp',skate:'v7/skate.webp'}
+const pack={n:'v7/nahodu.png',r:'kit/RU_WHITE.svg',flags:'v7/flags.png',ball:'art/13_Ball.webp',sports:'v7/sports.webp',rock:'v7/rock.webp',skate:'v7/skate.webp'}
 function edge(c,i,j,a,t){let p=faces[i][j],q=faces[i][(j+1)%3];c.save();c.globalAlpha*=lim(a);c.beginPath();c.moveTo(...p);for(let n=1;n<80;n++){let f=n/80;c.lineTo(p[0]+(q[0]-p[0])*f+rand(n)*4-2,p[1]+(q[1]-p[1])*f+rand(n*5)*5-2)}c.lineTo(...q);c.shadowColor=lime;c.lineWidth=5;c.strokeStyle='#c8ff01';c.shadowBlur=17;c.stroke();c.lineWidth=1.5;c.strokeStyle='white';c.shadowBlur=6;c.stroke();let h=(t*.58+i*.2)%1;halo(c,p[0]+(q[0]-p[0])*h,p[1]+(q[1]-p[1])*h,22,'#eeff79');c.restore()}
 function rock(c){block(c,0,0,2048,640,'#050506');c.save();c.globalAlpha=.53;c.drawImage(im.rock,0,-90,2048,820);c.restore();for(let i of all){c.save();clip(c,[i]);let g=c.createLinearGradient(...faces[i][0],...faces[i][1]);g.addColorStop(0,'#000000b8');g.addColorStop(1,i%2?'#b9bdc324':'#12181da8');block(c,0,0,2048,640,g);c.restore()}}
 function dust(c,t,rush){c.save();c.globalCompositeOperation='lighter';for(let i=1;i<470;i++){let a=tau*rand(i),b=rand(i+567);let d=rush?75+Math.pow(t,.69)*(200+b*1310):100+1100*b;let x=1086+Math.cos(a)*d,y=280+Math.sin(a)*d*.67+(rush?120*t*t:18*Math.sin(a*20+t));let l=rush?(1-t)*b*18:0;c.globalAlpha=(rush?1:.4)*rand(103+i);c.strokeStyle=i%4?'#e1e9e9':lime;c.lineWidth=rush?b*b*5+1:b*2+1;c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(a)*l+2,y+Math.sin(a)*l+1);c.stroke()}c.restore()}

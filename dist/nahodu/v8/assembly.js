@@ -91,7 +91,7 @@ function assembly(c,t){
   const x=1000+(i-1)*131,y=382+11*(1-u)
   c.beginPath();c.rect(x-116,y+60-120*u,232,120*u);c.clip()
   if(i===1)txt(c,'×',x,y+11,32,white,300)
-  else logo(c,i?'r':'n',x,y,i?185:194,'white')
+  else logo(c,i?'r':'n',x,y,i?201:194,'white')
   c.restore()
  }
  c.restore()

@@ -4,7 +4,7 @@ let version='A',current=1,filter=0,mode='hall',variant='A',sub=0
 const shot=(n,v)=>n===16&&v==='B'?shots[17]:n===15&&v==='B'?[36.8,'Fight the Ball','Название появляется в две строки на графитовом фоне. Контур букв остаётся ровным.']:shots[n-1]
 const sport=n=>n>=5&&n<=10
 const stages=(n,v)=>sport(n)?[[n,"Титр"],[n+24,"Вход"],[n===10?26:n+25,"Переход"]]:({1:[[1,'Свет в стыках'],[25,'Темнота']],2:[[2,'Два силуэта'],[21,'Боксёр'],[22,'Баскетболистка']],3:[[3,'Логотип'],[23,'Свет в камне']],10:[[10,'Торможение'],[26,'Конёк на одной грани']],11:[[11,'Спортсмены'],[26,'Конёк'],[12,'Вся стена']]})[n]||[[v==='B'&&n===16?18:v==='B'&&n===15?24:n,'']]
-function pic(n,v,step=0){return '<span class="picture"><img loading="lazy" src="'+id(stages(n,v)[step][0])+'.webp?v=7" alt="'+shot(n,v)[1]+'"></span>'}
+function pic(n,v,step=0){return '<span class="picture"><img loading="lazy" src="'+id(stages(n,v)[step][0])+'.webp?v=09" alt="'+shot(n,v)[1]+'"></span>'}
 function sequence(n,v){
  if(!sport(n))return ''
  return '<div class="strip">'+[1,0,2].map(j=>'<button data-open="'+n+'" data-v="'+v+'" data-phase="'+j+'">'+pic(n,v,j)+'<span>'+stages(n,v)[j][1]+'</span></button>').join('')+'</div>'
@@ -28,16 +28,16 @@ function focusShot(n,v=variant,step=0){
  $('#steps').innerHTML=l.length===1?'':(sport(current)?[1,0,2]:l.map((_,i)=>i)).map(i=>'<button data-sub="'+i+'" class="'+(step===i?'active':'')+'">'+l[i][1]+'</button>').join('')
  if(!box.open){player.pause();box.showModal()}
 }
-function change(v){if(v===version)return;version=v;state('[data-ver]','ver',v);player.src='v7/'+v+'.mp4?v=7';player.load();draw()}
+function change(v){if(v===version)return;version=v;state('[data-ver]','ver',v);player.src='v7/'+v+'.mp4?v=09';player.load();draw()}
 function start(t,v=version,scroll=true){
  if(box.open)box.close();change(v);cover.hidden=true
- player.currentTime=t;player.play().catch(e=>{if(e.name!=='AbortError'){$('#seconds').textContent='Открыть MP4';$('#act').innerHTML='<a href="v7/'+version+'.mp4?v=7">Аниматик ↗</a>'}})
+ player.currentTime=t;player.play().catch(e=>{if(e.name!=='AbortError'){$('#seconds').textContent='Открыть MP4';$('#act').innerHTML='<a href="v7/'+version+'.mp4?v=09">Аниматик ↗</a>'}})
  if(scroll)$('.player').scrollIntoView({block:'center'})
 }
 $('#marks').innerHTML=shots.slice(0,17).map(([t,name],i)=>'<button data-t="'+t+'" aria-label="Смотреть с кадра '+(i+1)+'" title="'+name+'">'+id(i+1)+'</button>').join('')
 $('#pair').innerHTML=tile(16,'A',true)+tile(16,'B',true)
 let fromSport=location.hash==='#sport'
-if(fromSport){cover.querySelector('img').src='07.webp?v=7';cover.querySelector('img').alt='Точность. Кольцо и титр на разных гранях';cover.querySelector('.play').textContent='Смотреть с 8 с';cover.setAttribute('aria-label','Смотреть спортивный блок')}
+if(fromSport){cover.querySelector('img').src='07.webp?v=09';cover.querySelector('img').alt='Точность. Кольцо и титр на разных гранях';cover.querySelector('.play').textContent='Смотреть с 8 с';cover.setAttribute('aria-label','Смотреть спортивный блок')}
 cover.onclick=()=>start(fromSport?8:0,version,false)
 player.ontimeupdate=()=>{if(!cover.hidden){return}
  let t=player.currentTime,n=shots.slice(0,17).filter(s=>s[0]<=t+.001).length||1
