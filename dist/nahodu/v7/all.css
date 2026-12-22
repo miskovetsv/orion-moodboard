@@ -36,3 +36,7 @@ canvas{width:100%;height:auto;display:block;background:#030404}.controls{gap:17p
 .brand img+img{width:80px;height:auto}@media(max-width:700px){.brand img+img{width:54px}}
 #photoFilm{display:block;width:100%;height:auto;aspect-ratio:16/5;object-fit:contain;background:#000}
 #photoFilm:fullscreen{height:100%}
+
+.demo:empty::before{display:block;content:'';aspect-ratio:16/5;background:#030404}
+.demo:empty::after{display:block;content:'';height:46px;background:#171819}
+:root:has(#photo:target),:root:has(#photoFilm:target){scroll-behavior:auto}

@@ -43,7 +43,7 @@ function adapt(){
  let b=q('#kv3').getContext('2d');b.save();b.translate(-160,0);b.scale(1.05,1.05);typeField(b,9,2);b.restore();txt(b,'НА ХОДУ',588,388,157,white,900,.1)
  let g=q('#kv4').getContext('2d');halo(g,0,130,906,'#607b14');halo(g,1200,667,600,'#293309');txt(g,'FIGHT THE BALL',588,321,121,white,900,.15,'center',986);logos(g,588,422,348)
 }
-Promise.all([document.fonts.load('900 130px Geo'),document.fonts.load('600 18px Geo'),loadImages({n:pack.n,r:pack.r,flags:pack.flags,sports:pack.sports,nik:'v7/nik.webp',alex:'v7/alex.webp'})]).then(()=>{fighters();document.querySelectorAll('.demo').forEach(demo);adapt()}).catch(e=>{console.error(e);q('#stage').insertAdjacentHTML('beforebegin','<p>Не удалось загрузить превью. Обновите страницу.</p>')})
+const demosReady=Promise.all([document.fonts.load('900 130px Geo'),document.fonts.load('600 18px Geo'),loadImages({n:pack.n,r:pack.r,flags:pack.flags,sports:pack.sports,nik:'v7/nik.webp',alex:'v7/alex.webp'})]).then(()=>{fighters();document.querySelectorAll('.demo').forEach(demo);adapt()}).catch(e=>{console.error(e);q('#stage').insertAdjacentHTML('beforebegin','<p>Не удалось загрузить превью. Обновите страницу.</p>')})
 
 ;(()=>{
  const film=document.getElementById('photoFilm')
@@ -60,11 +60,15 @@ Promise.all([document.fonts.load('900 130px Geo'),document.fonts.load('600 18px 
    else{resume=!film.paused;film.pause()}
   },{threshold:0}).observe(film)
  }else if(resume)film.play().catch(()=>{})
- if(location.hash==='#photo'){
+ const requested=location.hash
+ if(requested==='#photo'||requested==='#photoFilm'){
    let userMoved=false
+   const target=document.getElementById(requested.slice(1))
+   function align(){
+     if(!userMoved&&location.hash===requested)target.scrollIntoView({block:'start',behavior:'instant'})
+   }
    for(const k of ['wheel','touchstart','keydown','pointerdown'])window.addEventListener(k,()=>{userMoved=true},{once:true,passive:true})
-   window.addEventListener('load',()=>requestAnimationFrame(()=>{
-    if(!userMoved&&location.hash==='#photo')document.getElementById('photo').scrollIntoView({behavior:'instant'})
-   }),{once:true})
+   const pageReady=document.readyState==='complete'?Promise.resolve():new Promise(ok=>window.addEventListener('load',ok,{once:true}))
+   Promise.all([pageReady,demosReady,document.fonts.ready]).then(()=>requestAnimationFrame(()=>requestAnimationFrame(align)))
  }
 })()
