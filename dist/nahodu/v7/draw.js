@@ -8,7 +8,29 @@ function block(c,x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h)}
 function halo(c,x,y,r,color){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');block(c,x-r,y-r,r*2,r*2,g)}
 function txt(c,s,x,y,size,color=white,w=800,slant=0,align='center',max=3000){c.save();c.translate(x,y);c.transform(1,0,-slant,1,0,0);c.font=w+' '+size+'px Geo';c.textAlign=align;c.fillStyle=color;let ratio=Math.min(1,max/c.measureText(s).width);c.scale(ratio,1);c.fillText(s,0,0);c.restore()}
 function sportPic(c,n,x,y,s){c.drawImage(im.sports,512*(n%3)+2,Math.floor(n/3)*512+2,508,508,x-s/2,y-s/2,s,s)}
-function logo(c,k,x,y,w,color='white'){let m=im[k];c.save();let h=w*(k==='r'?455.77/2301.42:k==='n'?489/950:k==='flags'?794/760:1);if(color==='black')c.filter='brightness(0)';if(color==='white'&&(k==='n'||k==='r'))c.filter='brightness(0) invert(1)';c.drawImage(m,x-w/2,y-h/2,w,h);c.restore()}
+// Tint only the alpha of the approved artwork. Some mobile canvases ignore ctx.filter.
+const brandInk=new Map()
+function monoLogo(k,dark){
+ const id=k+(dark?'-ink':'-paper')
+ if(brandInk.has(id))return brandInk.get(id)
+ const src=im[k],w=k==='n'?950:1200,h=Math.round(w*(k==='n'?489/950:455.77/2301.42))
+ const layer=typeof document==='undefined'?createCanvas(w,h):document.createElement('canvas')
+ layer.width=w;layer.height=h
+ const ctx=layer.getContext('2d')
+ ctx.drawImage(src,0,0,w,h)
+ ctx.globalCompositeOperation='source-in'
+ ctx.fillStyle=dark?black:white
+ ctx.fillRect(0,0,w,h)
+ ctx.globalCompositeOperation='source-over'
+ brandInk.set(id,layer)
+ return layer
+}
+function logo(c,k,x,y,w,color='white'){
+ const partner=k==='n'||k==='r'
+ const m=partner?monoLogo(k,color==='black'):im[k]
+ const h=w*(k==='r'?455.77/2301.42:k==='n'?489/950:k==='flags'?794/760:1)
+ c.drawImage(m,x-w/2,y-h/2,w,h)
+}
 function logos(c,x,y,w,color='white'){logo(c,'n',x-w*.29,y,w*.43,color);logo(c,'r',x+w*.30,y,w*.445,color);txt(c,'×',x,y+w*.022,w*.07,color==='white'?white:black,300)}
 function lock(c,flag,show,logosIn){
  c.save();c.globalAlpha*=show

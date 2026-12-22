@@ -55,12 +55,25 @@ function flatEnd(c,light=false){
  logos(c,1024,377,430,light?'black':'white')
 }
 function grad(c,t){
- let a=t*tau/16,m=(1-Math.cos(a))/2,y=306+Math.sin(2*a)*223,high=m>.5
- block(c,0,0,2048,640,'#050706')
- let g=c.createLinearGradient(240+260*Math.cos(a*2),0,1660,y);g.addColorStop(0,'#384216');g.addColorStop(.52,'#080a09');g.addColorStop(1,'#162016');block(c,0,0,2048,640,g)
- halo(c,280+610*Math.sin(a),y,690,'#90ac18')
- c.save();c.globalAlpha=ease((m-.18)/.63);let b=c.createLinearGradient(0,y,2048,200);b.addColorStop(0,'#61750d');b.addColorStop(.44,'#c8ff01');b.addColorStop(.7,'#b3db22');b.addColorStop(1,'#627e0a');block(c,0,0,2048,640,b);halo(c,1780+280*Math.sin(2*a),640-y,630,'#192309');c.restore()
- c.save();c.globalAlpha=ease(Math.abs(m-.5)*8);flatEnd(c,high);c.restore()
+ const a=t*tau/16,phase=-Math.cos(a),light=phase>0
+ const mix=ease((phase+.101)/.202)
+ const left=186+115*Math.sin(2*a),right=1860+97*Math.cos(2*a+.6)
+ const tilt=330*Math.sin(a+.6)
+ // Graphite and lime meet at the edges. Keep the central lockup on a single tone.
+ const field=c.createLinearGradient(-40,320+tilt,2088,320-tilt)
+ field.addColorStop(0,'#34393b');field.addColorStop(.29,'#121416')
+ field.addColorStop(.67,'#090a0b');field.addColorStop(1,'#282c2e')
+ block(c,0,0,2048,640,field)
+ halo(c,left-150,280+235*Math.cos(a*2),515,'#c8ff0150')
+ halo(c,right+130,380-200*Math.cos(a*2),496,'#c8ff013d')
+ c.save();c.globalAlpha=mix
+ const front=c.createLinearGradient(left-366,320+tilt,right+366,320-tilt)
+ front.addColorStop(0,'#0c0d0e');front.addColorStop(.315,lime)
+ front.addColorStop(.685,lime);front.addColorStop(1,'#0c0d0e')
+ block(c,0,0,2048,640,front)
+ c.restore()
+ const show=ease((Math.abs(phase)-.095)/.155)
+ if(show>0){c.save();c.globalAlpha=show;flatEnd(c,light);c.restore()}
 }
 function montage(c,t){
  let i=Math.floor(t/1.26)%12,p=(t/1.26)%1
