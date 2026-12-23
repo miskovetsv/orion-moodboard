@@ -7,9 +7,9 @@
 <footer><button>Сначала</button><button>Поворот</button><button>Пэкшот</button><button>Стык петли</button><button id="slow">× 0,5</button><a target="_blank" rel="noopener">Открыть MP4 ↗</a></footer>
 <p id="note"></p><p>При переключении версий сохраняется текущая секунда.</p>
 <script>
-const v=document.querySelector('video'),tabs=[...document.querySelectorAll('nav button')],notes=['Монета плавно приближается. Надпись на обороте переходит в белый титр.','Монета влетает с крупного плана, поворачивается и уходит вправо.'];
+const v=document.querySelector('video'),tabs=[...document.querySelectorAll('nav button')],notes=['Монета плавно приближается. Надпись на обороте переходит в белый титр.','На обеих сторонах монеты видны борцы. Монета вращается и уходит вправо, открывая название.'];
 let rate=1;
 function play(t){v.currentTime=t;v.playbackRate=rate;v.play().catch(()=>{})}
-function select(i){const t=v.currentTime||0,run=!v.src||!v.paused;v.src='coin15/FTB_Coin_0'+(i+1)+'_v3'+'.mp4';v.currentTime=t;v.playbackRate=rate;if(run)play(t);document.querySelector('footer a').href=v.src;tabs.forEach((b,j)=>b.classList.toggle('active',i===j));document.querySelector('#note').textContent=notes[i]}
-tabs.forEach((b,i)=>b.onclick=()=>select(i));document.querySelectorAll('footer button').forEach((b,i)=>b.onclick=()=>{if(i===4){rate=rate===1?.5:1;v.playbackRate=rate;b.textContent=rate===1?'× 0,5':'× 1'}else play([0,7,9.5,16.3][i])});select(0)
+function select(i){const t=v.currentTime||0,run=!v.src||!v.paused;v.src='coin15/FTB_Coin_0'+(i+1)+'_v4'+'.mp4';v.currentTime=t;v.playbackRate=rate;if(run)play(t);document.querySelector('footer a').href=v.src;tabs.forEach((b,j)=>b.classList.toggle('active',i===j));document.querySelector('#note').textContent=notes[i]}
+tabs.forEach((b,i)=>b.onclick=()=>select(i));document.querySelectorAll('footer button').forEach((b,i)=>b.onclick=()=>{if(i===4){rate=rate===1?.5:1;v.playbackRate=rate;b.textContent=rate===1?'× 0,5':'× 1'}else play([0,v.src.includes('02_v4')?8.85:7,9.9,16.3][i])});select(0)
 </script></html>
