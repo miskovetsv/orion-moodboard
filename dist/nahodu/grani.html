@@ -2,9 +2,9 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101110;color:#f8f8ef;font:15px/1.45 Arial,sans-serif}main{max-width:1320px;margin:auto;padding:20px 4vw}header,section,nav,footer{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}header,footer{font:bold 12px Arial;letter-spacing:.07em;padding:12px 0 18px;border-bottom:1px solid #444}em,b,a{color:#cdff01}h1{font-size:clamp(23px,3vw,42px);letter-spacing:-.04em;margin:16px 0}video{display:block;width:100%;background:black;aspect-ratio:3.2;object-fit:contain}button{background:#242524;border:1px solid transparent;color:inherit;border-radius:7px;cursor:pointer;font:inherit;padding:6px 12px}button:hover{border-color:#888}article{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}article button{text-align:left;padding:0;overflow:hidden}img{display:block;width:100%}strong{display:block;padding:10px}button[aria-pressed=true]{color:#111;background:#cdff01;border-color:#cdff01}nav{justify-content:flex-start;margin:12px 0 20px;font-size:13px;gap:6px}p{color:#c6c7bf;margin:10px 0}footer{margin-top:24px;color:#aaa;border:0;border-top:1px solid #444}#desc{min-height:44px}a{text-decoration:none}small{color:#bcbdb3}
 @media(max-width:750px){article{grid-template-columns:repeat(3,1fr);gap:5px}main{padding:10px 3vw}video{aspect-ratio:2.6}strong,nav button{font-size:13px;padding:7px}header,footer{font-size:10px}p{font-size:13px}#desc{min-height:60px}}
-</style><main><header><em>НА ХОДУ × FIGHT THE BALL</em><span>02 / ГРАНИ</span></header>
+</style><main><header><em>НА ХОДУ × FIGHT THE BALL</em><span>02 / ГРАНИ · V3</span></header>
 <section><h1>Движение там, где есть ты</h1><a href="colour-motion.html">Версии цвета ↗</a></section>
-<video id="v" poster="grani-titles-v2/T01.jpg" controls muted loop playsinline preload="metadata" src="grani-titles-v2/T01.mp4"></video>
+<video id="v" poster="grani-titles-v3/T01.jpg" controls muted loop playsinline preload="metadata" src="grani-titles-v3/T01.mp4"></video>
 <section><b id="name"></b><a id="get" download>Скачать MP4 ↓</a></section>
 <nav id="jumps"></nav><article id="options"></article><p id="desc"></p><small>При переключении сохраняется позиция в видео. В роликах есть короткие световые импульсы.</small>
 <footer><span>25 СЕК · 25 КАДРОВ/С</span><span>МАСТЕР 3840 × 1200 · ПРОСМОТР 1600 × 500</span></footer></main>
@@ -15,7 +15,7 @@ const v=document.querySelector('video'), titles=['Масштаб','Сдвиг','
 'Полосы текста сходятся с двух сторон. Вторая фраза собирается попеременно сверху и снизу.',
 'Буквы сходятся по диагонали. Нижняя строка поднимается по словам, а «Ты уже на ходу» прилетает справа.'];
 let index=0, seek=null, run=false;
-function src(n){return 'grani-titles-v2/T0'+(n+1)}
+function src(n){return 'grani-titles-v3/T0'+(n+1)}
 function label(){
  document.querySelector('#name').textContent='T0'+(index+1)+' · '+titles[index];
  document.querySelector('#desc').textContent=desc[index];
