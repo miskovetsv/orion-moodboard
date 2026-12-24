@@ -2,13 +2,15 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101110;color:#f8f8ef;font:15px/1.45 Arial,sans-serif}main{max-width:1320px;margin:auto;padding:20px 4vw}header,section,nav,footer{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}header,footer{font:bold 12px Arial;letter-spacing:.07em;padding:12px 0 18px;border-bottom:1px solid #444}em,b,a{color:#cdff01}h1{font-size:clamp(23px,3vw,42px);letter-spacing:-.04em;margin:16px 0}video{display:block;width:100%;background:black;aspect-ratio:3.2;object-fit:contain}button{background:#242524;border:1px solid transparent;color:inherit;border-radius:7px;cursor:pointer;font:inherit;padding:6px 12px}button:hover{border-color:#888}article{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}article button{text-align:left;padding:0;overflow:hidden}img{display:block;width:100%}strong{display:block;padding:10px}button[aria-pressed=true]{color:#111;background:#cdff01;border-color:#cdff01}nav{justify-content:flex-start;margin:12px 0 20px;font-size:13px;gap:6px}p{color:#c6c7bf;margin:10px 0}footer{margin-top:24px;color:#aaa;border:0;border-top:1px solid #444}#desc{min-height:44px}a{text-decoration:none}small{color:#bcbdb3}
 @media(max-width:750px){article{grid-template-columns:repeat(6,1fr);gap:5px}article button{grid-column:span 2}article button:nth-child(n+4){grid-column:span 3}main{padding:10px 3vw}video{aspect-ratio:2.6}strong,nav button{font-size:12px;padding:6px}header,footer{font-size:10px}p{font-size:13px}#desc{min-height:60px}}
-</style><main><header><em>НА ХОДУ × FIGHT THE BALL</em><span>02 / ГРАНИ · V6</span></header>
+h2{font-size:14px;letter-spacing:.03em;margin:19px 0 9px}#new{grid-template-columns:repeat(3,1fr)}article img{aspect-ratio:3.2;object-fit:contain;background:#000}#new button{grid-column:span 1}button:focus-visible{outline:2px solid #cdff01}nav button{font-size:12px}strong{font-size:14px}#desc{min-height:0}#name{font-size:17px}section{margin-top:8px}#jumps{margin-bottom:8px}h2 span{color:#cdff01}@media(max-width:750px){video{aspect-ratio:3.2}strong{font-size:12px}#name{font-size:14px}h1{margin:8px 0}article button{align-self:stretch}#new button{display:flex;flex-direction:column}} </style><main><header><em>НА ХОДУ × FIGHT THE BALL</em><span>02 / ГРАНИ · 07</span></header>
 <section><h1>Движение там, где есть ты</h1><a href="colour-motion.html">Версии цвета ↗</a></section>
-<video id="v" poster="grani-titles-v6/T04.jpg" controls muted loop playsinline preload="metadata" src="grani-titles-v6/T04.mp4"></video>
+<video id="v" poster="grani-titles-v4/T01.jpg" controls muted loop playsinline preload="metadata" src="grani-rhythm/R01.mp4"></video>
 <section><b id="name"></b><a id="get" download>Скачать MP4 ↓</a></section>
-<nav id="jumps"></nav><article id="options"></article><p id="desc"></p><small>Чтобы сравнить версии 04 и 05, нажмите «Ты уже на ходу». При смене версии время сохраняется. В роликах есть короткие световые импульсы.</small>
-<footer><span>25 СЕК · 25 КАДРОВ/С</span><span>МАСТЕР 3840 × 1200 · ПРОСМОТР 1600 × 500</span></footer></main>
-
+<nav id="jumps"></nav>
+<h2><span>Новый монтаж</span>　28,2 с</h2><article id="new"></article><p id="desc"></p>
+<h2>Исходный монтаж　25 с</h2><article id="old"></article>
+<p><small>При переключении сохраняется текущий момент сцены. В роликах есть короткие световые импульсы.</small></p>
+<footer><span>25 КАДРОВ/С</span><span>МАСТЕР 3840 × 1200 · ПРОСМОТР 1600 × 500</span></footer></main>
 <script>
 const v=document.querySelector('video'), titles=['Масштаб','Сдвиг','Диагональ','Без плашек','Две плашки'], desc=[
 '«Движение» уменьшается до центра. Слова второй фразы по очереди встают на место из крупного плана.',
@@ -16,21 +18,33 @@ const v=document.querySelector('video'), titles=['Масштаб','Сдвиг','
 'Буквы сходятся по диагонали. Нижняя строка поднимается по словам, а «Ты уже на ходу» прилетает справа.',
 'Три акцента – «ТЫ», «УЖЕ», «НА ХОДУ». Внутри последней фразы появляется следующая сцена.',
 '«ТЫ» без плашки, «УЖЕ» и «НА ХОДУ» на лаймовых плашках. Через буквы «НА ХОДУ» открывается следующая сцена.'];
-let index=3, seek=null, run=false;
-function src(n){return (n<3?'grani-titles-v4/':'grani-titles-v6/')+'T0'+(n+1)}
-function label(){
- document.querySelector('#name').textContent='T0'+(index+1)+' · '+titles[index];
- document.querySelector('#desc').textContent=desc[index];
- document.querySelector('#get').href=src(index)+'.mp4';
- document.querySelectorAll('article button').forEach((b,j)=>b.setAttribute('aria-pressed',j===index))
+
+const $=s=>document.querySelector(s), opts=['R01','R02','R05','T01','T02','T03','T04','T05'];
+const num=id=>Number(id.slice(1)),isNew=id=>id[0]==='R';
+function src(id){return isNew(id)?'grani-rhythm/'+id:(num(id)<=3?'grani-titles-v4/':'grani-titles-v6/')+id}
+const poster=id=>src('T'+id.slice(1))+'.jpg';
+let id='R01',pending=null;
+function refresh(){
+ let k=num(id)-1;
+ $('#name').textContent=id+' · '+(id==='R05'?'По словам':titles[k])+(isNew(id)?' · 28,2 с':' · 25 с');
+ $('#desc').textContent=(isNew(id)?'Две вставки без титров по 1,6 с. ':'')+desc[k];
+ $('#get').href=src(id)+'.mp4';
+ document.querySelectorAll('article button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
+ let marks=isNew(id)?[0,2.24,3.8,6.70,8.28,10.12,12.92,17.48,22.16,23.76]:[0,null,2.2,null,5.08,6.92,9.72,14.28,18.96,20.56];
+ $('#jumps').replaceChildren();
+ ['Движение','Вставка 1','Ты уже на ходу','Вставка 2','Продолжай','Твой город','Твоя площадка','Включайся','Логотип','Пэкшот'].forEach((label,i)=>{
+ if(marks[i]===null)return;
+ let b=document.createElement('button');b.textContent=label;b.onclick=()=>{if(pending){pending.t=marks[i];pending.play=true}else{v.currentTime=marks[i];v.play().catch(()=>{})}};$('#jumps').append(b)
+ });
 }
-function change(n){
- if(n===index)return;
- if(seek===null){seek=v.currentTime;run=!v.paused}
- index=n;v.pause();v.poster=src(n)+'.jpg';
- v.onloadedmetadata=()=>{if(index!==n)return;v.currentTime=seek;seek=null;if(run)v.play().catch(()=>{})};
- v.src=src(n)+'.mp4';label()
+function change(to){
+ if(!opts.includes(to)||to===id)return;
+ let t=pending?pending.t:v.currentTime,play=pending?pending.play:!v.paused;
+ if(isNew(to)!==isNew(id))t=isNew(to)?t+(t>=2.36?1.6:0)+(t>=5.24?1.6:0):t-Math.min(1.6,Math.max(0,t-2.36))-Math.min(1.6,Math.max(0,t-6.84));
+ pending={t,play};id=to;v.pause();v.poster=poster(to);
+ v.onloadedmetadata=()=>{if(id!==to||!pending)return;const p=pending;pending=null;v.currentTime=Math.max(0,Math.min(v.duration-.04,p.t));if(p.play)v.play().catch(()=>{})};
+ v.src=src(to)+'.mp4';refresh()
 }
-titles.forEach((s,j)=>{let b=document.createElement('button');b.innerHTML='<img alt="" src="'+src(j)+'.jpg"><strong>0'+(j+1)+' · '+s+'</strong>';b.onclick=()=>change(j);document.querySelector('article').append(b)});label();
-['Движение','Ты уже на ходу','Продолжай','Твой город','Твоя площадка','Включайся','Логотип','Финал'].forEach((s,j)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{let t=[0,2.16,5.08,6.92,9.72,14.28,18.96,20.56][j];if(seek!==null){seek=t;run=true}else{v.currentTime=t;v.play().catch(()=>{})}};document.querySelector('nav').append(b)})
+opts.forEach(o=>{let b=document.createElement('button');b.dataset.id=o;b.innerHTML='<img alt="" src="'+poster(o)+'"><strong>'+o+' · '+(o==='R05'?'По словам':titles[num(o)-1])+'</strong>';b.onclick=()=>{change(o);history.replaceState(null,'','#'+o)};$(isNew(o)?'#new':'#old').append(b)});
+refresh();change(location.hash.slice(1));window.onhashchange=()=>change(location.hash.slice(1));
 </script></html>
