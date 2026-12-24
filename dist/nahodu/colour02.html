@@ -12,7 +12,7 @@
 <article id="options"></article>
 <footer>25 секунд · 25 кадров в секунду · Без звука <a href="motion5-v36.html">Все монтажи блока 02 ↗</a></footer>
 <script>
-const v=document.querySelector('#v'),o=document.querySelector('#options'),names=['Чёрно-белый','Приглушённый цвет','Белый и лайм','Лайм по граням','Белый и розовый','Розовый и лайм'];
+const v=document.querySelector('#v'),o=document.querySelector('#options'),names=['Чёрно-белый','Приглушённый цвет','Белый и лайм','Лайм по граням','Белый и розовый','Розовый и лайм','ЧБ + зелёные титры'];
 let current=0,pending=null;
 function change(i){
  if(current===i)return;
@@ -23,6 +23,6 @@ function change(i){
 }
 function path(i){return 'colour02/FTB_02_02_C0'+(i+1)}
 function label(){document.querySelector('#title').textContent='0'+(current+1)+' / '+names[current];document.querySelector('#get').href=path(current)+'.mp4';[...o.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===current)))}
-names.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML='<img alt="" src="'+path(i)+'.jpg"><strong><small>0'+(i+1)+'</small>'+s+'</strong>';b.onclick=()=>change(i);o.append(b)});label();
-['Старт','Футбол','Волейбол','Мозаика','Борьба','GoPro'].forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{v.currentTime=[0,4.52,7.44,11.44,16.56,18.48][i];v.play().catch(()=>{})};document.querySelector('#jumps').append(b)})
+names.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML='<img alt="" src="'+path(i)+'.jpg"><strong><small>0'+(i+1)+'</small>'+s+'</strong>';b.onclick=()=>change(i);o.append(b)});if(new URLSearchParams(location.search).get("v")==="7"){current=6;v.poster=path(6)+'.jpg';v.src=path(6)+'.mp4'}label();
+['Старт','Футбол','Волейбол','Мозаика','Борьба','GoPro','Играй'].forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{v.currentTime=[0,4.52,7.44,11.44,16.56,18.48,10.12][i];v.play().catch(()=>{})};document.querySelector('#jumps').append(b)})
 </script></main></body></html>
