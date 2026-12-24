@@ -1,0 +1,27 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Пара 01 · Fight the Ball</title><style>
+*{box-sizing:border-box}body{background:#090a09;color:#f8f8f4;font:16px Arial,sans-serif;margin:0 auto;width:min(94%,1200px)}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:24px 0}a,small{color:#c8fe08;text-decoration:none}h1{font-size:clamp(28px,4vw,58px);letter-spacing:-.045em;margin:28px 0 7px}small{font-size:12px;letter-spacing:1px;font-weight:bold}nav{justify-content:flex-start;margin:18px 0 14px}button{cursor:pointer;background:transparent;color:inherit;border:1px solid #494b49;border-radius:25px;padding:10px 15px;font:bold 14px Arial}button.on,button:hover{background:#c8fe08;color:black;border-color:#c8fe08}video{width:100%;max-height:65vh;aspect-ratio:7/4;display:block;background:black}p{color:#b6b9b6;line-height:1.45}footer{margin-top:12px}#title{font-weight:bold;font-size:20px}@media(max-width:600px){button{padding:9px 11px;font-size:13px}nav{gap:6px}header{font-size:14px}}
+</style><header><a href="fighters.html">← Все пары</a><a href="photo04.html?v=23c">Фотозона ↗</a></header>
+<small>FIGHT THE BALL　 /　 ЭКРАН В ЗАЛЕ</small><h1>Юлия Подрядчик <i style="color:#c8fe08">vs</i> Марьяна Зиннатуллина</h1>
+<p>Пара 01 · Обновлённые версии A / B / C · 1176 × 672 · 25 кадров/с · 30 с</p><a href="pair01rev2/compare.mp4" target="_blank">Смотреть три версии одновременно ↗</a><nav id="variants"></nav><nav id="cards"></nav><video playsinline controls loop muted preload="auto"></video><footer><button id="replay">↻ Сначала</button><button id="hold">Сборка 1</button><button id="second">Сборка 2</button><button id="slow">× 0,5</button><button id="end">Стык петли</button><a id="open" target="_blank" rel="noopener">Открыть MP4 ↗</a></footer>
+<p><a target="_blank" href="pair01abc/reg.jpg">Регалии всех 10 участников ↗</a></p><div id="title"></div><p id="desc"></p><script>
+const files=["01_Judge_Revaz.mp4","02_Yulia.mp4","03_Maryana.mp4","04_VS.mp4","05_Winner_Yulia.mp4","06_Winner_Maryana.mp4"],labels=['Судья','Выход Юлии','Выход Марьяны','VS','Победа Юлии','Победа Марьяны'],titles=['Реваз Эристави','Юлия Подрядчик','Марьяна Зиннатуллина','Противостояние','Победитель · Юлия Подрядчик','Победитель · Марьяна Зиннатуллина'],v=document.querySelector('video'),nav=document.querySelector('#cards');
+
+const modes=document.querySelector('#variants'),versions=['A · Вспышка','B · Полосы','C · Сближение','Предыдущая версия'],el=id=>document.getElementById(id);
+let mode=0,scene=3,rate=1;
+function play(t){v.currentTime=t;v.playbackRate=rate;v.play().catch(()=>{})}
+function show(m,i){
+let t=i===scene?v.currentTime:0,run=!v.src||!v.paused||scene!==i;
+mode=m;scene=i;
+v.src=m===3?'pair01v3/'+files[i]:'pair01rev2/'+'ABC'[m]+'0'+(i+1)+'.mp4';
+el('open').href=v.src;
+el('title').textContent=versions[m]+' · '+titles[i];
+el('desc').textContent='Переключайте версии на одной и той же секунде. В новых роликах есть короткие вспышки.';
+[nav,modes].forEach((row,j)=>[...row.children].forEach((b,k)=>b.classList.toggle('on',k===(j?m:i))));
+el('hold').hidden=el('second').hidden=m===3;
+v.currentTime=t;v.playbackRate=rate;if(run)play(t);
+}
+function add(parent,s,fn){let b=document.createElement('button');b.textContent=s;b.onclick=fn;parent.append(b)}
+versions.forEach((s,m)=>add(modes,s,()=>show(m,scene)));labels.forEach((s,i)=>add(nav,s,()=>show(mode,i)));
+el('slow').onclick=e=>{rate=rate===1?.5:1;v.playbackRate=rate;e.target.textContent=rate===1?'× 0,5':'× 1'};
+for(let [id,t] of [['replay',0],['hold',10],['second',20],['end',28]])el(id).onclick=()=>play(t);
+show(0,3)</script></html>
