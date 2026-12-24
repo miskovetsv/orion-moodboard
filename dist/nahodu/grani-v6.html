@@ -7,7 +7,7 @@ h2{font-size:14px;letter-spacing:.03em;margin:19px 0 9px}#new{grid-template-colu
 <video id="v" poster="grani-titles-v4/T01.jpg" controls muted loop playsinline preload="metadata" src="grani-rhythm/R01.mp4"></video>
 <section><b id="name"></b><a id="get" download>Скачать MP4 ↓</a></section>
 <nav id="jumps"></nav>
-<h2><span>Новый монтаж</span>　28,2 с</h2><article id="new"></article><p id="desc"></p>
+<h2><span>Новый монтаж</span>　R01 и R02 · 28,2 с　 /　 R05 · 29,4 с</h2><article id="new"></article><p id="desc"></p>
 <h2>Исходный монтаж　25 с</h2><article id="old"></article>
 <p><small>При переключении сохраняется текущий момент сцены. В роликах есть короткие световые импульсы.</small></p>
 <footer><span>25 КАДРОВ/С</span><span>МАСТЕР 3840 × 1200 · ПРОСМОТР 1600 × 500</span></footer></main>
@@ -17,20 +17,21 @@ const v=document.querySelector('video'), titles=['Масштаб','Сдвиг','
 'Полосы текста сходятся с двух сторон. Вторая фраза собирается попеременно сверху и снизу.',
 'Буквы сходятся по диагонали. Нижняя строка поднимается по словам, а «Ты уже на ходу» прилетает справа.',
 'Три акцента – «ТЫ», «УЖЕ», «НА ХОДУ». Внутри последней фразы появляется следующая сцена.',
-'«ТЫ» без плашки, «УЖЕ» и «НА ХОДУ» на лаймовых плашках. Через буквы «НА ХОДУ» открывается следующая сцена.'];
+'Каждый акцент держится на 0,4 с дольше. «ТЫ» без плашки, «УЖЕ» и «НА ХОДУ» на лаймовых плашках. Через буквы «НА ХОДУ» открывается следующая сцена.'];
 
 const $=s=>document.querySelector(s), opts=['R01','R02','R05','T01','T02','T03','T04','T05'];
 const num=id=>Number(id.slice(1)),isNew=id=>id[0]==='R';
-function src(id){return isNew(id)?'grani-rhythm/'+id:(num(id)<=3?'grani-titles-v4/':'grani-titles-v6/')+id}
+function src(id){return id==='R05'?'grani-rhythm/R05b':isNew(id)?'grani-rhythm/'+id:(num(id)<=3?'grani-titles-v4/':'grani-titles-v6/')+id}
 const poster=id=>src('T'+id.slice(1))+'.jpg';
 let id='R01',pending=null;
 function refresh(){
  let k=num(id)-1;
- $('#name').textContent=id+' · '+(id==='R05'?'По словам':titles[k])+(isNew(id)?' · 28,2 с':' · 25 с');
+ $('#name').textContent=id+' · '+(id==='R05'?'По словам':titles[k])+(id==='R05'?' · 29,4 с':isNew(id)?' · 28,2 с':' · 25 с');
  $('#desc').textContent=(isNew(id)?'Две вставки без титров по 1,6 с. ':'')+desc[k];
  $('#get').href=src(id)+'.mp4';
  document.querySelectorAll('article button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
  let marks=isNew(id)?[0,2.24,3.8,6.70,8.28,10.12,12.92,17.48,22.16,23.76]:[0,null,2.2,null,5.08,6.92,9.72,14.28,18.96,20.56];
+ if(id==='R05')marks=marks.map((x,j)=>j<3?x:x+1.2);
  $('#jumps').replaceChildren();
  ['Движение','Вставка 1','Ты уже на ходу','Вставка 2','Продолжай','Твой город','Твоя площадка','Включайся','Логотип','Пэкшот'].forEach((label,i)=>{
  if(marks[i]===null)return;
@@ -40,11 +41,13 @@ function refresh(){
 function change(to){
  if(!opts.includes(to)||to===id)return;
  let t=pending?pending.t:v.currentTime,play=pending?pending.play:!v.paused;
+ if(id==='R05')for(let a of [6.32,5.36,4.40])t-=Math.min(.4,Math.max(0,t-a));
  if(isNew(to)!==isNew(id))t=isNew(to)?t+(t>=2.36?1.6:0)+(t>=5.24?1.6:0):t-Math.min(1.6,Math.max(0,t-2.36))-Math.min(1.6,Math.max(0,t-6.84));
+ if(to==='R05')for(let a of [4.40,5.36,6.32])if(t>=a)t+=.4;
  pending={t,play};id=to;v.pause();v.poster=poster(to);
  v.onloadedmetadata=()=>{if(id!==to||!pending)return;const p=pending;pending=null;v.currentTime=Math.max(0,Math.min(v.duration-.04,p.t));if(p.play)v.play().catch(()=>{})};
  v.src=src(to)+'.mp4';refresh()
 }
-opts.forEach(o=>{let b=document.createElement('button');b.dataset.id=o;b.innerHTML='<img alt="" src="'+poster(o)+'"><strong>'+o+' · '+(o==='R05'?'По словам':titles[num(o)-1])+'</strong>';b.onclick=()=>{change(o);history.replaceState(null,'','#'+o)};$(isNew(o)?'#new':'#old').append(b)});
+opts.forEach(o=>{let b=document.createElement('button');b.dataset.id=o;b.innerHTML='<img alt="" src="'+poster(o)+'"><strong>'+o+' · '+(o==='R05'?'По словам · 29,4 с':titles[num(o)-1])+'</strong>';b.onclick=()=>{change(o);history.replaceState(null,'','#'+o)};$(isNew(o)?'#new':'#old').append(b)});
 refresh();change(location.hash.slice(1));window.onhashchange=()=>change(location.hash.slice(1));
 </script></html>
